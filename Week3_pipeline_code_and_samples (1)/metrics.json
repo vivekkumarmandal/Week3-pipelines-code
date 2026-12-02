@@ -1,0 +1,467 @@
+{
+ "raw_profile": {
+  "ev_rows": 178745,
+  "ev_missing_brand": 33956,
+  "ev_missing_cat": 10737,
+  "ev_missing_session": 1779,
+  "ev_nonpos_price": 2318,
+  "ev_event_types": 12,
+  "ev_brand_strings": 127,
+  "pr_rows": 404,
+  "pr_missing_size": 110,
+  "pr_na_size": 0,
+  "pr_missing_ing": 19,
+  "pr_missing_price": 2,
+  "pr_missing_rating": 16,
+  "rv_rows": 25375,
+  "rv_missing_rating": 811,
+  "rv_missing_skin": 2258,
+  "rv_missing_tone": 4510,
+  "rv_missing_rec": 3899
+ },
+ "ev_raw_rows": 178745,
+ "dup": {
+  "injected": 3504,
+  "flagged": 3524,
+  "tp": 3504
+ },
+ "ts": {
+  "alt_format_rows": 1750,
+  "recovered": 1750,
+  "unparseable": 0,
+  "out_of_window": 140,
+  "injected_bad": 140,
+  "bad_caught": 140
+ },
+ "event_type_fixed": 874,
+ "brand": {
+  "distinct_before": 127,
+  "distinct_after": 22,
+  "fuzzy_merges": 17
+ },
+ "cat_recovery": {
+  "missing_before": 10502,
+  "missing_after": 0,
+  "accuracy": 1.0
+ },
+ "brand_recovery": {
+  "missing_before": 33299,
+  "recovered": 21012,
+  "accuracy": 1.0,
+  "unknown_after": 12287
+ },
+ "price_invalid": {
+  "negative": 170,
+  "zero": 2101
+ },
+ "outlier_methods": {
+  "global z-score |z|>3": {
+   "flagged": 209,
+   "tp": 209,
+   "fp": 0
+  },
+  "global IQR fence (1.5xIQR)": {
+   "flagged": 7716,
+   "tp": 209,
+   "fp": 7507
+  },
+  "within-category robust z (MAD) > 3.5": {
+   "flagged": 653,
+   "tp": 209,
+   "fp": 444
+  },
+  "product-relative ratio > 2 (chosen)": {
+   "flagged": 209,
+   "tp": 209,
+   "fp": 0
+  }
+ },
+ "typo": {
+  "injected": 209,
+  "flagged": 209
+ },
+ "price_imputed": {
+  "n": 2480,
+  "still_missing": 0,
+  "mae": 3.2504677419354837
+ },
+ "bot_methods": {
+  "Tukey far-out fence on events/user": {
+   "flagged": 25,
+   "tp": 25,
+   "fp": 0,
+   "injected": 25
+  },
+  "99.9th percentile of events/user": {
+   "flagged": 18,
+   "tp": 18,
+   "fp": 0,
+   "injected": 25
+  },
+  "events >= 200 and median gap < 3s (chosen)": {
+   "flagged": 25,
+   "tp": 25,
+   "fp": 0,
+   "injected": 25
+  }
+ },
+ "bot_rows": 51221,
+ "ev_clean_rows": 123860,
+ "ev_quarantine": {
+  "timestamp": 140,
+  "bots": 51221,
+  "duplicates": 3524
+ },
+ "ev_seconds": 1.71,
+ "size": {
+  "rows": 400,
+  "had_text": 290,
+  "parsed": 290,
+  "unparsed_text": 0,
+  "accurate": 1.0,
+  "estimated_flag": 36,
+  "mae_imputed": 17.272727272727273,
+  "imputed": 110
+ },
+ "spf": {
+  "sunscreens": 61,
+  "spf_found": 61
+ },
+ "ing": {
+  "vocab_before": 39,
+  "vocab_after": 28,
+  "missing": 19
+ },
+ "pprice": {
+  "missing": 2,
+  "mae": 45.074999999999996
+ },
+ "pr_rows": {
+  "raw": 404,
+  "clean": 400
+ },
+ "rv": {
+  "raw": 25375,
+  "rating_out_of_range": 68,
+  "rating_missing_before": 799,
+  "rating_missing_after": 867,
+  "skin_variants_before": 8,
+  "skin_levels_after": 5,
+  "tone_variants_before": 14,
+  "tone_levels_after": 12,
+  "date_alt": 1186,
+  "date_unparsed": 0,
+  "text_changed": 2392,
+  "empty": 498,
+  "non_english": 252,
+  "near_dups": 49,
+  "mismatch": 693,
+  "mismatch_domain": 279,
+  "lasted_mentions": 1757,
+  "clean": 24951
+ },
+ "lasted": {
+  "cleanser": {
+   "mined": 60.0,
+   "true_median": 50.0
+  },
+  "gift": {
+   "mined": 28.0,
+   "true_median": 30.0
+  },
+  "mask": {
+   "mined": 14.0,
+   "true_median": 15.0
+  },
+  "moisturizer": {
+   "mined": 49.0,
+   "true_median": 50.0
+  },
+  "serum": {
+   "mined": 28.0,
+   "true_median": 30.0
+  },
+  "sunscreen": {
+   "mined": 35.0,
+   "true_median": 40.0
+  },
+  "toner": {
+   "mined": 49.0,
+   "true_median": 50.0
+  },
+  "treatment": {
+   "mined": 56.0,
+   "true_median": 60.0
+  }
+ },
+ "tests": [
+  {
+   "name": "no exact duplicate rows",
+   "passed": true
+  },
+  {
+   "name": "event_type in allowed set",
+   "passed": true
+  },
+  {
+   "name": "all prices > 0",
+   "passed": true
+  },
+  {
+   "name": "timestamps inside study window",
+   "passed": true
+  },
+  {
+   "name": "no missing brand or category",
+   "passed": true
+  },
+  {
+   "name": "no missing user_session",
+   "passed": true
+  },
+  {
+   "name": "no price above 2x product list price",
+   "passed": true
+  },
+  {
+   "name": "no duplicate product_id",
+   "passed": true
+  },
+  {
+   "name": "all parsed sizes > 0",
+   "passed": true
+  },
+  {
+   "name": "no missing size_ml_filled",
+   "passed": true
+  },
+  {
+   "name": "review ratings within 1-5 or missing",
+   "passed": true
+  },
+  {
+   "name": "skin_type in controlled vocabulary",
+   "passed": true
+  },
+  {
+   "name": "no unparsed dates in reviews",
+   "passed": true
+  },
+  {
+   "name": "no HTML tags left in review text",
+   "passed": true
+  },
+  {
+   "name": "one row per customer",
+   "passed": true
+  },
+  {
+   "name": "label_90 in {0,1}",
+   "passed": true
+  },
+  {
+   "name": "days_to_second >= 1 when present",
+   "passed": true
+  }
+ ],
+ "mismatch_eval": {
+  "truth": 328,
+  "default": {
+   "flagged": 693,
+   "tp": 263,
+   "precision": 0.3795093795093795,
+   "recall": 0.801829268292683
+  },
+  "domain": {
+   "flagged": 279,
+   "tp": 266,
+   "precision": 0.953405017921147,
+   "recall": 0.8109756097560976
+  }
+ },
+ "lang_eval": {
+  "truth": 252,
+  "flagged": 252,
+  "tp": 252
+ },
+ "stress": {
+  "2.5": {
+   "global z-score": {
+    "recall": 0.278,
+    "fp": 1435
+   },
+   "global IQR fence": {
+    "recall": 0.426,
+    "fp": 6365
+   },
+   "category robust z (MAD)": {
+    "recall": 0.036,
+    "fp": 302
+   },
+   "ratio to list price > 2": {
+    "recall": 0.96,
+    "fp": 0
+   }
+  },
+  "5": {
+   "global z-score": {
+    "recall": 0.594,
+    "fp": 1435
+   },
+   "global IQR fence": {
+    "recall": 0.83,
+    "fp": 6365
+   },
+   "category robust z (MAD)": {
+    "recall": 0.41,
+    "fp": 302
+   },
+   "ratio to list price > 2": {
+    "recall": 1.0,
+    "fp": 0
+   }
+  },
+  "10": {
+   "global z-score": {
+    "recall": 0.876,
+    "fp": 1105
+   },
+   "global IQR fence": {
+    "recall": 0.984,
+    "fp": 6365
+   },
+   "category robust z (MAD)": {
+    "recall": 0.888,
+    "fp": 302
+   },
+   "ratio to list price > 2": {
+    "recall": 1.0,
+    "fp": 0
+   }
+  },
+  "100": {
+   "global z-score": {
+    "recall": 0.976,
+    "fp": 0
+   },
+   "global IQR fence": {
+    "recall": 1.0,
+    "fp": 6365
+   },
+   "category robust z (MAD)": {
+    "recall": 1.0,
+    "fp": 302
+   },
+   "ratio to list price > 2": {
+    "recall": 1.0,
+    "fp": 0
+   }
+  }
+ },
+ "repeat": {
+  "truth": 0.2485,
+  "naive_rows": 0.5075611997660623,
+  "clean_no_elig": 0.17462699008085356,
+  "clean_full": 0.242248449689938,
+  "n_full": 4999,
+  "n_all": 11997,
+  "n_raw_buyers": 11969,
+  "se": 0.006059717130105274,
+  "label_agreement": 0.9995999199839968,
+  "buyers_true": 12000
+ },
+ "skew": {
+  "raw": 31.988597928073553,
+  "clean": 1.6356557642733605,
+  "clean_log": -0.021750526504967664,
+  "raw_max": 5479.0,
+  "raw_min": -35.43,
+  "clean_max": 288.91
+ },
+ "model": {
+  "auc_naive_label": 0.5719327496092872,
+  "naive_pos_rate": 0.5539367637941723,
+  "res": {
+   "logistic": {
+    "auc_clean": 0.6090110850930897,
+    "auc_raw": 0.5863515123196217,
+    "diff_lo": -0.0015406828338629577,
+    "diff_hi": 0.04599166734691615
+   },
+   "gbm": {
+    "auc_clean": 0.5392695130736134,
+    "auc_raw": 0.5357960187117363,
+    "diff_lo": -0.02433703553871696,
+    "diff_hi": 0.026682126012237677
+   }
+  },
+  "n_train": 3226,
+  "n_test": 1746,
+  "pos_rate_test": 0.24570446735395188,
+  "pos_rate_train": 0.24240545567265964
+ },
+ "scaler": {
+  "center": [
+   3.585461456484797,
+   1.3862943611198906
+  ],
+  "scale": [
+   1.0633077437104475,
+   0.5108256237659905
+  ]
+ },
+ "sizes": {
+  "ev_clean": 123860,
+  "cust": 11997,
+  "pr": 400,
+  "rv": 24951
+ },
+ "total_seconds": 9.5,
+ "missing_fig": [
+  [
+   "Events: brand",
+   19.0,
+   7.06
+  ],
+  [
+   "Events: category",
+   6.01,
+   0.0
+  ],
+  [
+   "Events: session ID",
+   1.0,
+   0.0
+  ],
+  [
+   "Events: invalid price",
+   1.3,
+   1.89
+  ],
+  [
+   "Products: size",
+   27.23,
+   27.5
+  ],
+  [
+   "Products: ingredients",
+   4.7,
+   4.75
+  ],
+  [
+   "Reviews: skin type",
+   8.9,
+   8.93
+  ],
+  [
+   "Reviews: skin tone",
+   17.77,
+   17.77
+  ],
+  [
+   "Reviews: rating",
+   3.2,
+   3.47
+  ]
+ ]
+}

@@ -1,0 +1,1001 @@
+event_time,event_type,product_id,category,category_code,brand,brand_missing_flag,price,price_imputed,list_price,user_id,user_session,_rid
+2019-10-01 00:00:23+00:00,cart,5001850,sunscreen,skincare.face.sunscreen,Laneige,False,34.5,False,34.5,512005556,68a291fa-127a-4d91,0
+2019-10-01 00:01:10+00:00,purchase,5001850,sunscreen,skincare.face.sunscreen,Laneige,False,34.5,False,34.5,512005556,68a291fa-127a-4d91,1
+2019-10-01 00:18:51+00:00,view,5010841,serum,skincare.face.serum,CeraVe,True,39.38,False,39.38,512015312,809838b5-4e67-6384,2
+2019-10-01 00:19:56+00:00,view,5012321,sunscreen,skincare.face.sunscreen,Fenty Skin,False,27.2,False,27.2,512015312,809838b5-4e67-6384,3
+2019-10-01 00:20:43+00:00,view,5012765,serum,skincare.face.serum,Paula's Choice,False,45.43,False,45.43,512015312,809838b5-4e67-6384,4
+2019-10-01 00:21:13+00:00,cart,5012765,serum,skincare.face.serum,Paula's Choice,False,45.43,False,45.43,512015312,809838b5-4e67-6384,5
+2019-10-01 00:24:43+00:00,view,5000925,moisturizer,skincare.face.moisturizer,Olay,False,16.83,False,16.83,512015312,809838b5-4e67-6384,6
+2019-10-01 00:28:13+00:00,view,5013246,moisturizer,skincare.face.moisturizer,Cosrx,False,31.35,False,31.35,512015312,809838b5-4e67-6384,7
+2019-10-01 00:33:54+00:00,view,5006031,treatment,skincare.face.treatment,Estee Lauder,False,77.13,False,77.13,512015312,809838b5-4e67-6384,8
+2019-10-01 00:34:16+00:00,view,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512005891,bec0bd5e-07ed-636a,9
+2019-10-01 00:34:52+00:00,view,5008880,toner,skincare.face.toner,Dior,False,44.9,False,44.9,512003184,a57735e0-1a48-29d5,10
+2019-10-01 00:36:10+00:00,view,5002257,moisturizer,skincare.face.moisturizer,Paula's Choice,False,57.21,False,57.21,512015312,809838b5-4e67-6384,11
+2019-10-01 00:36:41+00:00,view,5006623,moisturizer,skincare.face.moisturizer,Neutrogena,False,19.86,False,19.86,512004624,5587764c-1bbe-1744,12
+2019-10-01 00:40:18+00:00,view,5000481,toner,skincare.face.toner,La Roche-Posay,False,23.21,False,23.21,512015312,809838b5-4e67-6384,13
+2019-10-01 00:42:44+00:00,purchase,5008880,toner,skincare.face.toner,Dior,False,44.9,True,44.9,512003184,a57735e0-1a48-29d5,14
+2019-10-01 00:44:00+00:00,view,5003330,mask,skincare.face.mask,unknown,True,21.45,False,21.45,512004624,5587764c-1bbe-1744,15
+2019-10-01 00:45:29+00:00,view,5000333,moisturizer,skincare.face.moisturizer,L'Oreal,False,23.57,False,23.57,512015312,809838b5-4e67-6384,16
+2019-10-01 00:45:59+00:00,cart,5000333,moisturizer,skincare.face.moisturizer,L'Oreal,False,23.57,False,23.57,512015312,809838b5-4e67-6384,17
+2019-10-01 00:48:06+00:00,view,5012025,toner,skincare.face.toner,The Ordinary,False,15.81,False,15.81,512004624,5587764c-1bbe-1744,18
+2019-10-01 00:48:26+00:00,view,5005883,toner,skincare.face.toner,Nivea,True,15.05,False,15.05,512015312,809838b5-4e67-6384,19
+2019-10-01 00:49:34+00:00,view,5005254,cleanser,skincare.face.cleanser,Dior,False,35.72,False,35.72,512005891,bec0bd5e-07ed-636a,20
+2019-10-01 00:51:55+00:00,view,5011100,toner,skincare.face.toner,Maybelline,False,16.86,False,16.86,512011545,47708378-520b-1df8,21
+2019-10-01 00:54:04+00:00,view,5006290,moisturizer,skincare.face.moisturizer,L'Oreal,False,22.04,False,22.04,512005891,bec0bd5e-07ed-636a,22
+2019-10-01 00:54:07+00:00,view,5002072,sunscreen,skincare.face.sunscreen,L'Oreal,True,17.31,False,17.31,512015312,809838b5-4e67-6384,23
+2019-10-01 00:54:51+00:00,view,5006734,mask,skincare.face.mask,Innisfree,False,14.58,False,14.58,512015312,809838b5-4e67-6384,24
+2019-10-01 00:55:00+00:00,cart,5012025,toner,skincare.face.toner,The Ordinary,False,15.81,False,15.81,512004624,5587764c-1bbe-1744,25
+2019-10-01 00:55:26+00:00,cart,5006623,moisturizer,skincare.face.moisturizer,Neutrogena,False,19.86,False,19.86,512004624,5587764c-1bbe-1744,26
+2019-10-01 00:56:21+00:00,purchase,5012025,toner,skincare.face.toner,The Ordinary,False,14.23,False,15.81,512004624,5587764c-1bbe-1744,27
+2019-10-01 00:56:29+00:00,purchase,5006623,moisturizer,skincare.face.moisturizer,Neutrogena,False,17.87,False,19.86,512004624,5587764c-1bbe-1744,28
+2019-10-01 00:56:36+00:00,purchase,5003330,mask,skincare.face.mask,unknown,True,21.45,True,21.45,512004624,5587764c-1bbe-1744,29
+2019-10-01 00:58:11+00:00,cart,5011100,toner,skincare.face.toner,Maybelline,False,16.86,False,16.86,512011545,47708378-520b-1df8,30
+2019-10-01 00:58:52+00:00,view,5002516,toner,skincare.face.toner,Dior,False,57.97,False,57.97,512012362,7e66bd76-b213-fa23,31
+2019-10-01 00:59:56+00:00,purchase,5011100,toner,skincare.face.toner,Maybelline,False,16.86,True,16.86,512011545,47708378-520b-1df8,32
+2019-10-01 01:00:03+00:00,view,5013542,mask,skincare.face.mask,Neutrogena,False,15.41,False,15.41,512012362,7e66bd76-b213-fa23,33
+2019-10-01 01:00:42+00:00,view,5009102,serum,skincare.face.serum,L'Oreal,False,54.38,False,54.38,512012362,7e66bd76-b213-fa23,34
+2019-10-01 01:00:42+00:00,view,5013061,serum,skincare.face.serum,Innisfree,False,35.71,False,35.71,512005891,bec0bd5e-07ed-636a,35
+2019-10-01 01:00:53+00:00,view,5002368,mask,skincare.face.mask,L'Oreal,False,23.03,False,23.03,512005891,bec0bd5e-07ed-636a,36
+2019-10-01 01:00:57+00:00,view,5006179,cleanser,skincare.face.cleanser,Kiehl's,False,18.21,False,18.21,512010287,414fd8fa-1372-8729,37
+2019-10-01 01:01:47+00:00,view,5011729,serum,skincare.face.serum,Innisfree,False,25.96,False,25.96,512012362,7e66bd76-b213-fa23,38
+2019-10-01 01:02:20+00:00,view,5007511,toner,skincare.face.toner,The Ordinary,False,9.32,False,9.32,512012362,7e66bd76-b213-fa23,39
+2019-10-01 01:07:23+00:00,view,5009990,cleanser,skincare.face.cleanser,Neutrogena,False,11.31,False,11.31,512012362,7e66bd76-b213-fa23,40
+2019-10-01 01:08:43+00:00,view,5000592,serum,skincare.face.serum,Drunk Elephant,True,45.05,False,45.05,512012362,7e66bd76-b213-fa23,41
+2019-10-01 01:10:39+00:00,cart,5006179,cleanser,skincare.face.cleanser,Kiehl's,False,18.21,False,18.21,512010287,414fd8fa-1372-8729,42
+2019-10-01 01:10:58+00:00,cart,5002368,mask,skincare.face.mask,L'Oreal,False,23.03,False,23.03,512005891,bec0bd5e-07ed-636a,43
+2019-10-01 01:11:24+00:00,purchase,5006179,cleanser,skincare.face.cleanser,Kiehl's,False,16.39,False,18.21,512010287,414fd8fa-1372-8729,44
+2019-10-01 01:12:09+00:00,cart,5005254,cleanser,skincare.face.cleanser,Dior,False,35.72,False,35.72,512005891,bec0bd5e-07ed-636a,45
+2019-10-01 01:13:04+00:00,purchase,5002368,mask,skincare.face.mask,L'Oreal,False,18.42,False,23.03,512005891,bec0bd5e-07ed-636a,46
+2019-10-01 01:13:11+00:00,purchase,5005254,cleanser,skincare.face.cleanser,Dior,False,28.58,False,35.72,512005891,bec0bd5e-07ed-636a,47
+2019-10-01 01:19:28+00:00,view,5012913,treatment,skincare.face.treatment,La Roche-Posay,False,50.42,False,50.42,512007345,645f382e-2fe0-2897,48
+2019-10-01 01:21:34+00:00,view,5009916,mask,skincare.face.mask,Cetaphil,False,24.79,False,24.79,512007345,645f382e-2fe0-2897,49
+2019-10-01 01:23:15+00:00,view,5004810,gift,skincare.sets.gift,Olay,False,52.71,False,52.71,512007345,645f382e-2fe0-2897,50
+2019-10-01 01:25:11+00:00,view,5003515,sunscreen,skincare.face.sunscreen,CeraVe,False,25.41,False,25.41,512007345,645f382e-2fe0-2897,51
+2019-10-01 01:29:20+00:00,view,5007696,mask,skincare.face.mask,La Roche-Posay,False,18.29,False,18.29,512007345,645f382e-2fe0-2897,52
+2019-10-01 01:37:19+00:00,view,5000925,moisturizer,skincare.face.moisturizer,Olay,True,16.83,False,16.83,512000058,a2e393f0-875a-a7f7,53
+2019-10-01 01:37:59+00:00,view,5005846,moisturizer,skincare.face.moisturizer,Kiehl's,False,48.15,False,48.15,512015172,61dd76f4-b542-3e74,54
+2019-10-01 01:41:00+00:00,view,5003367,moisturizer,skincare.face.moisturizer,CeraVe,False,18.26,False,18.26,512015172,61dd76f4-b542-3e74,55
+2019-10-01 01:44:00+00:00,cart,5007696,mask,skincare.face.mask,La Roche-Posay,False,18.29,False,18.29,512007345,645f382e-2fe0-2897,57
+2019-10-01 01:44:28+00:00,view,5005365,moisturizer,skincare.face.moisturizer,CeraVe,False,43.25,False,43.25,512015172,61dd76f4-b542-3e74,56
+2019-10-01 01:44:44+00:00,cart,5009916,mask,skincare.face.mask,Cetaphil,False,24.79,False,24.79,512007345,645f382e-2fe0-2897,58
+2019-10-01 01:45:04+00:00,view,5003515,sunscreen,skincare.face.sunscreen,CeraVe,False,25.41,False,25.41,512015172,61dd76f4-b542-3e74,59
+2019-10-01 01:46:34+00:00,purchase,5007696,mask,skincare.face.mask,La Roche-Posay,False,16.46,False,18.29,512007345,645f382e-2fe0-2897,60
+2019-10-01 01:47:02+00:00,purchase,5009916,mask,skincare.face.mask,Cetaphil,False,22.31,False,24.79,512007345,645f382e-2fe0-2897,61
+2019-10-01 01:49:40+00:00,view,5011988,serum,skincare.face.serum,Paula's Choice,True,46.33,False,46.33,512000058,a2e393f0-875a-a7f7,62
+2019-10-01 01:50:05+00:00,view,5013579,cleanser,skincare.face.cleanser,Paula's Choice,False,16.22,False,16.22,512015172,61dd76f4-b542-3e74,63
+2019-10-01 01:52:42+00:00,view,5003885,cleanser,skincare.face.cleanser,CeraVe,False,15.15,False,15.15,512000058,a2e393f0-875a-a7f7,64
+2019-10-01 01:54:03+00:00,view,5014652,moisturizer,skincare.face.moisturizer,The Ordinary,False,23.22,False,23.22,512005208,2082d0f2-f7e2-5509,65
+2019-10-01 01:55:59+00:00,view,5001295,gift,skincare.sets.gift,Cosrx,False,51.49,False,51.49,512015172,61dd76f4-b542-3e74,66
+2019-10-01 01:56:50+00:00,view,5013431,treatment,skincare.face.treatment,unknown,True,23.82,False,23.82,512005208,2082d0f2-f7e2-5509,67
+2019-10-01 01:57:55+00:00,view,5003811,serum,skincare.face.serum,L'Oreal,False,31.38,False,31.38,512015172,61dd76f4-b542-3e74,68
+2019-10-01 02:03:20+00:00,view,5012802,serum,skincare.face.serum,Innisfree,False,20.21,False,20.21,512015172,61dd76f4-b542-3e74,69
+2019-10-01 02:06:07+00:00,view,5013098,cleanser,skincare.face.cleanser,Paula's Choice,False,30.63,False,30.63,512015172,61dd76f4-b542-3e74,70
+2019-10-01 02:06:37+00:00,cart,5013098,cleanser,skincare.face.cleanser,Paula's Choice,False,30.63,False,30.63,512015172,61dd76f4-b542-3e74,71
+2019-10-01 02:08:53+00:00,cart,5003885,cleanser,skincare.face.cleanser,CeraVe,False,15.15,False,15.15,512000058,a2e393f0-875a-a7f7,72
+2019-10-01 02:09:48+00:00,purchase,5003885,cleanser,skincare.face.cleanser,CeraVe,False,13.64,False,15.15,512000058,a2e393f0-875a-a7f7,73
+2019-10-01 02:11:01+00:00,view,5001184,treatment,skincare.face.treatment,Laneige,False,54.24,False,54.24,512015172,61dd76f4-b542-3e74,74
+2019-10-01 02:13:48+00:00,view,5010397,cleanser,skincare.face.cleanser,Cosrx,False,12.15,False,12.15,512005837,67bad151-15f9-8df4,75
+2019-10-01 02:15:14+00:00,view,5013098,cleanser,skincare.face.cleanser,Paula's Choice,False,30.63,False,30.63,512005208,2082d0f2-f7e2-5509,76
+2019-10-01 02:16:00+00:00,view,5001443,moisturizer,skincare.face.moisturizer,Cosrx,False,26.41,False,26.41,512005208,2082d0f2-f7e2-5509,77
+2019-10-01 02:17:31+00:00,view,5001073,moisturizer,skincare.face.moisturizer,Estee Lauder,False,71.64,False,71.64,512005837,67bad151-15f9-8df4,78
+2019-10-01 02:17:56+00:00,view,5011692,moisturizer,skincare.face.moisturizer,Olay,False,17.18,False,17.18,512005837,67bad151-15f9-8df4,79
+2019-10-01 02:18:22+00:00,view,5013838,gift,skincare.sets.gift,Cosrx,False,48.58,False,48.58,512005208,2082d0f2-f7e2-5509,80
+2019-10-01 02:24:06+00:00,view,5008584,mask,skincare.face.mask,Sunday Riley,False,42.1,False,42.1,512005837,67bad151-15f9-8df4,81
+2019-10-01 02:26:04+00:00,cart,5013838,gift,skincare.sets.gift,Cosrx,False,48.58,False,48.58,512005208,2082d0f2-f7e2-5509,82
+2019-10-01 02:28:11+00:00,purchase,5013838,gift,skincare.sets.gift,Cosrx,False,48.58,False,48.58,512005208,2082d0f2-f7e2-5509,83
+2019-10-01 02:28:21+00:00,purchase,5001443,moisturizer,skincare.face.moisturizer,Cosrx,False,26.41,False,26.41,512005208,2082d0f2-f7e2-5509,84
+2019-10-01 02:28:48+00:00,view,5006586,treatment,skincare.face.treatment,Maybelline,False,22.89,False,22.89,512002472,53577a20-d9a2-602b,85
+2019-10-01 02:39:11+00:00,view,5010915,serum,skincare.face.serum,Clinique,False,58.08,False,58.08,512013660,1403100e-1f98-293e,86
+2019-10-01 02:40:27+00:00,view,5005143,sunscreen,skincare.face.sunscreen,Estee Lauder,False,37.73,False,37.73,512002472,53577a20-d9a2-602b,87
+2019-10-01 02:40:56+00:00,purchase,5008584,mask,skincare.face.mask,Sunday Riley,False,42.1,False,42.1,512005837,67bad151-15f9-8df4,88
+2019-10-01 02:41:10+00:00,purchase,5011692,moisturizer,skincare.face.moisturizer,Olay,False,17.18,False,17.18,512005837,67bad151-15f9-8df4,89
+2019-10-01 02:43:29+00:00,view,5012839,moisturizer,skincare.face.moisturizer,Cosrx,False,16.72,False,16.72,512013660,1403100e-1f98-293e,90
+2019-10-01 02:43:50+00:00,view,5000999,sunscreen,skincare.face.sunscreen,Sunday Riley,True,35.19,False,35.19,512013660,1403100e-1f98-293e,91
+2019-10-01 02:44:44+00:00,view,5011026,serum,skincare.face.serum,Dior,True,62.7,False,62.7,512013660,1403100e-1f98-293e,92
+2019-10-01 02:45:59+00:00,view,5003552,serum,skincare.face.serum,Fenty Skin,True,36.6,False,36.6,512006607,7034b34a-d85a-5437,93
+2019-10-01 02:48:36+00:00,view,5014208,serum,skincare.face.serum,La Roche-Posay,False,45.55,False,45.55,512013660,1403100e-1f98-293e,94
+2019-10-01 02:51:47+00:00,view,5013838,gift,skincare.sets.gift,Cosrx,False,48.58,False,48.58,512002472,53577a20-d9a2-602b,95
+2019-10-01 03:00:49+00:00,purchase,5013838,gift,skincare.sets.gift,Cosrx,False,43.72,False,48.58,512002472,53577a20-d9a2-602b,96
+2019-10-01 03:02:40+00:00,view,5014023,sunscreen,skincare.face.sunscreen,Estee Lauder,False,39.64,False,39.64,512016192,fdb9a7cb-ccfb-72db,97
+2019-10-01 03:04:45+00:00,view,5000740,serum,skincare.face.serum,Nivea,False,21.54,False,21.54,512016192,fdb9a7cb-ccfb-72db,98
+2019-10-01 03:07:00+00:00,view,5003478,sunscreen,skincare.face.sunscreen,Biore,False,16.74,False,16.74,512016192,fdb9a7cb-ccfb-72db,99
+2019-10-01 03:08:06+00:00,view,5000518,serum,skincare.face.serum,Drunk Elephant,False,69.58,False,69.58,512016192,fdb9a7cb-ccfb-72db,100
+2019-10-01 03:09:02+00:00,view,5002220,serum,skincare.face.serum,Drunk Elephant,False,96.56,False,96.56,512016192,fdb9a7cb-ccfb-72db,101
+2019-10-01 03:11:19+00:00,view,5003848,toner,skincare.face.toner,Olay,True,16.07,False,16.07,512016192,fdb9a7cb-ccfb-72db,102
+2019-10-01 03:14:01+00:00,view,5004514,moisturizer,skincare.face.moisturizer,Kiehl's,True,43.0,False,43.0,512016192,fdb9a7cb-ccfb-72db,103
+2019-10-01 03:14:31+00:00,cart,5004514,moisturizer,skincare.face.moisturizer,Kiehl's,False,43.0,False,43.0,512016192,fdb9a7cb-ccfb-72db,104
+2019-10-01 03:16:00+00:00,view,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512006607,7034b34a-d85a-5437,105
+2019-10-01 03:17:17+00:00,view,5012617,mask,skincare.face.mask,Sunday Riley,False,48.46,False,48.46,512016192,fdb9a7cb-ccfb-72db,106
+2019-10-01 03:17:47+00:00,cart,5012617,mask,skincare.face.mask,Sunday Riley,False,48.46,False,48.46,512016192,fdb9a7cb-ccfb-72db,107
+2019-10-01 03:17:57+00:00,view,5008362,sunscreen,skincare.face.sunscreen,La Roche-Posay,True,28.29,False,28.29,512016192,fdb9a7cb-ccfb-72db,108
+2019-10-01 03:18:00+00:00,cart,5008362,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,28.29,False,28.29,512016192,fdb9a7cb-ccfb-72db,109
+2019-10-01 03:18:41+00:00,view,5007474,moisturizer,skincare.face.moisturizer,Biore,False,21.45,False,21.45,512016192,fdb9a7cb-ccfb-72db,110
+2019-10-01 03:20:14+00:00,cart,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512006607,7034b34a-d85a-5437,111
+2019-10-01 03:22:09+00:00,purchase,5010545,mask,skincare.face.mask,Biore,False,14.13,True,14.13,512006607,7034b34a-d85a-5437,112
+2019-10-01 03:27:31+00:00,view,5010841,serum,skincare.face.serum,CeraVe,False,39.38,False,39.38,512003198,6916ba98-74c3-f7c6,113
+2019-10-01 03:32:44+00:00,view,5014578,sunscreen,skincare.face.sunscreen,Drunk Elephant,False,54.79,False,54.79,512003198,6916ba98-74c3-f7c6,114
+2019-10-01 03:32:50+00:00,view,5000407,mask,skincare.face.mask,Drunk Elephant,False,52.91,False,52.91,512003198,6916ba98-74c3-f7c6,115
+2019-10-01 03:37:23+00:00,view,5011063,toner,skincare.face.toner,Nivea,False,14.03,False,14.03,512003198,6916ba98-74c3-f7c6,117
+2019-10-01 03:45:30+00:00,cart,5011063,toner,skincare.face.toner,Nivea,False,14.03,False,14.03,512003198,6916ba98-74c3-f7c6,118
+2019-10-01 03:46:17+00:00,cart,5010841,serum,skincare.face.serum,CeraVe,False,39.38,False,39.38,512003198,6916ba98-74c3-f7c6,119
+2019-10-01 03:47:26+00:00,purchase,5011063,toner,skincare.face.toner,Nivea,False,14.03,True,14.03,512003198,6916ba98-74c3-f7c6,120
+2019-10-01 03:47:30+00:00,purchase,5010841,serum,skincare.face.serum,CeraVe,False,39.38,False,39.38,512003198,6916ba98-74c3-f7c6,121
+2019-10-01 04:01:00+00:00,view,5010397,cleanser,skincare.face.cleanser,Cosrx,True,12.15,False,12.15,512016179,de2deb7c-4272-4f9b,122
+2019-10-01 04:02:26+00:00,view,5011655,moisturizer,skincare.face.moisturizer,CeraVe,False,27.88,False,27.88,512016179,de2deb7c-4272-4f9b,123
+2019-10-01 04:02:48+00:00,view,5006623,moisturizer,skincare.face.moisturizer,Neutrogena,False,19.86,False,19.86,512005217,cde24520-2888-3004,124
+2019-10-01 04:03:05+00:00,view,5010619,gift,skincare.sets.gift,Neutrogena,True,65.96,False,65.96,512016179,de2deb7c-4272-4f9b,125
+2019-10-01 04:03:35+00:00,cart,5010619,gift,skincare.sets.gift,Neutrogena,False,65.96,False,65.96,512016179,de2deb7c-4272-4f9b,126
+2019-10-01 04:04:18+00:00,view,5001406,mask,skincare.face.mask,Clinique,False,36.98,False,36.98,512007135,7cf5946d-75be-1544,127
+2019-10-01 04:07:28+00:00,view,5012839,moisturizer,skincare.face.moisturizer,Cosrx,False,16.72,False,16.72,512016179,de2deb7c-4272-4f9b,128
+2019-10-01 04:10:09+00:00,cart,5001406,mask,skincare.face.mask,Clinique,False,36.98,False,36.98,512007135,7cf5946d-75be-1544,129
+2019-10-01 04:11:08+00:00,view,5006253,serum,skincare.face.serum,L'Oreal,False,22.66,False,22.66,512016179,de2deb7c-4272-4f9b,130
+2019-10-01 04:11:18+00:00,purchase,5001406,mask,skincare.face.mask,Clinique,False,36.98,False,36.98,512007135,7cf5946d-75be-1544,131
+2019-10-01 04:12:50+00:00,view,5012728,toner,skincare.face.toner,unknown,True,13.28,False,13.28,512016179,de2deb7c-4272-4f9b,132
+2019-10-01 04:15:45+00:00,view,5002627,serum,skincare.face.serum,Cetaphil,False,25.63,False,25.63,512005217,cde24520-2888-3004,133
+2019-10-01 04:17:50+00:00,view,5006623,moisturizer,skincare.face.moisturizer,Neutrogena,False,19.86,False,19.86,512016179,de2deb7c-4272-4f9b,134
+2019-10-01 04:18:20+00:00,cart,5006623,moisturizer,skincare.face.moisturizer,Neutrogena,False,19.86,False,19.86,512016179,de2deb7c-4272-4f9b,135
+2019-10-01 04:23:46+00:00,view,5004329,serum,skincare.face.serum,CeraVe,False,32.14,False,32.14,512016179,de2deb7c-4272-4f9b,136
+2019-10-01 04:24:15+00:00,view,5004292,cleanser,skincare.face.cleanser,Paula's Choice,False,18.96,False,18.96,512016179,de2deb7c-4272-4f9b,137
+2019-10-01 04:30:01+00:00,view,5013727,cleanser,skincare.face.cleanser,Cosrx,False,11.97,False,11.97,512016179,de2deb7c-4272-4f9b,138
+2019-10-01 04:34:57+00:00,view,5012950,cleanser,skincare.face.cleanser,Innisfree,True,11.64,False,11.64,512016179,de2deb7c-4272-4f9b,139
+2019-10-01 04:37:12+00:00,cart,5002627,serum,skincare.face.serum,Cetaphil,True,25.63,False,25.63,512005217,512005217-1,140
+2019-10-01 04:38:38+00:00,view,5002923,moisturizer,skincare.face.moisturizer,Dior,False,66.86,False,66.86,512016179,de2deb7c-4272-4f9b,141
+2019-10-01 04:38:59+00:00,purchase,5002627,serum,skincare.face.serum,Cetaphil,False,23.07,False,25.63,512005217,cde24520-2888-3004,142
+2019-10-01 04:39:08+00:00,cart,5002923,moisturizer,skincare.face.moisturizer,Dior,False,66.86,False,66.86,512016179,de2deb7c-4272-4f9b,143
+2019-10-01 04:44:20+00:00,view,5001184,treatment,skincare.face.treatment,Laneige,False,54.24,False,54.24,512004033,6317bd94-a058-b3cf,144
+2019-10-01 04:48:40+00:00,view,5008769,sunscreen,skincare.face.sunscreen,unknown,True,35.04,False,35.04,512004033,6317bd94-a058-b3cf,145
+2019-10-01 04:49:42+00:00,view,5004477,mask,skincare.face.mask,Nivea,False,11.67,False,11.67,512004033,6317bd94-a058-b3cf,146
+2019-10-01 04:53:18+00:00,view,5004921,mask,skincare.face.mask,unknown,True,44.97,False,44.97,512004033,6317bd94-a058-b3cf,147
+2019-10-01 04:54:17+00:00,view,5006512,mask,skincare.face.mask,Drunk Elephant,False,32.3,False,32.3,512003499,a7e9ba9d-b9a4-bc0f,148
+2019-10-01 04:57:05+00:00,view,5013172,moisturizer,skincare.face.moisturizer,Fenty Skin,True,36.95,False,36.95,512004033,6317bd94-a058-b3cf,149
+2019-10-01 04:59:01+00:00,cart,5006512,mask,skincare.face.mask,Drunk Elephant,False,32.3,False,32.3,512003499,a7e9ba9d-b9a4-bc0f,150
+2019-10-01 05:00:48+00:00,purchase,5006512,mask,skincare.face.mask,Drunk Elephant,False,25.84,False,32.3,512003499,a7e9ba9d-b9a4-bc0f,151
+2019-10-01 05:01:17+00:00,view,5012987,toner,skincare.face.toner,The Ordinary,True,10.46,False,10.46,512004033,6317bd94-a058-b3cf,152
+2019-10-01 05:02:03+00:00,view,5005994,moisturizer,skincare.face.moisturizer,CeraVe,False,24.46,False,24.46,512004033,6317bd94-a058-b3cf,153
+2019-10-01 05:09:59+00:00,view,5014245,moisturizer,skincare.face.moisturizer,Fenty Skin,False,38.9,False,38.9,512000581,f7919a5a-a5fb-20b3,154
+2019-10-01 05:11:24+00:00,cart,5004921,mask,skincare.face.mask,unknown,True,44.97,False,44.97,512004033,6317bd94-a058-b3cf,155
+2019-10-01 05:11:25+00:00,cart,5004477,mask,skincare.face.mask,Nivea,False,11.67,False,11.67,512004033,6317bd94-a058-b3cf,156
+2019-10-01 05:11:48+00:00,purchase,5004921,mask,skincare.face.mask,unknown,True,44.97,False,44.97,512004033,6317bd94-a058-b3cf,157
+2019-10-01 05:12:00+00:00,purchase,5004477,mask,skincare.face.mask,Nivea,False,11.67,False,11.67,512004033,6317bd94-a058-b3cf,158
+2019-10-01 05:12:23+00:00,purchase,5013172,moisturizer,skincare.face.moisturizer,Fenty Skin,False,36.95,False,36.95,512004033,6317bd94-a058-b3cf,159
+2019-10-01 05:14:55+00:00,view,5014282,moisturizer,skincare.face.moisturizer,L'Oreal,True,35.12,False,35.12,512000581,f7919a5a-a5fb-20b3,160
+2019-10-01 05:16:00+00:00,view,5006105,cleanser,skincare.face.cleanser,Cetaphil,False,14.98,False,14.98,512005840,e3152cc1-11e5-6bf7,161
+2019-10-01 05:21:22+00:00,view,5004551,moisturizer,skincare.face.moisturizer,Cosrx,True,19.2,False,19.2,512005840,e3152cc1-11e5-6bf7,162
+2019-10-01 05:21:50+00:00,view,5007104,serum,skincare.face.serum,Paula's Choice,False,50.63,False,50.63,512005840,e3152cc1-11e5-6bf7,163
+2019-10-01 05:23:53+00:00,cart,5014282,moisturizer,skincare.face.moisturizer,L'Oreal,False,35.12,False,35.12,512000581,f7919a5a-a5fb-20b3,164
+2019-10-01 05:23:59+00:00,cart,5007104,serum,skincare.face.serum,Paula's Choice,False,50.63,False,50.63,512005840,e3152cc1-11e5-6bf7,165
+2019-10-01 05:25:28+00:00,cart,5006105,cleanser,skincare.face.cleanser,Cetaphil,False,14.98,False,14.98,512005840,e3152cc1-11e5-6bf7,166
+2019-10-01 05:26:04+00:00,purchase,5014245,moisturizer,skincare.face.moisturizer,Fenty Skin,False,31.12,False,38.9,512000581,f7919a5a-a5fb-20b3,167
+2019-10-01 05:26:05+00:00,purchase,5006105,cleanser,skincare.face.cleanser,Cetaphil,False,8.99,False,14.98,512005840,e3152cc1-11e5-6bf7,168
+2019-10-01 05:26:20+00:00,purchase,5007104,serum,skincare.face.serum,Paula's Choice,False,30.38,False,50.63,512005840,e3152cc1-11e5-6bf7,169
+2019-10-01 05:26:27+00:00,purchase,5014282,moisturizer,skincare.face.moisturizer,L'Oreal,False,28.1,False,35.12,512000581,f7919a5a-a5fb-20b3,170
+2019-10-01 05:27:43+00:00,view,5013135,sunscreen,skincare.face.sunscreen,L'Oreal,False,19.42,False,19.42,512007705,d5944f9a-d44a-a297,171
+2019-10-01 05:28:46+00:00,view,5006327,moisturizer,skincare.face.moisturizer,Fenty Skin,False,37.63,False,37.63,512012747,edba15c7-8e48-ed3b,172
+2019-10-01 05:32:27+00:00,view,5004070,sunscreen,skincare.face.sunscreen,unknown,True,34.83,False,34.83,512012747,edba15c7-8e48-ed3b,173
+2019-10-01 05:33:42+00:00,view,5011359,moisturizer,skincare.face.moisturizer,Nivea,False,14.66,False,14.66,512007705,d5944f9a-d44a-a297,174
+2019-10-01 05:34:14+00:00,view,5009287,cleanser,skincare.face.cleanser,Drunk Elephant,False,24.69,False,24.69,512007705,d5944f9a-d44a-a297,175
+2019-10-01 05:34:36+00:00,view,5004884,toner,skincare.face.toner,Clinique,False,20.32,False,20.32,512012747,edba15c7-8e48-ed3b,176
+2019-10-01 05:34:48+00:00,view,5012987,toner,skincare.face.toner,The Ordinary,False,10.46,False,10.46,512012747,edba15c7-8e48-ed3b,177
+2019-10-01 05:38:26+00:00,view,5007992,moisturizer,skincare.face.moisturizer,Cosrx,False,22.9,False,22.9,512012747,edba15c7-8e48-ed3b,178
+2019-10-01 05:43:59+00:00,view,5010323,serum,skincare.face.serum,Paula's Choice,False,46.5,False,46.5,512012747,edba15c7-8e48-ed3b,179
+2019-10-01 05:45:29+00:00,view,5004810,gift,skincare.sets.gift,Olay,True,52.71,False,52.71,512007705,d5944f9a-d44a-a297,180
+2019-10-01 05:46:39+00:00,view,5005550,mask,skincare.face.mask,Biore,False,18.01,False,18.01,512012747,edba15c7-8e48-ed3b,181
+2019-10-01 05:47:40+00:00,cart,5011359,moisturizer,skincare.face.moisturizer,Nivea,True,14.66,False,14.66,512007705,d5944f9a-d44a-a297,182
+2019-10-01 05:48:36+00:00,view,5010619,gift,skincare.sets.gift,Neutrogena,False,65.96,False,65.96,512005106,a1f1bc28-b8f1-d917,183
+2019-10-01 05:48:52+00:00,view,5000555,treatment,skincare.face.treatment,Sunday Riley,True,89.41,False,89.41,512012747,edba15c7-8e48-ed3b,184
+2019-10-01 05:49:00+00:00,purchase,5011359,moisturizer,skincare.face.moisturizer,Nivea,True,13.19,False,14.66,512007705,d5944f9a-d44a-a297,185
+2019-10-01 05:49:27+00:00,purchase,5013135,sunscreen,skincare.face.sunscreen,L'Oreal,False,17.48,False,19.42,512007705,d5944f9a-d44a-a297,186
+2019-10-01 05:49:51+00:00,view,5007881,serum,skincare.face.serum,Estee Lauder,False,75.03,False,75.03,512010187,1615b204-2439-379a,187
+2019-10-01 05:51:17+00:00,view,5001110,moisturizer,skincare.face.moisturizer,Estee Lauder,False,60.52,False,60.52,512001292,cc922a88-fd02-8fad,188
+2019-10-01 05:52:16+00:00,view,5004810,gift,skincare.sets.gift,Olay,False,52.71,False,52.71,512012747,edba15c7-8e48-ed3b,189
+2019-10-01 05:52:43+00:00,view,5009361,mask,skincare.face.mask,Laneige,False,28.25,False,28.25,512012747,edba15c7-8e48-ed3b,190
+2019-10-01 05:54:19+00:00,view,5012173,treatment,skincare.face.treatment,Dior,False,80.5,False,80.5,512005514,991ec9e8-52bf-860b,191
+2019-10-01 05:54:42+00:00,view,5014726,sunscreen,skincare.face.sunscreen,Kiehl's,False,16.38,False,16.38,512005106,a1f1bc28-b8f1-d917,192
+2019-10-01 05:56:01+00:00,view,5004588,moisturizer,skincare.face.moisturizer,Garnier,False,13.6,False,13.6,512012747,edba15c7-8e48-ed3b,194
+2019-10-01 05:56:48+00:00,view,5000111,moisturizer,skincare.face.moisturizer,The Ordinary,True,11.55,False,11.55,512006396,ab02d412-4ee3-7e3f,195
+2019-10-01 05:59:05+00:00,view,5013838,gift,skincare.sets.gift,Cosrx,False,48.58,False,48.58,512005106,a1f1bc28-b8f1-d917,196
+2019-10-01 05:59:09+00:00,view,5005143,sunscreen,skincare.face.sunscreen,Estee Lauder,False,37.73,False,37.73,512005514,991ec9e8-52bf-860b,197
+2019-10-01 06:09:38+00:00,view,5003774,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,39.89,False,39.89,512006396,ab02d412-4ee3-7e3f,198
+2019-10-01 06:09:51+00:00,view,5005217,serum,skincare.face.serum,Estee Lauder,False,71.64,False,71.64,512006396,ab02d412-4ee3-7e3f,199
+2019-10-01 06:10:03+00:00,view,5010434,cleanser,skincare.face.cleanser,Clinique,False,23.02,False,23.02,512010187,1615b204-2439-379a,200
+2019-10-01 06:12:24+00:00,view,5001073,moisturizer,skincare.face.moisturizer,Estee Lauder,False,71.64,False,71.64,512006396,ab02d412-4ee3-7e3f,201
+2019-10-01 06:14:23+00:00,view,5001443,moisturizer,skincare.face.moisturizer,Cosrx,False,26.41,False,26.41,512010187,1615b204-2439-379a,202
+2019-10-01 06:14:25+00:00,view,5004773,serum,skincare.face.serum,The Ordinary,True,17.49,False,17.49,512006396,ab02d412-4ee3-7e3f,203
+2019-10-01 06:15:10+00:00,cart,5012173,treatment,skincare.face.treatment,Dior,False,80.5,False,80.5,512005514,991ec9e8-52bf-860b,204
+2019-10-01 06:15:43+00:00,cart,5001110,moisturizer,skincare.face.moisturizer,Estee Lauder,False,60.52,False,60.52,512001292,cc922a88-fd02-8fad,205
+2019-10-01 06:16:23+00:00,purchase,5001110,moisturizer,skincare.face.moisturizer,Estee Lauder,False,60.52,False,60.52,512001292,cc922a88-fd02-8fad,206
+2019-10-01 06:16:59+00:00,purchase,5005143,sunscreen,skincare.face.sunscreen,Estee Lauder,False,37.73,False,37.73,512005514,991ec9e8-52bf-860b,207
+2019-10-01 06:17:11+00:00,purchase,5012173,treatment,skincare.face.treatment,Dior,True,80.5,False,80.5,512005514,991ec9e8-52bf-860b,208
+2019-10-01 06:17:25+00:00,purchase,5014726,sunscreen,skincare.face.sunscreen,Kiehl's,True,16.38,False,16.38,512005106,a1f1bc28-b8f1-d917,209
+2019-10-01 06:25:19+00:00,cart,5001443,moisturizer,skincare.face.moisturizer,Cosrx,False,26.41,False,26.41,512010187,1615b204-2439-379a,210
+2019-10-01 06:25:55+00:00,cart,5004773,serum,skincare.face.serum,The Ordinary,False,17.49,False,17.49,512006396,ab02d412-4ee3-7e3f,211
+2019-10-01 06:27:01+00:00,purchase,5004773,serum,skincare.face.serum,The Ordinary,False,12.24,False,17.49,512006396,ab02d412-4ee3-7e3f,212
+2019-10-01 06:27:21+00:00,purchase,5001073,moisturizer,skincare.face.moisturizer,Estee Lauder,False,50.15,False,71.64,512006396,ab02d412-4ee3-7e3f,213
+2019-10-01 06:27:38+00:00,purchase,5001443,moisturizer,skincare.face.moisturizer,Cosrx,False,23.77,False,26.41,512010187,1615b204-2439-379a,214
+2019-10-01 06:38:05+00:00,view,5005328,gift,skincare.sets.gift,Garnier,False,28.37,False,28.37,512007088,8f2d758a-1270-b732,215
+2019-10-01 06:43:25+00:00,view,5009879,cleanser,skincare.face.cleanser,Fenty Skin,False,21.19,False,21.19,512007088,8f2d758a-1270-b732,216
+2019-10-01 06:45:27+00:00,view,5000888,serum,skincare.face.serum,Neutrogena,False,51.06,False,51.06,512007088,8f2d758a-1270-b732,217
+2019-10-01 06:48:03+00:00,view,5000481,toner,skincare.face.toner,La Roche-Posay,False,23.21,False,23.21,512009307,282cc8da-ac0c-8b48,218
+2019-10-01 06:49:34+00:00,view,5006438,gift,skincare.sets.gift,The Ordinary,False,44.38,False,44.38,512007088,8f2d758a-1270-b732,219
+2019-10-01 06:50:49+00:00,view,5011692,moisturizer,skincare.face.moisturizer,Olay,False,17.18,False,17.18,512007088,8f2d758a-1270-b732,220
+2019-10-01 06:53:04+00:00,view,5008917,gift,skincare.sets.gift,Sunday Riley,False,163.25,False,163.25,512007088,8f2d758a-1270-b732,221
+2019-10-01 06:57:58+00:00,view,5011137,moisturizer,skincare.face.moisturizer,Olay,False,26.67,False,26.67,512003691,b6c0dfbd-d8da-d2e8,222
+2019-10-01 06:59:03+00:00,cart,5006438,gift,skincare.sets.gift,The Ordinary,False,44.38,False,44.38,512007088,8f2d758a-1270-b732,223
+2019-10-01 06:59:54+00:00,cart,5008917,gift,skincare.sets.gift,Sunday Riley,False,163.25,False,163.25,512007088,8f2d758a-1270-b732,224
+2019-10-01 07:01:04+00:00,purchase,5008917,gift,skincare.sets.gift,Sunday Riley,False,163.25,True,163.25,512007088,8f2d758a-1270-b732,225
+2019-10-01 07:01:04+00:00,purchase,5006438,gift,skincare.sets.gift,The Ordinary,False,31.07,False,44.38,512007088,8f2d758a-1270-b732,226
+2019-10-01 07:10:09+00:00,view,5010767,moisturizer,skincare.face.moisturizer,Innisfree,False,21.59,False,21.59,512003691,b6c0dfbd-d8da-d2e8,227
+2019-10-01 07:10:26+00:00,cart,5010767,moisturizer,skincare.face.moisturizer,Innisfree,False,21.59,False,21.59,512003691,b6c0dfbd-d8da-d2e8,228
+2019-10-01 07:12:21+00:00,purchase,5000481,toner,skincare.face.toner,La Roche-Posay,False,23.21,False,23.21,512009307,282cc8da-ac0c-8b48,229
+2019-10-01 07:12:29+00:00,purchase,5010767,moisturizer,skincare.face.moisturizer,Innisfree,False,21.59,False,21.59,512003691,b6c0dfbd-d8da-d2e8,230
+2019-10-01 07:21:03+00:00,view,5002368,mask,skincare.face.mask,L'Oreal,False,23.03,False,23.03,512008094,8b75597e-5202-95c1,231
+2019-10-01 07:28:47+00:00,view,5006327,moisturizer,skincare.face.moisturizer,Fenty Skin,True,37.63,False,37.63,512006610,fe207958-a4c3-cb90,232
+2019-10-01 07:33:26+00:00,view,5010212,cleanser,skincare.face.cleanser,unknown,True,9.85,False,9.85,512008094,8b75597e-5202-95c1,233
+2019-10-01 07:36:54+00:00,view,5008732,moisturizer,skincare.face.moisturizer,Laneige,False,46.66,False,46.66,512006610,fe207958-a4c3-cb90,234
+2019-10-01 07:39:00+00:00,view,5004403,serum,skincare.face.serum,Neutrogena,False,35.92,False,35.92,512010554,6c74d6f8-8584-ca19,235
+2019-10-01 07:41:36+00:00,view,5001924,serum,skincare.face.serum,Cosrx,False,31.68,False,31.68,512008580,f4e8b9a7-b9d8-c751,236
+2019-10-01 07:45:52+00:00,view,5010397,cleanser,skincare.face.cleanser,Cosrx,False,12.15,False,12.15,512008094,8b75597e-5202-95c1,237
+2019-10-01 07:50:06+00:00,cart,5008732,moisturizer,skincare.face.moisturizer,Laneige,False,46.66,False,46.66,512006610,fe207958-a4c3-cb90,238
+2019-10-01 07:50:56+00:00,purchase,5008732,moisturizer,skincare.face.moisturizer,Laneige,True,41.99,False,46.66,512006610,fe207958-a4c3-cb90,239
+2019-10-01 07:54:52+00:00,view,5002220,serum,skincare.face.serum,Drunk Elephant,False,96.56,False,96.56,512014825,57e566dc-4996-87ae,240
+2019-10-01 07:56:21+00:00,view,5013912,mask,skincare.face.mask,CeraVe,False,23.72,False,23.72,512008580,f4e8b9a7-b9d8-c751,241
+2019-10-01 07:56:22+00:00,view,5011655,moisturizer,skincare.face.moisturizer,CeraVe,False,27.88,False,27.88,512010554,6c74d6f8-8584-ca19,242
+2019-10-01 07:58:03+00:00,view,5014023,sunscreen,skincare.face.sunscreen,Estee Lauder,False,39.64,False,39.64,512014825,57e566dc-4996-87ae,243
+2019-10-01 07:59:18+00:00,cart,5010397,cleanser,skincare.face.cleanser,Cosrx,False,12.15,False,12.15,512008094,8b75597e-5202-95c1,244
+2019-10-01 07:59:29+00:00,view,5000629,moisturizer,skincare.face.moisturizer,L'Oreal,False,24.3,False,24.3,512008580,f4e8b9a7-b9d8-c751,245
+2019-10-01 08:00:37+00:00,purchase,5010397,cleanser,skincare.face.cleanser,Cosrx,False,12.15,False,12.15,512008094,8b75597e-5202-95c1,246
+2019-10-01 08:01:25+00:00,view,5005920,serum,skincare.face.serum,L'Oreal,False,36.5,False,36.5,512016590,262f651b-3f1a-d068,247
+2019-10-01 08:01:52+00:00,view,5010397,cleanser,skincare.face.cleanser,Cosrx,True,12.15,False,12.15,512008580,f4e8b9a7-b9d8-c751,248
+2019-10-01 08:02:30+00:00,view,5007585,toner,skincare.face.toner,Olay,False,9.07,False,9.07,512008299,bf9c6568-3ac6-4867,249
+2019-10-01 08:02:31+00:00,view,5013764,treatment,skincare.face.treatment,Olay,False,23.79,False,23.79,512014825,57e566dc-4996-87ae,250
+2019-10-01 08:03:07+00:00,view,5010878,toner,skincare.face.toner,La Roche-Posay,True,18.24,False,18.24,512008299,bf9c6568-3ac6-4867,251
+2019-10-01 08:03:47+00:00,view,5003663,sunscreen,skincare.face.sunscreen,Paula's Choice,False,35.43,False,35.43,512014825,57e566dc-4996-87ae,252
+2019-10-01 08:06:24+00:00,view,5013135,sunscreen,skincare.face.sunscreen,L'Oreal,False,19.42,False,19.42,512016590,262f651b-3f1a-d068,253
+2019-10-01 08:06:54+00:00,cart,5013135,sunscreen,skincare.face.sunscreen,L'Oreal,False,19.42,False,19.42,512016590,262f651b-3f1a-d068,254
+2019-10-01 08:08:06+00:00,view,5001924,serum,skincare.face.serum,Cosrx,False,31.68,False,31.68,512014825,57e566dc-4996-87ae,255
+2019-10-01 08:08:51+00:00,view,5010915,serum,skincare.face.serum,Clinique,False,58.08,False,58.08,512007024,1df08dc2-46d5-d0d3,256
+2019-10-01 08:09:34+00:00,purchase,5011655,moisturizer,skincare.face.moisturizer,CeraVe,False,25.09,False,27.88,512010554,6c74d6f8-8584-ca19,257
+2019-10-01 08:09:40+00:00,view,5009472,moisturizer,skincare.face.moisturizer,La Roche-Posay,False,39.06,False,39.06,512008580,f4e8b9a7-b9d8-c751,258
+2019-10-01 08:10:55+00:00,view,5000629,moisturizer,skincare.face.moisturizer,L'Oreal,False,24.3,False,24.3,512016590,262f651b-3f1a-d068,259
+2019-10-01 08:12:36+00:00,view,5010582,toner,skincare.face.toner,Dior,False,34.37,False,34.37,512016590,262f651b-3f1a-d068,260
+2019-10-01 08:14:22+00:00,view,5005661,moisturizer,skincare.face.moisturizer,Nivea,False,9.99,False,9.99,512008580,f4e8b9a7-b9d8-c751,261
+2019-10-01 08:15:48+00:00,view,5011322,sunscreen,skincare.face.sunscreen,Fenty Skin,False,34.59,False,34.59,512014035,ba1f268b-b639-30de,262
+2019-10-01 08:16:04+00:00,view,5008177,serum,skincare.face.serum,Dior,False,99.75,False,99.75,512007024,1df08dc2-46d5-d0d3,263
+2019-10-01 08:16:45+00:00,cart,5013912,mask,skincare.face.mask,CeraVe,False,23.72,False,23.72,512008580,f4e8b9a7-b9d8-c751,264
+2019-10-01 08:17:49+00:00,purchase,5013912,mask,skincare.face.mask,CeraVe,False,21.35,False,23.72,512008580,f4e8b9a7-b9d8-c751,265
+2019-10-01 08:17:53+00:00,purchase,5009472,moisturizer,skincare.face.moisturizer,La Roche-Posay,False,35.15,False,39.06,512008580,f4e8b9a7-b9d8-c751,266
+2019-10-01 08:18:21+00:00,view,5002368,mask,skincare.face.mask,L'Oreal,False,23.03,False,23.03,512014035,ba1f268b-b639-30de,267
+2019-10-01 08:20:28+00:00,cart,5010878,toner,skincare.face.toner,La Roche-Posay,False,18.24,False,18.24,512008299,bf9c6568-3ac6-4867,268
+2019-10-01 08:21:28+00:00,purchase,5007585,toner,skincare.face.toner,Olay,False,8.16,False,9.07,512008299,bf9c6568-3ac6-4867,269
+2019-10-01 08:21:34+00:00,purchase,5010878,toner,skincare.face.toner,La Roche-Posay,False,16.42,False,18.24,512008299,bf9c6568-3ac6-4867,270
+2019-10-01 08:22:41+00:00,view,5007622,cleanser,skincare.face.cleanser,Laneige,True,18.74,False,18.74,512014035,ba1f268b-b639-30de,271
+2019-10-01 08:23:55+00:00,view,5012062,moisturizer,skincare.face.moisturizer,unknown,True,50.15,False,50.15,512014035,ba1f268b-b639-30de,272
+2019-10-01 08:26:23+00:00,view,5011322,sunscreen,skincare.face.sunscreen,Fenty Skin,False,34.59,False,34.59,512014035,ba1f268b-b639-30de,273
+2019-10-01 08:30:03+00:00,view,5009879,cleanser,skincare.face.cleanser,Fenty Skin,True,21.19,False,21.19,512014035,ba1f268b-b639-30de,274
+2019-10-01 08:34:06+00:00,view,5010767,moisturizer,skincare.face.moisturizer,Innisfree,False,21.59,False,21.59,512009039,d441e801-2a78-ce00,275
+2019-10-01 08:35:16+00:00,view,5012247,mask,skincare.face.mask,Kiehl's,False,27.92,False,27.92,512014035,ba1f268b-b639-30de,276
+2019-10-01 08:39:15+00:00,view,5014726,sunscreen,skincare.face.sunscreen,Kiehl's,False,16.38,False,16.38,512014035,ba1f268b-b639-30de,277
+2019-10-01 08:39:45+00:00,cart,5008177,serum,skincare.face.serum,Dior,True,99.75,False,99.75,512007024,1df08dc2-46d5-d0d3,278
+2019-10-01 08:41:29+00:00,purchase,5008177,serum,skincare.face.serum,Dior,False,89.78,False,99.75,512007024,1df08dc2-46d5-d0d3,279
+2019-10-01 08:41:48+00:00,view,5007141,sunscreen,skincare.face.sunscreen,Cosrx,False,14.76,False,14.76,512014035,ba1f268b-b639-30de,280
+2019-10-01 08:46:37+00:00,view,5009916,mask,skincare.face.mask,Cetaphil,False,24.79,False,24.79,512014035,ba1f268b-b639-30de,281
+2019-10-01 08:49:42+00:00,view,5007881,serum,skincare.face.serum,Estee Lauder,False,75.03,False,75.03,512009039,d441e801-2a78-ce00,282
+2019-10-01 08:52:36+00:00,view,5003330,mask,skincare.face.mask,unknown,True,21.45,False,21.45,512014035,512014035-1,283
+2019-10-01 09:10:51+00:00,cart,5007881,serum,skincare.face.serum,Estee Lauder,False,75.03,False,75.03,512009039,d441e801-2a78-ce00,284
+2019-10-01 09:13:00+00:00,purchase,5007881,serum,skincare.face.serum,Estee Lauder,False,75.03,False,75.03,512009039,d441e801-2a78-ce00,285
+2019-10-01 09:57:56+00:00,view,5014171,cleanser,skincare.face.cleanser,Paula's Choice,True,19.99,False,19.99,512006950,54469ac4-ca15-9bd1,286
+2019-10-01 10:14:32+00:00,view,5014689,treatment,skincare.face.treatment,Laneige,False,53.75,False,53.75,512006950,54469ac4-ca15-9bd1,287
+2019-10-01 10:16:26+00:00,view,5009472,moisturizer,skincare.face.moisturizer,La Roche-Posay,False,39.06,False,39.06,512006950,54469ac4-ca15-9bd1,288
+2019-10-01 10:21:32+00:00,view,5009694,serum,skincare.face.serum,Dior,False,75.84,False,75.84,512007249,ddd05979-2ea3-0792,289
+2019-10-01 10:29:00+00:00,view,5012987,toner,skincare.face.toner,The Ordinary,False,10.46,False,10.46,512004155,432a557e-bd17-d8d2,290
+2019-10-01 10:29:30+00:00,cart,5014689,treatment,skincare.face.treatment,Laneige,False,53.75,False,53.75,512006950,54469ac4-ca15-9bd1,291
+2019-10-01 10:31:11+00:00,view,5011248,moisturizer,skincare.face.moisturizer,Maybelline,False,51.54,False,51.54,512007249,ddd05979-2ea3-0792,292
+2019-10-01 10:31:50+00:00,purchase,5014689,treatment,skincare.face.treatment,Laneige,False,37.62,False,53.75,512006950,54469ac4-ca15-9bd1,293
+2019-10-01 10:31:54+00:00,purchase,5009472,moisturizer,skincare.face.moisturizer,La Roche-Posay,False,27.34,False,39.06,512006950,54469ac4-ca15-9bd1,294
+2019-10-01 10:35:46+00:00,view,5013098,cleanser,skincare.face.cleanser,Paula's Choice,True,30.63,False,30.63,512009924,363cf557-c1a0-c1b4,296
+2019-10-01 10:44:42+00:00,view,5008029,mask,skincare.face.mask,Dior,True,43.56,False,43.56,512007249,ddd05979-2ea3-0792,297
+2019-10-01 10:47:48+00:00,view,5010915,serum,skincare.face.serum,Clinique,False,58.08,False,58.08,512009924,363cf557-c1a0-c1b4,298
+2019-10-01 10:48:13+00:00,cart,5012987,toner,skincare.face.toner,The Ordinary,False,10.46,False,10.46,512004155,432a557e-bd17-d8d2,299
+2019-10-01 10:49:11+00:00,purchase,5012987,toner,skincare.face.toner,The Ordinary,False,9.41,False,10.46,512004155,432a557e-bd17-d8d2,300
+2019-10-01 10:49:16+00:00,view,5009657,serum,skincare.face.serum,Biore,False,21.03,False,21.03,512009924,363cf557-c1a0-c1b4,301
+2019-10-01 10:51:38+00:00,purchase,5011248,moisturizer,skincare.face.moisturizer,Maybelline,False,30.92,False,51.54,512007249,ddd05979-2ea3-0792,302
+2019-10-01 10:52:15+00:00,cart,5013098,cleanser,skincare.face.cleanser,Paula's Choice,False,30.63,False,30.63,512009924,363cf557-c1a0-c1b4,303
+2019-10-01 10:53:56+00:00,purchase,5013098,cleanser,skincare.face.cleanser,Paula's Choice,False,30.63,True,30.63,512009924,363cf557-c1a0-c1b4,304
+2019-10-01 10:55:51+00:00,view,5010878,toner,skincare.face.toner,La Roche-Posay,False,18.24,False,18.24,512010492,69beb0d0-9e98-0233,305
+2019-10-01 10:59:56+00:00,view,5006734,mask,skincare.face.mask,Innisfree,False,14.58,False,14.58,512010492,69beb0d0-9e98-0233,307
+2019-10-01 11:02:01+00:00,view,5002886,cleanser,skincare.face.cleanser,CeraVe,False,17.42,False,17.42,512013148,094b33dd-cc4e-b8c8,308
+2019-10-01 11:02:54+00:00,view,5001036,serum,skincare.face.serum,Dior,False,82.86,False,82.86,512010492,69beb0d0-9e98-0233,309
+2019-10-01 11:06:15+00:00,view,5004144,sunscreen,skincare.face.sunscreen,unknown,True,13.34,False,13.34,512013148,094b33dd-cc4e-b8c8,310
+2019-10-01 11:06:27+00:00,view,5006660,toner,skincare.face.toner,Maybelline,False,14.56,False,14.56,512013148,094b33dd-cc4e-b8c8,311
+2019-10-01 11:07:33+00:00,view,5007104,serum,skincare.face.serum,Paula's Choice,False,50.63,False,50.63,512013148,094b33dd-cc4e-b8c8,312
+2019-10-01 11:18:39+00:00,cart,5006734,mask,skincare.face.mask,Innisfree,False,14.58,False,14.58,512010492,69beb0d0-9e98-0233,313
+2019-10-01 11:20:12+00:00,purchase,5006734,mask,skincare.face.mask,Innisfree,False,14.58,False,14.58,512010492,69beb0d0-9e98-0233,314
+2019-10-01 11:30:24+00:00,view,5001702,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,25.31,False,25.31,512001206,2c7ab56b-65fd-033d,315
+2019-10-01 11:47:08+00:00,view,5003811,serum,skincare.face.serum,L'Oreal,False,31.38,False,31.38,512011506,05535e94-b868-a436,316
+2019-10-01 11:51:29+00:00,cart,5001702,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,25.31,False,25.31,512001206,2c7ab56b-65fd-033d,317
+2019-10-01 11:51:57+00:00,purchase,5001702,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,22.78,False,25.31,512001206,2c7ab56b-65fd-033d,318
+2019-10-01 11:59:48+00:00,cart,5003811,serum,skincare.face.serum,L'Oreal,False,31.38,False,31.38,512011506,05535e94-b868-a436,319
+2019-10-01 12:00:31+00:00,purchase,5003811,serum,skincare.face.serum,L'Oreal,False,31.38,True,31.38,512011506,05535e94-b868-a436,320
+2019-10-01 12:08:55+00:00,view,5002886,cleanser,skincare.face.cleanser,CeraVe,False,17.42,False,17.42,512004798,bba9c3ef-e514-9898,321
+2019-10-01 12:11:26+00:00,view,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512014535,512014535-1,322
+2019-10-01 12:14:51+00:00,view,5000814,sunscreen,skincare.face.sunscreen,Estee Lauder,False,32.08,False,32.08,512014535,b22e0893-8886-0ede,323
+2019-10-01 12:20:24+00:00,view,5000666,moisturizer,skincare.face.moisturizer,Clinique,False,27.64,False,27.64,512014535,b22e0893-8886-0ede,324
+2019-10-01 12:20:54+00:00,cart,5000666,moisturizer,skincare.face.moisturizer,Clinique,False,27.64,False,27.64,512014535,b22e0893-8886-0ede,325
+2019-10-01 12:21:02+00:00,view,5011581,mask,skincare.face.mask,Paula's Choice,False,21.93,False,21.93,512003865,eb140ba1-be5e-fb7e,326
+2019-10-01 12:22:04+00:00,view,5013764,treatment,skincare.face.treatment,Olay,False,23.79,False,23.79,512004798,bba9c3ef-e514-9898,327
+2019-10-01 12:25:11+00:00,view,5009546,gift,skincare.sets.gift,Drunk Elephant,False,137.19,False,137.19,512014535,b22e0893-8886-0ede,328
+2019-10-01 12:25:33+00:00,view,5002553,moisturizer,skincare.face.moisturizer,Neutrogena,False,29.62,False,29.62,512014535,b22e0893-8886-0ede,329
+2019-10-01 12:25:48+00:00,view,5002849,gift,skincare.sets.gift,Dior,True,139.37,False,139.37,512000865,fd37e1df-2348-26cd,330
+2019-10-01 12:26:00+00:00,view,5009028,cleanser,skincare.face.cleanser,Drunk Elephant,False,20.2,False,20.2,512004798,bba9c3ef-e514-9898,331
+2019-10-01 12:26:50+00:00,view,5000222,mask,skincare.face.mask,Laneige,False,16.68,False,16.68,512014535,b22e0893-8886-0ede,332
+2019-10-01 12:27:04+00:00,view,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,False,36.89,512003865,eb140ba1-be5e-fb7e,333
+2019-10-01 12:30:25+00:00,view,5003145,sunscreen,skincare.face.sunscreen,Garnier,False,20.33,False,20.33,512000865,fd37e1df-2348-26cd,334
+2019-10-01 12:31:15+00:00,view,5000888,serum,skincare.face.serum,Neutrogena,False,51.06,False,51.06,512003865,eb140ba1-be5e-fb7e,335
+2019-10-01 12:32:08+00:00,view,5009990,cleanser,skincare.face.cleanser,Neutrogena,False,11.31,False,11.31,512014535,b22e0893-8886-0ede,336
+2019-10-01 12:33:33+00:00,view,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,False,36.89,512004798,bba9c3ef-e514-9898,337
+2019-10-01 12:34:59+00:00,view,5004070,sunscreen,skincare.face.sunscreen,unknown,True,34.83,False,34.83,512000865,fd37e1df-2348-26cd,338
+2019-10-01 12:35:23+00:00,view,5013098,cleanser,skincare.face.cleanser,Paula's Choice,False,30.63,False,30.63,512014535,b22e0893-8886-0ede,339
+2019-10-01 12:37:39+00:00,cart,5009324,cleanser,skincare.face.cleanser,Dior,True,36.89,False,36.89,512003865,eb140ba1-be5e-fb7e,340
+2019-10-01 12:38:43+00:00,purchase,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,False,36.89,512003865,eb140ba1-be5e-fb7e,341
+2019-10-01 12:38:56+00:00,view,5007548,toner,skincare.face.toner,Cosrx,False,16.04,False,16.04,512000865,fd37e1df-2348-26cd,342
+2019-10-01 12:41:07+00:00,view,5008547,moisturizer,skincare.face.moisturizer,Fenty Skin,False,35.42,False,35.42,512014535,b22e0893-8886-0ede,343
+2019-10-01 12:41:57+00:00,cart,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,False,36.89,512004798,bba9c3ef-e514-9898,344
+2019-10-01 12:42:37+00:00,cart,5009028,cleanser,skincare.face.cleanser,Drunk Elephant,False,20.2,False,20.2,512004798,bba9c3ef-e514-9898,345
+2019-10-01 12:43:52+00:00,view,5009583,serum,skincare.face.serum,Laneige,False,35.06,False,35.06,512014535,b22e0893-8886-0ede,346
+2019-10-01 12:43:59+00:00,purchase,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,True,36.89,512004798,bba9c3ef-e514-9898,347
+2019-10-01 12:44:01+00:00,purchase,5009028,cleanser,skincare.face.cleanser,Drunk Elephant,False,18.18,False,20.2,512004798,bba9c3ef-e514-9898,348
+2019-10-01 12:52:51+00:00,view,5008806,moisturizer,skincare.face.moisturizer,Cosrx,False,25.9,False,25.9,512000865,fd37e1df-2348-26cd,349
+2019-10-01 12:53:30+00:00,view,5010693,toner,skincare.face.toner,Biore,False,12.96,False,12.96,512000865,fd37e1df-2348-26cd,350
+2019-10-01 12:55:06+00:00,cart,5008806,moisturizer,skincare.face.moisturizer,Cosrx,False,25.9,False,25.9,512000865,512000865-1,351
+2019-10-01 12:56:48+00:00,purchase,5008806,moisturizer,skincare.face.moisturizer,Cosrx,False,25.9,False,25.9,512000865,fd37e1df-2348-26cd,352
+2019-10-01 12:57:06+00:00,purchase,5010693,toner,skincare.face.toner,Biore,True,12.96,False,12.96,512000865,fd37e1df-2348-26cd,353
+2019-10-01 13:02:16+00:00,view,5008806,moisturizer,skincare.face.moisturizer,Cosrx,False,25.9,False,25.9,512008615,810b7fa1-9ac6-36cb,354
+2019-10-01 13:10:56+00:00,view,5003071,cleanser,skincare.face.cleanser,Kiehl's,True,18.83,False,18.83,512008615,810b7fa1-9ac6-36cb,355
+2019-10-01 13:17:34+00:00,view,5000814,sunscreen,skincare.face.sunscreen,Estee Lauder,False,32.08,False,32.08,512008615,810b7fa1-9ac6-36cb,356
+2019-10-01 13:37:57+00:00,cart,5000814,sunscreen,skincare.face.sunscreen,Estee Lauder,False,32.08,False,32.08,512008615,810b7fa1-9ac6-36cb,357
+2019-10-01 13:39:03+00:00,purchase,5000814,sunscreen,skincare.face.sunscreen,Estee Lauder,False,32.08,False,32.08,512008615,810b7fa1-9ac6-36cb,358
+2019-10-01 13:43:36+00:00,view,5013764,treatment,skincare.face.treatment,Olay,False,23.79,False,23.79,512006447,c8b89336-4bf3-5704,359
+2019-10-01 13:46:44+00:00,view,5002590,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,30.23,False,30.23,512003250,679b9c69-0783-e548,360
+2019-10-01 13:47:32+00:00,view,5001591,toner,skincare.face.toner,unknown,True,45.54,False,45.54,512016854,96769fa3-c90d-07aa,361
+2019-10-01 13:51:26+00:00,view,5005476,cleanser,skincare.face.cleanser,Olay,False,14.49,False,14.49,512016854,96769fa3-c90d-07aa,362
+2019-10-01 13:52:35+00:00,view,5011581,mask,skincare.face.mask,Paula's Choice,False,21.93,False,21.93,512003597,2c72aeed-653c-eb8f,363
+2019-10-01 13:53:09+00:00,view,5005291,moisturizer,skincare.face.moisturizer,Drunk Elephant,False,54.88,False,54.88,512003250,679b9c69-0783-e548,364
+2019-10-01 13:54:10+00:00,view,5012136,mask,skincare.face.mask,Nivea,False,13.72,False,13.72,512016854,96769fa3-c90d-07aa,365
+2019-10-01 13:54:20+00:00,view,5000666,moisturizer,skincare.face.moisturizer,Clinique,False,27.64,False,27.64,512003597,2c72aeed-653c-eb8f,366
+2019-10-01 13:57:48+00:00,view,5001110,moisturizer,skincare.face.moisturizer,Estee Lauder,False,60.52,False,60.52,512003597,2c72aeed-653c-eb8f,367
+2019-10-01 13:58:31+00:00,view,5001184,treatment,skincare.face.treatment,Laneige,False,54.24,False,54.24,512003250,679b9c69-0783-e548,368
+2019-10-01 13:59:15+00:00,view,5004773,serum,skincare.face.serum,The Ordinary,False,17.49,False,17.49,512016854,96769fa3-c90d-07aa,369
+2019-10-01 13:59:26+00:00,view,5005772,treatment,skincare.face.treatment,Olay,False,28.23,False,28.23,512003250,679b9c69-0783-e548,370
+2019-10-01 14:01:55+00:00,view,5004810,gift,skincare.sets.gift,Olay,False,52.71,False,52.71,512016854,96769fa3-c90d-07aa,371
+2019-10-01 14:07:48+00:00,view,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512003597,2c72aeed-653c-eb8f,372
+2019-10-01 14:09:58+00:00,cart,5005772,treatment,skincare.face.treatment,Olay,False,28.23,False,28.23,512003250,679b9c69-0783-e548,373
+2019-10-01 14:10:29+00:00,view,5002368,mask,skincare.face.mask,L'Oreal,False,23.03,False,23.03,512006447,c8b89336-4bf3-5704,374
+2019-10-01 14:10:38+00:00,cart,5002590,sunscreen,skincare.face.sunscreen,La Roche-Posay,True,30.23,False,30.23,512003250,679b9c69-0783-e548,375
+2019-10-01 14:11:55+00:00,purchase,5005772,treatment,skincare.face.treatment,Olay,False,16.94,False,28.23,512003250,679b9c69-0783-e548,376
+2019-10-01 14:11:59+00:00,purchase,5002590,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,18.14,False,30.23,512003250,679b9c69-0783-e548,377
+2019-10-01 14:15:25+00:00,view,5003663,sunscreen,skincare.face.sunscreen,Paula's Choice,False,35.43,False,35.43,512003597,2c72aeed-653c-eb8f,378
+2019-10-01 14:16:08+00:00,cart,5002368,mask,skincare.face.mask,L'Oreal,False,23.03,False,23.03,512006447,c8b89336-4bf3-5704,379
+2019-10-01 14:17:43+00:00,purchase,5002368,mask,skincare.face.mask,L'Oreal,False,18.42,False,23.03,512006447,c8b89336-4bf3-5704,380
+2019-10-01 14:24:04+00:00,view,5003626,moisturizer,skincare.face.moisturizer,Maybelline,False,25.09,False,25.09,512003597,2c72aeed-653c-eb8f,381
+2019-10-01 14:28:31+00:00,cart,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512003597,2c72aeed-653c-eb8f,382
+2019-10-01 14:30:23+00:00,purchase,5003626,moisturizer,skincare.face.moisturizer,Maybelline,False,25.09,True,25.09,512003597,2c72aeed-653c-eb8f,383
+2019-10-01 14:30:45+00:00,purchase,5010545,mask,skincare.face.mask,Biore,False,12.72,False,14.13,512003597,2c72aeed-653c-eb8f,384
+2019-10-01 14:41:04+00:00,view,5014504,sunscreen,skincare.face.sunscreen,CeraVe,False,14.21,False,14.21,512007293,6ae9fae7-5a31-3edb,385
+2019-10-01 14:48:42+00:00,view,5003034,serum,skincare.face.serum,Cosrx,True,34.54,False,34.54,512015115,0910540c-3a40-87e1,386
+2019-10-01 14:50:27+00:00,view,5008362,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,28.29,False,28.29,512015115,0910540c-3a40-87e1,387
+2019-10-01 14:53:41+00:00,view,5004144,sunscreen,skincare.face.sunscreen,unknown,True,13.34,False,13.34,512015115,0910540c-3a40-87e1,388
+2019-10-01 14:58:00+00:00,view,5002960,moisturizer,skincare.face.moisturizer,Dior,False,58.83,False,58.83,512015115,0910540c-3a40-87e1,389
+2019-10-01 14:59:00+00:00,view,5005291,moisturizer,skincare.face.moisturizer,Drunk Elephant,False,54.88,False,54.88,512006337,7388e134-aa82-75d7,390
+2019-10-01 14:59:02+00:00,cart,5014504,sunscreen,skincare.face.sunscreen,CeraVe,False,14.21,False,14.21,512007293,6ae9fae7-5a31-3edb,391
+2019-10-01 14:59:35+00:00,view,5007881,serum,skincare.face.serum,Estee Lauder,False,75.03,False,75.03,512015115,0910540c-3a40-87e1,392
+2019-10-01 15:01:09+00:00,purchase,5014504,sunscreen,skincare.face.sunscreen,CeraVe,False,14.21,False,14.21,512007293,6ae9fae7-5a31-3edb,393
+2019-10-01 15:05:35+00:00,view,5011581,mask,skincare.face.mask,Paula's Choice,True,21.93,False,21.93,512015115,0910540c-3a40-87e1,394
+2019-10-01 15:05:59+00:00,view,5003774,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,39.89,False,39.89,512015115,0910540c-3a40-87e1,395
+2019-10-01 15:07:59+00:00,view,5007918,cleanser,skincare.face.cleanser,unknown,True,10.63,False,10.63,512015115,0910540c-3a40-87e1,396
+2019-10-01 15:08:29+00:00,view,5012506,gift,skincare.sets.gift,The Ordinary,False,40.32,False,40.32,512015115,0910540c-3a40-87e1,397
+2019-10-01 15:09:54+00:00,view,5006660,toner,skincare.face.toner,Maybelline,False,14.56,False,14.56,512015115,0910540c-3a40-87e1,398
+2019-10-01 15:14:07+00:00,view,5007696,mask,skincare.face.mask,La Roche-Posay,False,18.29,False,18.29,512006337,7388e134-aa82-75d7,399
+2019-10-01 15:14:32+00:00,view,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512006337,7388e134-aa82-75d7,400
+2019-10-01 15:15:25+00:00,view,5011914,moisturizer,skincare.face.moisturizer,Paula's Choice,False,50.08,False,50.08,512015115,0910540c-3a40-87e1,401
+2019-10-01 15:21:00+00:00,view,5002405,gift,skincare.sets.gift,unknown,True,37.07,False,37.07,512006337,7388e134-aa82-75d7,402
+2019-10-01 15:21:43+00:00,view,5008473,mask,skincare.face.mask,Innisfree,False,29.22,False,29.22,512015282,41582f63-8c0a-8685,403
+2019-10-01 15:23:22+00:00,view,5004292,cleanser,skincare.face.cleanser,Paula's Choice,False,18.96,False,18.96,512015282,41582f63-8c0a-8685,404
+2019-10-01 15:24:42+00:00,view,5002701,gift,skincare.sets.gift,Garnier,True,48.68,False,48.68,512015282,41582f63-8c0a-8685,405
+2019-10-01 15:33:03+00:00,view,5003626,moisturizer,skincare.face.moisturizer,Maybelline,False,25.09,False,25.09,512003521,b3886a5f-f12c-e3f5,406
+2019-10-01 15:35:29+00:00,cart,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512006337,7388e134-aa82-75d7,407
+2019-10-01 15:36:03+00:00,cart,5002405,gift,skincare.sets.gift,unknown,True,37.07,False,37.07,512006337,7388e134-aa82-75d7,408
+2019-10-01 15:37:03+00:00,purchase,5008399,gift,skincare.sets.gift,CeraVe,False,61.12,False,87.32,512006337,7388e134-aa82-75d7,409
+2019-10-01 15:37:37+00:00,purchase,5002405,gift,skincare.sets.gift,unknown,True,25.95,False,37.07,512006337,7388e134-aa82-75d7,410
+2019-10-01 15:46:03+00:00,view,5011248,moisturizer,skincare.face.moisturizer,Maybelline,False,51.54,False,51.54,512003521,b3886a5f-f12c-e3f5,411
+2019-10-01 15:46:40+00:00,view,5000703,moisturizer,skincare.face.moisturizer,unknown,True,17.98,False,17.98,512005697,0a91a686-b3f6-5a12,412
+2019-10-01 15:48:29+00:00,view,5010656,serum,skincare.face.serum,Olay,True,18.7,False,18.7,512003521,b3886a5f-f12c-e3f5,413
+2019-10-01 15:48:47+00:00,view,5000962,moisturizer,skincare.face.moisturizer,Estee Lauder,False,57.77,False,57.77,512003521,b3886a5f-f12c-e3f5,414
+2019-10-01 15:54:50+00:00,cart,5011248,moisturizer,skincare.face.moisturizer,Maybelline,True,51.54,False,51.54,512003521,b3886a5f-f12c-e3f5,415
+2019-10-01 15:55:53+00:00,purchase,5003626,moisturizer,skincare.face.moisturizer,Maybelline,False,15.05,False,25.09,512003521,b3886a5f-f12c-e3f5,416
+2019-10-01 15:55:59+00:00,purchase,5011248,moisturizer,skincare.face.moisturizer,Maybelline,True,30.92,False,51.54,512003521,b3886a5f-f12c-e3f5,417
+2019-10-01 16:13:04+00:00,view,5007548,toner,skincare.face.toner,Cosrx,False,16.04,False,16.04,512003436,09e22110-5f03-912e,418
+2019-10-01 16:13:26+00:00,view,5000074,serum,skincare.face.serum,Drunk Elephant,True,80.61,False,80.61,512005697,0a91a686-b3f6-5a12,419
+2019-10-01 16:13:34+00:00,view,5007807,serum,skincare.face.serum,La Roche-Posay,False,56.7,False,56.7,512005697,0a91a686-b3f6-5a12,420
+2019-10-01 16:13:38+00:00,view,5007659,moisturizer,skincare.face.moisturizer,La Roche-Posay,True,31.07,False,31.07,512003436,09e22110-5f03-912e,421
+2019-10-01 16:18:14+00:00,view,5005032,toner,skincare.face.toner,Drunk Elephant,False,48.75,False,48.75,512005697,0a91a686-b3f6-5a12,422
+2019-10-01 16:21:21+00:00,purchase,5007659,moisturizer,skincare.face.moisturizer,La Roche-Posay,False,31.07,False,31.07,512003436,09e22110-5f03-912e,423
+2019-10-01 16:22:07+00:00,cart,5007807,serum,skincare.face.serum,La Roche-Posay,False,56.7,False,56.7,512005697,512005697-1,424
+2019-10-01 16:22:28+00:00,cart,5005032,toner,skincare.face.toner,Drunk Elephant,False,48.75,False,48.75,512005697,0a91a686-b3f6-5a12,425
+2019-10-01 16:23:20+00:00,purchase,5007807,serum,skincare.face.serum,La Roche-Posay,False,51.03,False,56.7,512005697,0a91a686-b3f6-5a12,426
+2019-10-01 16:23:33+00:00,purchase,5005032,toner,skincare.face.toner,Drunk Elephant,False,43.88,False,48.75,512005697,0a91a686-b3f6-5a12,427
+2019-10-01 16:26:58+00:00,view,5014393,cleanser,skincare.face.cleanser,Cetaphil,False,13.66,False,13.66,512002948,59905182-441f-e70f,428
+2019-10-01 16:38:32+00:00,view,5013986,moisturizer,skincare.face.moisturizer,Kiehl's,False,54.86,False,54.86,512002948,59905182-441f-e70f,429
+2019-10-01 16:42:21+00:00,view,5006031,treatment,skincare.face.treatment,Estee Lauder,False,77.13,False,77.13,512002948,59905182-441f-e70f,430
+2019-10-01 16:49:44+00:00,view,5003108,cleanser,skincare.face.cleanser,Paula's Choice,False,16.62,False,16.62,512002948,59905182-441f-e70f,431
+2019-10-01 16:52:07+00:00,view,5012543,gift,skincare.sets.gift,Laneige,False,97.04,False,97.04,512002948,59905182-441f-e70f,432
+2019-10-01 16:54:24+00:00,view,5009361,mask,skincare.face.mask,Laneige,False,28.25,False,28.25,512016594,dfce1f1a-9982-d327,433
+2019-10-01 16:57:13+00:00,cart,5013986,moisturizer,skincare.face.moisturizer,Kiehl's,False,54.86,False,54.86,512002948,59905182-441f-e70f,434
+2019-10-01 16:58:10+00:00,view,5014282,moisturizer,skincare.face.moisturizer,L'Oreal,False,35.12,False,35.12,512016594,dfce1f1a-9982-d327,435
+2019-10-01 16:58:12+00:00,cart,5003108,cleanser,skincare.face.cleanser,Paula's Choice,True,16.62,False,16.62,512002948,59905182-441f-e70f,436
+2019-10-01 16:58:38+00:00,purchase,5013986,moisturizer,skincare.face.moisturizer,Kiehl's,True,54.86,False,54.86,512002948,59905182-441f-e70f,437
+2019-10-01 16:58:55+00:00,purchase,5012543,gift,skincare.sets.gift,Laneige,False,97.04,False,97.04,512002948,59905182-441f-e70f,438
+2019-10-01 16:58:58+00:00,purchase,5003108,cleanser,skincare.face.cleanser,Paula's Choice,False,16.62,False,16.62,512002948,59905182-441f-e70f,439
+2019-10-01 16:59:03+00:00,view,5009509,gift,skincare.sets.gift,La Roche-Posay,False,76.01,False,76.01,512016594,dfce1f1a-9982-d327,440
+2019-10-01 16:59:49+00:00,view,5006253,serum,skincare.face.serum,L'Oreal,False,22.66,False,22.66,512014834,0397b16a-615d-2a26,441
+2019-10-01 17:01:33+00:00,view,5008288,serum,skincare.face.serum,unknown,True,27.04,False,27.04,512014834,0397b16a-615d-2a26,442
+2019-10-01 17:02:01+00:00,view,5014615,sunscreen,skincare.face.sunscreen,Estee Lauder,False,40.7,False,40.7,512016594,dfce1f1a-9982-d327,443
+2019-10-01 17:02:16+00:00,view,5009990,cleanser,skincare.face.cleanser,Neutrogena,True,11.31,False,11.31,512000857,a39cd11d-95dd-5231,444
+2019-10-01 17:05:50+00:00,view,5000518,serum,skincare.face.serum,Drunk Elephant,False,69.58,False,69.58,512014834,0397b16a-615d-2a26,445
+2019-10-01 17:06:23+00:00,view,5000074,serum,skincare.face.serum,Drunk Elephant,False,80.61,False,80.61,512016594,512016594-1,446
+2019-10-01 17:08:45+00:00,view,5006697,toner,skincare.face.toner,Paula's Choice,False,21.11,False,21.11,512000857,a39cd11d-95dd-5231,447
+2019-10-01 17:09:25+00:00,view,5003626,moisturizer,skincare.face.moisturizer,Maybelline,False,25.09,False,25.09,512016594,dfce1f1a-9982-d327,448
+2019-10-01 17:10:30+00:00,view,5000962,moisturizer,skincare.face.moisturizer,Estee Lauder,False,57.77,False,57.77,512000857,a39cd11d-95dd-5231,449
+2019-10-01 17:13:31+00:00,view,5012950,cleanser,skincare.face.cleanser,Innisfree,False,11.64,False,11.64,512016594,dfce1f1a-9982-d327,450
+2019-10-01 17:17:41+00:00,view,5014097,serum,skincare.face.serum,Dior,False,70.68,False,70.68,512016594,dfce1f1a-9982-d327,451
+2019-10-01 17:19:15+00:00,view,5002072,sunscreen,skincare.face.sunscreen,L'Oreal,False,17.31,False,17.31,512015956,97634da6-8070-d0f2,452
+2019-10-01 17:20:18+00:00,view,5000925,moisturizer,skincare.face.moisturizer,Olay,False,16.83,False,16.83,512016594,dfce1f1a-9982-d327,453
+2019-10-01 17:20:58+00:00,view,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512016594,dfce1f1a-9982-d327,454
+2019-10-01 17:21:00+00:00,purchase,5000962,moisturizer,skincare.face.moisturizer,Estee Lauder,False,57.77,False,57.77,512000857,a39cd11d-95dd-5231,455
+2019-10-01 17:23:43+00:00,view,5013838,gift,skincare.sets.gift,Cosrx,False,48.58,False,48.58,512016594,dfce1f1a-9982-d327,456
+2019-10-01 17:24:08+00:00,view,5005550,mask,skincare.face.mask,Biore,True,18.01,False,18.01,512001166,476a6435-cdde-58cf,457
+2019-10-01 17:24:59+00:00,view,5001554,moisturizer,skincare.face.moisturizer,Neutrogena,False,26.62,False,26.62,512015956,97634da6-8070-d0f2,458
+2019-10-01 17:25:29+00:00,cart,5001554,moisturizer,skincare.face.moisturizer,Neutrogena,False,26.62,False,26.62,512015956,512015956-1,459
+2019-10-01 17:25:49+00:00,view,5009102,serum,skincare.face.serum,L'Oreal,False,54.38,False,54.38,512001946,716fba5e-971e-8189,461
+2019-10-01 17:26:53+00:00,view,5007548,toner,skincare.face.toner,Cosrx,False,16.04,False,16.04,512002038,a18e7606-1e52-a2ee,462
+2019-10-01 17:28:58+00:00,view,5005032,toner,skincare.face.toner,Drunk Elephant,False,48.75,False,48.75,512016594,dfce1f1a-9982-d327,464
+2019-10-01 17:28:58+00:00,view,5002183,treatment,skincare.face.treatment,Olay,False,43.54,False,43.54,512015956,97634da6-8070-d0f2,463
+2019-10-01 17:29:07+00:00,view,5012062,moisturizer,skincare.face.moisturizer,unknown,True,50.15,False,50.15,512002038,a18e7606-1e52-a2ee,465
+2019-10-01 17:32:30+00:00,view,5012580,mask,skincare.face.mask,L'Oreal,False,18.33,False,18.33,512015956,97634da6-8070-d0f2,466
+2019-10-01 17:33:44+00:00,view,5003145,sunscreen,skincare.face.sunscreen,Garnier,False,20.33,False,20.33,512015956,97634da6-8070-d0f2,467
+2019-10-01 17:34:00+00:00,view,5002701,gift,skincare.sets.gift,Garnier,True,48.68,False,48.68,512015956,97634da6-8070-d0f2,468
+2019-10-01 17:39:55+00:00,view,5004403,serum,skincare.face.serum,Neutrogena,False,35.92,False,35.92,512015956,97634da6-8070-d0f2,469
+2019-10-01 17:40:12+00:00,view,5009694,serum,skincare.face.serum,Dior,True,75.84,False,75.84,512002038,a18e7606-1e52-a2ee,470
+2019-10-01 17:40:42+00:00,view,5001961,serum,skincare.face.serum,Clinique,False,27.87,False,27.87,512013554,a4c077ad-c6e0-0aaa,471
+2019-10-01 17:44:45+00:00,view,5014208,serum,skincare.face.serum,La Roche-Posay,False,45.55,False,45.55,512015956,97634da6-8070-d0f2,472
+2019-10-01 17:44:47+00:00,view,5010582,toner,skincare.face.toner,Dior,False,34.37,False,34.37,512011580,0eb2c798-a0ac-8d20,473
+2019-10-01 17:45:20+00:00,cart,5009102,serum,skincare.face.serum,L'Oreal,False,54.38,False,54.38,512001946,716fba5e-971e-8189,474
+2019-10-01 17:45:35+00:00,view,5009731,treatment,skincare.face.treatment,Olay,False,48.68,False,48.68,512013554,a4c077ad-c6e0-0aaa,475
+2019-10-01 17:46:28+00:00,view,5013394,toner,skincare.face.toner,unknown,True,16.1,False,16.1,512015956,97634da6-8070-d0f2,476
+2019-10-01 17:46:46+00:00,purchase,5009102,serum,skincare.face.serum,L'Oreal,False,54.38,False,54.38,512001946,716fba5e-971e-8189,477
+2019-10-01 17:48:38+00:00,purchase,5005550,mask,skincare.face.mask,Biore,False,16.21,False,18.01,512001166,476a6435-cdde-58cf,478
+2019-10-01 17:48:43+00:00,cart,5009694,serum,skincare.face.serum,Dior,False,75.84,False,75.84,512002038,a18e7606-1e52-a2ee,479
+2019-10-01 17:49:36+00:00,purchase,5009694,serum,skincare.face.serum,Dior,False,68.26,False,75.84,512002038,a18e7606-1e52-a2ee,480
+2019-10-01 17:51:14+00:00,view,5007104,serum,skincare.face.serum,Paula's Choice,False,50.63,False,50.63,512013554,a4c077ad-c6e0-0aaa,481
+2019-10-01 17:54:03+00:00,view,5008695,moisturizer,skincare.face.moisturizer,unknown,True,40.7,False,40.7,512013554,a4c077ad-c6e0-0aaa,482
+2019-10-01 17:57:45+00:00,view,5005402,cleanser,skincare.face.cleanser,Drunk Elephant,True,18.88,False,18.88,512007493,701bc756-48fa-a8fe,483
+2019-10-01 17:57:58+00:00,view,5003515,sunscreen,skincare.face.sunscreen,CeraVe,False,25.41,False,25.41,512011580,0eb2c798-a0ac-8d20,484
+2019-10-01 18:00:26+00:00,view,5009176,cleanser,skincare.face.cleanser,The Ordinary,False,12.1,False,12.1,512011156,674b2152-2c23-4827,485
+2019-10-01 18:07:26+00:00,view,5005180,sunscreen,skincare.face.sunscreen,Olay,True,17.61,False,17.61,512005865,9d3fb78b-2e0d-97f7,486
+2019-10-01 18:08:59+00:00,cart,5009176,cleanser,skincare.face.cleanser,The Ordinary,False,12.1,False,12.1,512011156,674b2152-2c23-4827,487
+2019-10-01 18:09:54+00:00,view,5004736,serum,skincare.face.serum,Dior,False,100.05,False,100.05,512007686,aba6900e-fe43-3a71,488
+2019-10-01 18:10:10+00:00,purchase,5009176,cleanser,skincare.face.cleanser,The Ordinary,False,12.1,True,12.1,512011156,674b2152-2c23-4827,489
+2019-10-01 18:11:10+00:00,view,5010915,serum,skincare.face.serum,Clinique,False,58.08,False,58.08,512005865,9d3fb78b-2e0d-97f7,490
+2019-10-01 18:13:34+00:00,view,5000333,moisturizer,skincare.face.moisturizer,L'Oreal,False,23.57,False,23.57,512007493,701bc756-48fa-a8fe,491
+2019-10-01 18:16:50+00:00,view,5014541,moisturizer,skincare.face.moisturizer,Garnier,False,16.99,False,16.99,512011580,0eb2c798-a0ac-8d20,492
+2019-10-01 18:18:01+00:00,view,5003330,mask,skincare.face.mask,unknown,True,21.45,False,21.45,512007686,aba6900e-fe43-3a71,493
+2019-10-01 18:20:38+00:00,cart,5014541,moisturizer,skincare.face.moisturizer,Garnier,False,16.99,False,16.99,512011580,0eb2c798-a0ac-8d20,494
+2019-10-01 18:21:08+00:00,cart,5003515,sunscreen,skincare.face.sunscreen,CeraVe,False,25.41,False,25.41,512011580,0eb2c798-a0ac-8d20,495
+2019-10-01 18:22:21+00:00,purchase,5003515,sunscreen,skincare.face.sunscreen,CeraVe,True,25.41,False,25.41,512011580,0eb2c798-a0ac-8d20,496
+2019-10-01 18:22:41+00:00,purchase,5014541,moisturizer,skincare.face.moisturizer,Garnier,False,16.99,True,16.99,512011580,0eb2c798-a0ac-8d20,497
+2019-10-01 18:23:25+00:00,view,5007030,cleanser,skincare.face.cleanser,unknown,True,10.95,False,10.95,512007686,aba6900e-fe43-3a71,498
+2019-10-01 18:28:44+00:00,purchase,5010915,serum,skincare.face.serum,Clinique,False,46.46,False,58.08,512005865,9d3fb78b-2e0d-97f7,499
+2019-10-01 18:28:58+00:00,purchase,5003330,mask,skincare.face.mask,unknown,True,17.16,False,21.45,512007686,aba6900e-fe43-3a71,500
+2019-10-01 18:29:03+00:00,view,5009620,gift,skincare.sets.gift,L'Oreal,False,53.62,False,53.62,512007493,701bc756-48fa-a8fe,501
+2019-10-01 18:32:12+00:00,cart,5009620,gift,skincare.sets.gift,L'Oreal,True,53.62,False,53.62,512007493,701bc756-48fa-a8fe,502
+2019-10-01 18:32:33+00:00,cart,5000333,moisturizer,skincare.face.moisturizer,L'Oreal,False,23.57,False,23.57,512007493,701bc756-48fa-a8fe,503
+2019-10-01 18:33:59+00:00,purchase,5000333,moisturizer,skincare.face.moisturizer,L'Oreal,False,18.86,False,23.57,512007493,701bc756-48fa-a8fe,504
+2019-10-01 18:34:01+00:00,purchase,5009620,gift,skincare.sets.gift,L'Oreal,False,42.9,False,53.62,512007493,701bc756-48fa-a8fe,505
+2019-10-01 18:56:08+00:00,view,5000259,cleanser,skincare.face.cleanser,Maybelline,True,12.62,False,12.62,512002010,2532ed26-2aed-ef55,506
+2019-10-01 18:58:57+00:00,cart,5000259,cleanser,skincare.face.cleanser,Maybelline,False,12.62,False,12.62,512002010,2532ed26-2aed-ef55,507
+2019-10-01 19:00:29+00:00,purchase,5000259,cleanser,skincare.face.cleanser,Maybelline,False,7.57,False,12.62,512002010,2532ed26-2aed-ef55,508
+2019-10-01 19:05:06+00:00,view,5012987,toner,skincare.face.toner,The Ordinary,False,10.46,False,10.46,512011044,52cfad62-c954-d52c,509
+2019-10-01 19:15:45+00:00,view,5013912,mask,skincare.face.mask,CeraVe,False,23.72,False,23.72,512011044,52cfad62-c954-d52c,510
+2019-10-01 19:16:17+00:00,view,5002923,moisturizer,skincare.face.moisturizer,Dior,False,66.86,False,66.86,512011044,52cfad62-c954-d52c,511
+2019-10-01 19:19:25+00:00,view,5014615,sunscreen,skincare.face.sunscreen,Estee Lauder,False,40.7,False,40.7,512005701,5f11dfc0-e052-ca78,512
+2019-10-01 19:22:52+00:00,view,5014467,moisturizer,skincare.face.moisturizer,Cetaphil,False,27.8,False,27.8,512011044,52cfad62-c954-d52c,513
+2019-10-01 19:23:07+00:00,view,5007215,serum,skincare.face.serum,Clinique,True,44.31,False,44.31,512011044,52cfad62-c954-d52c,514
+2019-10-01 19:23:17+00:00,view,5009176,cleanser,skincare.face.cleanser,The Ordinary,False,12.1,False,12.1,512011044,52cfad62-c954-d52c,515
+2019-10-01 19:25:44+00:00,view,5001591,toner,skincare.face.toner,unknown,True,45.54,False,45.54,512014668,0d7ea6a8-750f-106d,516
+2019-10-01 19:27:03+00:00,view,5011544,serum,skincare.face.serum,La Roche-Posay,False,38.07,False,38.07,512014668,0d7ea6a8-750f-106d,517
+2019-10-01 19:27:38+00:00,view,5013283,serum,skincare.face.serum,Sunday Riley,False,122.63,False,122.63,512011044,52cfad62-c954-d52c,518
+2019-10-01 19:29:17+00:00,view,5005032,toner,skincare.face.toner,Drunk Elephant,False,48.75,False,48.75,512014668,0d7ea6a8-750f-106d,519
+2019-10-01 19:32:30+00:00,view,5007363,moisturizer,skincare.face.moisturizer,Cetaphil,False,22.1,False,22.1,512014668,0d7ea6a8-750f-106d,520
+2019-10-01 19:33:47+00:00,view,5003589,mask,skincare.face.mask,Paula's Choice,True,40.18,False,40.18,512011044,52cfad62-c954-d52c,521
+2019-10-01 19:34:27+00:00,view,5009028,cleanser,skincare.face.cleanser,Drunk Elephant,False,20.2,False,20.2,512014668,0d7ea6a8-750f-106d,522
+2019-10-01 19:38:08+00:00,view,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512014668,0d7ea6a8-750f-106d,523
+2019-10-01 19:38:16+00:00,cart,5007215,serum,skincare.face.serum,Clinique,False,44.31,False,44.31,512011044,52cfad62-c954-d52c,524
+2019-10-01 19:39:11+00:00,cart,5009176,cleanser,skincare.face.cleanser,The Ordinary,False,12.1,False,12.1,512011044,52cfad62-c954-d52c,525
+2019-10-01 19:39:33+00:00,purchase,5002923,moisturizer,skincare.face.moisturizer,Dior,False,66.86,False,66.86,512011044,52cfad62-c954-d52c,526
+2019-10-01 19:39:54+00:00,purchase,5009176,cleanser,skincare.face.cleanser,The Ordinary,False,12.1,False,12.1,512011044,52cfad62-c954-d52c,527
+2019-10-01 19:39:59+00:00,purchase,5007215,serum,skincare.face.serum,Clinique,False,44.31,False,44.31,512011044,52cfad62-c954-d52c,528
+2019-10-01 19:40:17+00:00,view,5011507,treatment,skincare.face.treatment,Nivea,False,24.07,False,24.07,512005701,5f11dfc0-e052-ca78,529
+2019-10-01 19:41:45+00:00,view,5012765,serum,skincare.face.serum,Paula's Choice,False,45.43,False,45.43,512005701,5f11dfc0-e052-ca78,530
+2019-10-01 19:54:40+00:00,view,5011174,cleanser,skincare.face.cleanser,Maybelline,False,9.7,False,9.7,512012914,5de04a95-f0f1-ca97,531
+2019-10-01 19:56:41+00:00,cart,5011507,treatment,skincare.face.treatment,Nivea,False,24.07,False,24.07,512005701,5f11dfc0-e052-ca78,532
+2019-10-01 19:57:14+00:00,purchase,5011507,treatment,skincare.face.treatment,Nivea,False,24.07,False,24.07,512005701,5f11dfc0-e052-ca78,533
+2019-10-01 19:57:39+00:00,view,5000074,serum,skincare.face.serum,Drunk Elephant,False,80.61,False,80.61,512012914,5de04a95-f0f1-ca97,534
+2019-10-01 19:58:12+00:00,view,5004588,moisturizer,skincare.face.moisturizer,Garnier,False,13.6,False,13.6,512012914,5de04a95-f0f1-ca97,535
+2019-10-01 19:58:42+00:00,cart,5004588,moisturizer,skincare.face.moisturizer,Garnier,False,13.6,False,13.6,512012914,5de04a95-f0f1-ca97,536
+2019-10-01 20:00:05+00:00,view,5003330,mask,skincare.face.mask,unknown,True,21.45,False,21.45,512006145,5f376aee-9700-16f7,538
+2019-10-01 20:01:05+00:00,view,5010064,gift,skincare.sets.gift,The Ordinary,False,29.6,False,29.6,512012914,512012914-1,539
+2019-10-01 20:03:19+00:00,view,5001776,toner,skincare.face.toner,Olay,False,11.02,False,11.02,512000956,5e7b2082-d758-6124,540
+2019-10-01 20:06:50+00:00,view,5004625,cleanser,skincare.face.cleanser,Laneige,True,21.31,False,21.31,512012914,5de04a95-f0f1-ca97,541
+2019-10-01 20:10:58+00:00,view,5009102,serum,skincare.face.serum,L'Oreal,True,54.38,False,54.38,512006145,5f376aee-9700-16f7,542
+2019-10-01 20:11:01+00:00,view,5003034,serum,skincare.face.serum,Cosrx,True,34.54,False,34.54,512000243,da2f05a9-629d-be74,543
+2019-10-01 20:12:44+00:00,view,5002035,sunscreen,skincare.face.sunscreen,L'Oreal,False,22.09,False,22.09,512012914,5de04a95-f0f1-ca97,544
+2019-10-01 20:13:58+00:00,view,5008954,gift,skincare.sets.gift,unknown,True,34.18,False,34.18,512006145,5f376aee-9700-16f7,545
+2019-10-01 20:17:14+00:00,view,5011914,moisturizer,skincare.face.moisturizer,Paula's Choice,False,50.08,False,50.08,512012914,5de04a95-f0f1-ca97,546
+2019-10-01 20:21:23+00:00,cart,5009102,serum,skincare.face.serum,L'Oreal,False,54.38,False,54.38,512006145,5f376aee-9700-16f7,547
+2019-10-01 20:22:02+00:00,cart,5001776,toner,skincare.face.toner,Olay,True,11.02,False,11.02,512000956,5e7b2082-d758-6124,548
+2019-10-01 20:22:57+00:00,view,5003034,serum,skincare.face.serum,Cosrx,False,34.54,False,34.54,512012914,5de04a95-f0f1-ca97,549
+2019-10-01 20:22:57+00:00,purchase,5009102,serum,skincare.face.serum,L'Oreal,False,54.38,False,54.38,512006145,5f376aee-9700-16f7,550
+2019-10-01 20:23:10+00:00,purchase,5008954,gift,skincare.sets.gift,unknown,True,34.18,False,34.18,512006145,5f376aee-9700-16f7,551
+2019-10-01 20:23:58+00:00,purchase,5001776,toner,skincare.face.toner,Olay,False,9.92,False,11.02,512000956,5e7b2082-d758-6124,552
+2019-10-01 20:27:16+00:00,view,5014615,sunscreen,skincare.face.sunscreen,Estee Lauder,False,40.7,False,40.7,512000243,da2f05a9-629d-be74,553
+2019-10-01 20:28:38+00:00,view,5007400,toner,skincare.face.toner,Kiehl's,False,19.28,False,19.28,512012914,5de04a95-f0f1-ca97,554
+2019-10-01 20:29:43+00:00,view,5013209,serum,skincare.face.serum,Cetaphil,False,33.21,False,33.21,512000243,da2f05a9-629d-be74,555
+2019-10-01 20:31:22+00:00,view,5009842,serum,skincare.face.serum,Drunk Elephant,False,90.56,False,90.56,512012914,5de04a95-f0f1-ca97,556
+2019-10-01 20:33:12+00:00,cart,5014615,sunscreen,skincare.face.sunscreen,Estee Lauder,False,40.7,False,40.7,512000243,da2f05a9-629d-be74,557
+2019-10-01 20:34:14+00:00,view,5003922,sunscreen,skincare.face.sunscreen,Clinique,False,21.94,False,21.94,512012914,5de04a95-f0f1-ca97,558
+2019-10-01 20:35:11+00:00,purchase,5003034,serum,skincare.face.serum,Cosrx,False,34.54,True,34.54,512000243,da2f05a9-629d-be74,559
+2019-10-01 20:35:35+00:00,purchase,5014615,sunscreen,skincare.face.sunscreen,Estee Lauder,False,40.7,False,40.7,512000243,da2f05a9-629d-be74,560
+2019-10-01 20:40:01+00:00,view,5009731,treatment,skincare.face.treatment,Olay,False,48.68,False,48.68,512008155,4b39b22d-726f-0c38,561
+2019-10-01 20:49:16+00:00,view,5004810,gift,skincare.sets.gift,Olay,False,52.71,False,52.71,512008204,512008204-1,562
+2019-10-01 20:52:05+00:00,view,5000518,serum,skincare.face.serum,Drunk Elephant,False,69.58,False,69.58,512005553,0ddc53e9-cd85-4be6,563
+2019-10-01 20:54:47+00:00,view,5009065,cleanser,skincare.face.cleanser,Laneige,False,8.55,False,8.55,512008155,4b39b22d-726f-0c38,564
+2019-10-01 20:58:17+00:00,view,5002368,mask,skincare.face.mask,L'Oreal,False,23.03,False,23.03,512009758,5855858d-7e26-421c,565
+2019-10-01 21:02:55+00:00,purchase,5009065,cleanser,skincare.face.cleanser,Laneige,False,8.55,False,8.55,512008155,4b39b22d-726f-0c38,566
+2019-10-01 21:07:31+00:00,view,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512005553,0ddc53e9-cd85-4be6,567
+2019-10-01 21:08:57+00:00,view,5012062,moisturizer,skincare.face.moisturizer,unknown,True,50.15,False,50.15,512008204,3b721256-1d2b-091c,568
+2019-10-01 21:09:36+00:00,view,5013468,gift,skincare.sets.gift,Olay,True,36.33,False,36.33,512005553,0ddc53e9-cd85-4be6,569
+2019-10-01 21:11:03+00:00,view,5006845,sunscreen,skincare.face.sunscreen,Biore,False,15.58,False,15.58,512000874,f7ab2f3d-589c-1cd7,570
+2019-10-01 21:11:31+00:00,view,5005291,moisturizer,skincare.face.moisturizer,Drunk Elephant,False,54.88,False,54.88,512005553,0ddc53e9-cd85-4be6,571
+2019-10-01 21:12:35+00:00,cart,5002368,mask,skincare.face.mask,L'Oreal,False,23.03,False,23.03,512009758,5855858d-7e26-421c,572
+2019-10-01 21:13:34+00:00,purchase,5002368,mask,skincare.face.mask,L'Oreal,True,23.03,False,23.03,512009758,5855858d-7e26-421c,573
+2019-10-01 21:17:29+00:00,view,5003256,sunscreen,skincare.face.sunscreen,Biore,False,17.23,False,17.23,512006706,eb5fd087-7f04-44a1,574
+2019-10-01 21:18:40+00:00,cart,5013468,gift,skincare.sets.gift,Olay,False,36.33,False,36.33,512005553,0ddc53e9-cd85-4be6,575
+2019-10-01 21:18:52+00:00,cart,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512005553,0ddc53e9-cd85-4be6,576
+2019-10-01 21:19:34+00:00,purchase,5013468,gift,skincare.sets.gift,Olay,False,29.06,False,36.33,512005553,0ddc53e9-cd85-4be6,577
+2019-10-01 21:19:56+00:00,purchase,5008399,gift,skincare.sets.gift,CeraVe,False,69.86,False,87.32,512005553,0ddc53e9-cd85-4be6,578
+2019-10-01 21:20:09+00:00,view,5011248,moisturizer,skincare.face.moisturizer,Maybelline,False,51.54,False,51.54,512006706,eb5fd087-7f04-44a1,579
+2019-10-01 21:20:40+00:00,view,5011063,toner,skincare.face.toner,Nivea,False,14.03,False,14.03,512006706,eb5fd087-7f04-44a1,580
+2019-10-01 21:20:45+00:00,view,5013357,cleanser,skincare.face.cleanser,Drunk Elephant,False,18.35,False,18.35,512006706,eb5fd087-7f04-44a1,581
+2019-10-01 21:21:28+00:00,cart,5006845,sunscreen,skincare.face.sunscreen,Biore,False,15.58,False,15.58,512000874,f7ab2f3d-589c-1cd7,582
+2019-10-01 21:22:56+00:00,purchase,5006845,sunscreen,skincare.face.sunscreen,Biore,False,10.91,False,15.58,512000874,f7ab2f3d-589c-1cd7,583
+2019-10-01 21:23:12+00:00,view,5006031,treatment,skincare.face.treatment,Estee Lauder,False,77.13,False,77.13,512006706,eb5fd087-7f04-44a1,584
+2019-10-01 21:26:14+00:00,cart,5012062,moisturizer,skincare.face.moisturizer,unknown,True,50.15,False,50.15,512008204,512008204-1,585
+2019-10-01 21:28:01+00:00,purchase,5012062,moisturizer,skincare.face.moisturizer,unknown,True,50.15,False,50.15,512008204,3b721256-1d2b-091c,586
+2019-10-01 21:29:49+00:00,view,5006586,treatment,skincare.face.treatment,Maybelline,True,22.89,False,22.89,512006706,eb5fd087-7f04-44a1,587
+2019-10-01 21:36:38+00:00,view,5000222,mask,skincare.face.mask,Laneige,True,16.68,False,16.68,512012976,a6612ed9-9a0f-f4ec,588
+2019-10-01 21:37:37+00:00,view,5006401,gift,skincare.sets.gift,Maybelline,False,41.37,False,41.37,512016724,e1d5c86e-f12a-c358,589
+2019-10-01 21:40:33+00:00,view,5013468,gift,skincare.sets.gift,Olay,False,36.33,False,36.33,512012976,a6612ed9-9a0f-f4ec,590
+2019-10-01 21:40:47+00:00,cart,5013357,cleanser,skincare.face.cleanser,Drunk Elephant,False,18.35,False,18.35,512006706,eb5fd087-7f04-44a1,591
+2019-10-01 21:41:17+00:00,cart,5006031,treatment,skincare.face.treatment,Estee Lauder,False,77.13,False,77.13,512006706,eb5fd087-7f04-44a1,592
+2019-10-01 21:41:42+00:00,cart,5006586,treatment,skincare.face.treatment,Maybelline,False,22.89,False,22.89,512006706,eb5fd087-7f04-44a1,593
+2019-10-01 21:42:15+00:00,view,5003737,cleanser,skincare.face.cleanser,unknown,True,20.51,False,20.51,512012976,a6612ed9-9a0f-f4ec,594
+2019-10-01 21:42:24+00:00,purchase,5006586,treatment,skincare.face.treatment,Maybelline,False,22.89,False,22.89,512006706,eb5fd087-7f04-44a1,595
+2019-10-01 21:42:30+00:00,purchase,5006031,treatment,skincare.face.treatment,Estee Lauder,False,77.13,True,77.13,512006706,eb5fd087-7f04-44a1,596
+2019-10-01 21:42:49+00:00,purchase,5013357,cleanser,skincare.face.cleanser,Drunk Elephant,False,18.35,False,18.35,512006706,eb5fd087-7f04-44a1,597
+2019-10-01 21:43:30+00:00,view,5008843,serum,skincare.face.serum,Neutrogena,False,34.77,False,34.77,512016724,e1d5c86e-f12a-c358,598
+2019-10-01 21:47:16+00:00,view,5007141,sunscreen,skincare.face.sunscreen,Cosrx,False,14.76,False,14.76,512016724,e1d5c86e-f12a-c358,599
+2019-10-01 21:52:21+00:00,view,5011026,serum,skincare.face.serum,Dior,False,62.7,False,62.7,512016724,e1d5c86e-f12a-c358,600
+2019-10-01 21:54:04+00:00,view,5000000,cleanser,skincare.face.cleanser,Olay,False,10.91,False,10.91,512016724,e1d5c86e-f12a-c358,601
+2019-10-01 21:59:25+00:00,view,5014615,sunscreen,skincare.face.sunscreen,Estee Lauder,False,40.7,False,40.7,512016724,e1d5c86e-f12a-c358,602
+2019-10-01 22:05:23+00:00,view,5009583,serum,skincare.face.serum,Laneige,False,35.06,False,35.06,512016724,e1d5c86e-f12a-c358,603
+2019-10-01 22:08:35+00:00,view,5011359,moisturizer,skincare.face.moisturizer,Nivea,False,14.66,False,14.66,512016724,e1d5c86e-f12a-c358,604
+2019-10-01 22:11:08+00:00,view,5014171,cleanser,skincare.face.cleanser,Paula's Choice,True,19.99,False,19.99,512016724,e1d5c86e-f12a-c358,605
+2019-10-01 22:14:00+00:00,view,5014689,treatment,skincare.face.treatment,Laneige,False,53.75,False,53.75,512016724,e1d5c86e-f12a-c358,606
+2019-10-01 22:50:29+00:00,view,5006882,toner,skincare.face.toner,Laneige,False,20.7,False,20.7,512005219,e7167b19-e643-75f4,607
+2019-10-01 23:00:48+00:00,view,5002405,gift,skincare.sets.gift,unknown,True,37.07,False,37.07,512015836,80bc13c5-bc06-caa6,609
+2019-10-01 23:01:28+00:00,view,5009768,sunscreen,skincare.face.sunscreen,Garnier,False,19.88,False,19.88,512015836,80bc13c5-bc06-caa6,610
+2019-10-01 23:03:54+00:00,view,5003589,mask,skincare.face.mask,Paula's Choice,True,40.18,False,40.18,512015836,80bc13c5-bc06-caa6,611
+2019-10-01 23:04:00+00:00,view,5010878,toner,skincare.face.toner,La Roche-Posay,False,18.24,False,18.24,512013088,1cb56206-aeb9-fb99,612
+2019-10-01 23:04:57+00:00,cart,5010878,toner,skincare.face.toner,La Roche-Posay,False,18.24,False,18.24,512013088,1cb56206-aeb9-fb99,613
+2019-10-01 23:05:34+00:00,view,5000296,sunscreen,skincare.face.sunscreen,Cosrx,False,26.42,False,26.42,512013088,1cb56206-aeb9-fb99,614
+2019-10-01 23:09:19+00:00,view,5010101,toner,skincare.face.toner,Innisfree,False,13.53,False,13.53,512015836,80bc13c5-bc06-caa6,615
+2019-10-01 23:09:34+00:00,view,5000370,gift,skincare.sets.gift,Estee Lauder,False,156.4,False,156.4,512015836,80bc13c5-bc06-caa6,616
+2019-10-01 23:10:14+00:00,view,5012654,cleanser,skincare.face.cleanser,Estee Lauder,False,23.68,False,23.68,512013088,1cb56206-aeb9-fb99,617
+2019-10-01 23:11:31+00:00,view,5008510,cleanser,skincare.face.cleanser,Biore,False,8.03,False,8.03,512005219,e7167b19-e643-75f4,618
+2019-10-01 23:12:35+00:00,view,5003108,cleanser,skincare.face.cleanser,Paula's Choice,False,16.62,False,16.62,512013088,1cb56206-aeb9-fb99,619
+2019-10-01 23:16:00+00:00,view,5006253,serum,skincare.face.serum,L'Oreal,False,22.66,False,22.66,512013590,0209fd58-fc47-33d4,620
+2019-10-01 23:17:47+00:00,view,5003663,sunscreen,skincare.face.sunscreen,Paula's Choice,False,35.43,False,35.43,512013088,1cb56206-aeb9-fb99,621
+2019-10-01 23:18:05+00:00,purchase,5008510,cleanser,skincare.face.cleanser,Biore,False,8.03,False,8.03,512005219,e7167b19-e643-75f4,622
+2019-10-01 23:18:17+00:00,cart,5003663,sunscreen,skincare.face.sunscreen,Paula's Choice,False,35.43,False,35.43,512013088,1cb56206-aeb9-fb99,623
+2019-10-01 23:20:27+00:00,view,5012062,moisturizer,skincare.face.moisturizer,unknown,True,50.15,False,50.15,512013590,0209fd58-fc47-33d4,624
+2019-10-01 23:20:53+00:00,view,5011174,cleanser,skincare.face.cleanser,Maybelline,False,9.7,False,9.7,512013590,0209fd58-fc47-33d4,625
+2019-10-01 23:21:25+00:00,view,5008510,cleanser,skincare.face.cleanser,Biore,False,8.03,False,8.03,512013590,0209fd58-fc47-33d4,627
+2019-10-01 23:22:06+00:00,view,5007733,mask,skincare.face.mask,L'Oreal,False,23.35,False,23.35,512013590,0209fd58-fc47-33d4,629
+2019-10-01 23:22:06+00:00,view,5002627,serum,skincare.face.serum,Cetaphil,True,25.63,False,25.63,512013088,1cb56206-aeb9-fb99,628
+2019-10-01 23:22:44+00:00,view,5012913,treatment,skincare.face.treatment,La Roche-Posay,True,50.42,False,50.42,512013590,0209fd58-fc47-33d4,630
+2019-10-01 23:24:33+00:00,view,5001110,moisturizer,skincare.face.moisturizer,Estee Lauder,False,60.52,False,60.52,512013590,0209fd58-fc47-33d4,631
+2019-10-01 23:26:06+00:00,view,5003293,mask,skincare.face.mask,La Roche-Posay,False,27.09,False,27.09,512013590,0209fd58-fc47-33d4,632
+2019-10-01 23:26:17+00:00,view,5008436,serum,skincare.face.serum,Sunday Riley,False,49.73,False,49.73,512013088,1cb56206-aeb9-fb99,633
+2019-10-01 23:26:22+00:00,view,5011840,treatment,skincare.face.treatment,CeraVe,False,32.33,False,32.33,512004319,03eadf90-2879-a797,634
+2019-10-01 23:27:08+00:00,view,5006364,sunscreen,skincare.face.sunscreen,Fenty Skin,False,22.5,False,22.5,512009023,9b563a08-2a6c-c18f,635
+2019-10-01 23:28:52+00:00,view,5002775,sunscreen,skincare.face.sunscreen,unknown,True,21.61,False,21.61,512009023,9b563a08-2a6c-c18f,636
+2019-10-01 23:29:58+00:00,view,5000629,moisturizer,skincare.face.moisturizer,L'Oreal,False,24.3,False,24.3,512013088,1cb56206-aeb9-fb99,637
+2019-10-01 23:32:09+00:00,view,5010730,serum,skincare.face.serum,Cetaphil,False,28.06,False,28.06,512009023,9b563a08-2a6c-c18f,638
+2019-10-01 23:33:42+00:00,view,5009472,moisturizer,skincare.face.moisturizer,La Roche-Posay,False,39.06,False,39.06,512013088,1cb56206-aeb9-fb99,639
+2019-10-01 23:34:02+00:00,view,5010952,cleanser,skincare.face.cleanser,Fenty Skin,True,20.76,False,20.76,512007754,0dd44067-85f0-f34b,640
+2019-10-01 23:37:39+00:00,view,5004292,cleanser,skincare.face.cleanser,Paula's Choice,False,18.96,False,18.96,512007754,0dd44067-85f0-f34b,641
+2019-10-01 23:39:35+00:00,view,5001073,moisturizer,skincare.face.moisturizer,Estee Lauder,False,71.64,False,71.64,512009023,9b563a08-2a6c-c18f,642
+2019-10-01 23:40:27+00:00,view,5010286,moisturizer,skincare.face.moisturizer,Clinique,False,47.17,False,47.17,512007754,0dd44067-85f0-f34b,643
+2019-10-01 23:40:32+00:00,cart,5002775,sunscreen,skincare.face.sunscreen,unknown,True,21.61,False,21.61,512009023,9b563a08-2a6c-c18f,644
+2019-10-01 23:41:12+00:00,cart,5001073,moisturizer,skincare.face.moisturizer,Estee Lauder,False,71.64,False,71.64,512009023,9b563a08-2a6c-c18f,645
+2019-10-01 23:42:28+00:00,purchase,5002775,sunscreen,skincare.face.sunscreen,unknown,True,19.45,False,21.61,512009023,9b563a08-2a6c-c18f,646
+2019-10-01 23:42:49+00:00,purchase,5001073,moisturizer,skincare.face.moisturizer,Estee Lauder,False,64.48,False,71.64,512009023,9b563a08-2a6c-c18f,647
+2019-10-01 23:47:06+00:00,purchase,5011840,treatment,skincare.face.treatment,CeraVe,False,22.63,False,32.33,512004319,03eadf90-2879-a797,648
+2019-10-01 23:47:43+00:00,view,5003145,sunscreen,skincare.face.sunscreen,Garnier,False,20.33,False,20.33,512007754,0dd44067-85f0-f34b,649
+2019-10-01 23:50:41+00:00,view,5010101,toner,skincare.face.toner,Innisfree,False,13.53,False,13.53,512007754,0dd44067-85f0-f34b,650
+2019-10-01 23:57:39+00:00,view,5001813,serum,skincare.face.serum,La Roche-Posay,False,42.26,False,42.26,512007754,0dd44067-85f0-f34b,651
+2019-10-01 23:59:53+00:00,cart,5001813,serum,skincare.face.serum,La Roche-Posay,True,42.26,False,42.26,512007754,0dd44067-85f0-f34b,652
+2019-10-02 00:00:29+00:00,cart,5010101,toner,skincare.face.toner,Innisfree,True,13.53,False,13.53,512007754,0dd44067-85f0-f34b,653
+2019-10-02 00:01:52+00:00,purchase,5001813,serum,skincare.face.serum,La Roche-Posay,True,33.81,False,42.26,512007754,0dd44067-85f0-f34b,654
+2019-10-02 00:01:54+00:00,purchase,5010101,toner,skincare.face.toner,Innisfree,False,10.82,False,13.53,512007754,512007754-1,655
+2019-10-02 00:06:12+00:00,view,5007030,cleanser,skincare.face.cleanser,unknown,True,10.95,False,10.95,512015950,a8c10b5b-c444-dc41,656
+2019-10-02 00:09:02+00:00,view,5012395,serum,skincare.face.serum,Drunk Elephant,False,63.8,False,63.8,512015950,a8c10b5b-c444-dc41,657
+2019-10-02 00:11:00+00:00,view,5003071,cleanser,skincare.face.cleanser,Kiehl's,False,18.83,False,18.83,512015950,a8c10b5b-c444-dc41,658
+2019-10-02 00:14:32+00:00,view,5011507,treatment,skincare.face.treatment,Nivea,False,24.07,False,24.07,512015950,a8c10b5b-c444-dc41,659
+2019-10-02 00:17:34+00:00,view,5005476,cleanser,skincare.face.cleanser,Olay,False,14.49,False,14.49,512015950,a8c10b5b-c444-dc41,660
+2019-10-02 00:22:54+00:00,view,5008584,mask,skincare.face.mask,Sunday Riley,True,42.1,False,42.1,512015950,a8c10b5b-c444-dc41,661
+2019-10-02 00:32:29+00:00,view,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,False,36.89,512000219,866a3d61-73e7-03e4,662
+2019-10-02 00:39:25+00:00,view,5002664,toner,skincare.face.toner,Olay,False,11.68,False,11.68,512002334,e07744e8-410d-c5c9,663
+2019-10-02 00:39:46+00:00,view,5010323,serum,skincare.face.serum,Paula's Choice,False,46.5,False,46.5,512002334,e07744e8-410d-c5c9,664
+2019-10-02 00:45:38+00:00,view,5005254,cleanser,skincare.face.cleanser,Dior,False,35.72,False,35.72,512002334,e07744e8-410d-c5c9,665
+2019-10-02 00:46:31+00:00,view,5005920,serum,skincare.face.serum,L'Oreal,False,36.5,False,36.5,512005353,3dfd66ac-4cbd-4f59,666
+2019-10-02 00:48:48+00:00,cart,5010323,serum,skincare.face.serum,Paula's Choice,False,46.5,False,46.5,512002334,e07744e8-410d-c5c9,667
+2019-10-02 00:49:35+00:00,purchase,5010323,serum,skincare.face.serum,Paula's Choice,True,37.2,False,46.5,512002334,e07744e8-410d-c5c9,668
+2019-10-02 00:50:54+00:00,view,5008251,serum,skincare.face.serum,Kiehl's,False,63.36,False,63.36,512000219,866a3d61-73e7-03e4,669
+2019-10-02 00:53:03+00:00,view,5013912,mask,skincare.face.mask,CeraVe,False,23.72,False,23.72,512000219,866a3d61-73e7-03e4,670
+2019-10-02 01:08:57+00:00,cart,5008251,serum,skincare.face.serum,Kiehl's,False,63.36,False,63.36,512000219,866a3d61-73e7-03e4,671
+2019-10-02 01:09:46+00:00,view,5012876,cleanser,skincare.face.cleanser,Paula's Choice,True,21.52,False,21.52,512005353,3dfd66ac-4cbd-4f59,672
+2019-10-02 01:10:00+00:00,purchase,5008251,serum,skincare.face.serum,Kiehl's,True,38.02,False,63.36,512000219,866a3d61-73e7-03e4,673
+2019-10-02 01:13:39+00:00,view,5002664,toner,skincare.face.toner,Olay,True,11.68,False,11.68,512009096,d4d40c2c-4119-48bf,674
+2019-10-02 01:14:16+00:00,view,5001295,gift,skincare.sets.gift,Cosrx,False,51.49,False,51.49,512009096,d4d40c2c-4119-48bf,675
+2019-10-02 01:14:27+00:00,view,5011729,serum,skincare.face.serum,Innisfree,False,25.96,False,25.96,512009096,d4d40c2c-4119-48bf,676
+2019-10-02 01:20:06+00:00,cart,5012876,cleanser,skincare.face.cleanser,Paula's Choice,False,21.52,False,21.52,512005353,3dfd66ac-4cbd-4f59,677
+2019-10-02 01:20:51+00:00,view,5005661,moisturizer,skincare.face.moisturizer,Nivea,False,9.99,False,9.99,512013955,0fa70977-8479-a18d,678
+2019-10-02 01:22:30+00:00,purchase,5012876,cleanser,skincare.face.cleanser,Paula's Choice,False,21.52,False,21.52,512005353,3dfd66ac-4cbd-4f59,679
+2019-10-02 01:22:33+00:00,view,5013690,moisturizer,skincare.face.moisturizer,Maybelline,False,16.73,False,16.73,512010542,40c0bf0c-107c-edac,680
+2019-10-02 01:24:20+00:00,view,5000518,serum,skincare.face.serum,Drunk Elephant,False,69.58,False,69.58,512013955,0fa70977-8479-a18d,681
+2019-10-02 01:28:29+00:00,view,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,False,36.89,512009096,d4d40c2c-4119-48bf,682
+2019-10-02 01:28:36+00:00,view,5000222,mask,skincare.face.mask,Laneige,False,16.68,False,16.68,512013955,0fa70977-8479-a18d,683
+2019-10-02 01:29:16+00:00,view,5001702,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,25.31,False,25.31,512013955,0fa70977-8479-a18d,684
+2019-10-02 01:29:52+00:00,purchase,5013690,moisturizer,skincare.face.moisturizer,Maybelline,False,16.73,False,16.73,512010542,40c0bf0c-107c-edac,685
+2019-10-02 01:29:58+00:00,view,5001332,sunscreen,skincare.face.sunscreen,Fenty Skin,False,30.15,False,30.15,512012353,e4ca644e-78fa-e24a,686
+2019-10-02 01:30:32+00:00,view,5006105,cleanser,skincare.face.cleanser,Cetaphil,False,14.98,False,14.98,512009096,d4d40c2c-4119-48bf,687
+2019-10-02 01:32:56+00:00,view,5008954,gift,skincare.sets.gift,unknown,True,34.18,False,34.18,512013955,0fa70977-8479-a18d,688
+2019-10-02 01:33:19+00:00,view,5011433,cleanser,skincare.face.cleanser,Paula's Choice,False,29.76,False,29.76,512012353,e4ca644e-78fa-e24a,689
+2019-10-02 01:33:26+00:00,cart,5008954,gift,skincare.sets.gift,unknown,True,34.18,False,34.18,512013955,0fa70977-8479-a18d,690
+2019-10-02 01:36:05+00:00,view,5002923,moisturizer,skincare.face.moisturizer,Dior,False,66.86,False,66.86,512012353,e4ca644e-78fa-e24a,691
+2019-10-02 01:36:48+00:00,view,5003219,sunscreen,skincare.face.sunscreen,Kiehl's,False,32.71,False,32.71,512012353,e4ca644e-78fa-e24a,692
+2019-10-02 01:38:15+00:00,view,5011248,moisturizer,skincare.face.moisturizer,Maybelline,False,51.54,False,51.54,512013955,0fa70977-8479-a18d,693
+2019-10-02 01:39:23+00:00,view,5002960,moisturizer,skincare.face.moisturizer,Dior,False,58.83,False,58.83,512009096,d4d40c2c-4119-48bf,694
+2019-10-02 01:42:12+00:00,view,5002516,toner,skincare.face.toner,Dior,False,57.97,False,57.97,512012353,e4ca644e-78fa-e24a,695
+2019-10-02 01:43:09+00:00,view,5003108,cleanser,skincare.face.cleanser,Paula's Choice,False,16.62,False,16.62,512009096,512009096-1,696
+2019-10-02 01:45:08+00:00,view,5013061,serum,skincare.face.serum,Innisfree,True,35.71,False,35.71,512012353,e4ca644e-78fa-e24a,697
+2019-10-02 01:50:17+00:00,view,5007400,toner,skincare.face.toner,Kiehl's,False,19.28,False,19.28,512012353,e4ca644e-78fa-e24a,698
+2019-10-02 01:50:47+00:00,cart,5003108,cleanser,skincare.face.cleanser,Paula's Choice,True,16.62,False,16.62,512009096,d4d40c2c-4119-48bf,699
+2019-10-02 01:50:51+00:00,cart,5006105,cleanser,skincare.face.cleanser,Cetaphil,False,14.98,False,14.98,512009096,d4d40c2c-4119-48bf,700
+2019-10-02 01:51:54+00:00,purchase,5003108,cleanser,skincare.face.cleanser,Paula's Choice,False,16.62,False,16.62,512009096,d4d40c2c-4119-48bf,701
+2019-10-02 01:51:55+00:00,purchase,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,True,36.89,512009096,d4d40c2c-4119-48bf,702
+2019-10-02 01:52:04+00:00,purchase,5006105,cleanser,skincare.face.cleanser,Cetaphil,False,14.98,False,14.98,512009096,d4d40c2c-4119-48bf,703
+2019-10-02 01:53:16+00:00,view,5004551,moisturizer,skincare.face.moisturizer,Cosrx,False,19.2,False,19.2,512012353,e4ca644e-78fa-e24a,704
+2019-10-02 01:57:29+00:00,view,5009398,sunscreen,skincare.face.sunscreen,Estee Lauder,False,43.44,False,43.44,512012353,e4ca644e-78fa-e24a,705
+2019-10-02 01:58:13+00:00,view,5012136,mask,skincare.face.mask,Nivea,False,13.72,False,13.72,512012353,e4ca644e-78fa-e24a,706
+2019-10-02 02:01:55+00:00,view,5006660,toner,skincare.face.toner,Maybelline,False,14.56,False,14.56,512012353,e4ca644e-78fa-e24a,707
+2019-10-02 02:04:21+00:00,view,5010249,cleanser,skincare.face.cleanser,Sunday Riley,False,29.53,False,29.53,512012353,e4ca644e-78fa-e24a,708
+2019-10-02 02:12:02+00:00,view,5006364,sunscreen,skincare.face.sunscreen,Fenty Skin,False,22.5,False,22.5,512008908,72f01b3b-9051-673e,709
+2019-10-02 02:22:02+00:00,view,5007622,cleanser,skincare.face.cleanser,Laneige,False,18.74,False,18.74,512008908,72f01b3b-9051-673e,710
+2019-10-02 02:23:55+00:00,cart,5007622,cleanser,skincare.face.cleanser,Laneige,False,18.74,False,18.74,512008908,72f01b3b-9051-673e,711
+2019-10-02 02:24:45+00:00,purchase,5007622,cleanser,skincare.face.cleanser,Laneige,False,18.74,False,18.74,512008908,72f01b3b-9051-673e,712
+2019-10-02 02:30:29+00:00,view,5001850,sunscreen,skincare.face.sunscreen,Laneige,False,34.5,False,34.5,512010374,6bef5183-5078-9d8c,713
+2019-10-02 02:41:15+00:00,view,5011544,serum,skincare.face.serum,La Roche-Posay,False,38.07,False,38.07,512006640,e19c245d-2d3a-0849,714
+2019-10-02 02:42:43+00:00,view,5005217,serum,skincare.face.serum,Estee Lauder,False,71.64,False,71.64,512012274,6eaadc41-5e33-00f0,715
+2019-10-02 02:43:46+00:00,view,5006438,gift,skincare.sets.gift,The Ordinary,False,44.38,False,44.38,512012274,6eaadc41-5e33-00f0,716
+2019-10-02 02:44:46+00:00,view,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512003928,7d24fa98-706e-185e,717
+2019-10-02 02:46:54+00:00,view,5012839,moisturizer,skincare.face.moisturizer,Cosrx,False,16.72,False,16.72,512012274,6eaadc41-5e33-00f0,718
+2019-10-02 02:47:00+00:00,view,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512010374,6bef5183-5078-9d8c,719
+2019-10-02 02:48:22+00:00,view,5001628,moisturizer,skincare.face.moisturizer,Nivea,False,17.81,False,17.81,512012274,6eaadc41-5e33-00f0,720
+2019-10-02 02:49:29+00:00,view,5005957,serum,skincare.face.serum,The Ordinary,False,30.16,False,30.16,512012274,6eaadc41-5e33-00f0,721
+2019-10-02 02:50:34+00:00,view,5010989,cleanser,skincare.face.cleanser,Innisfree,False,10.35,False,10.35,512009186,5bbe15f4-f38f-0d04,722
+2019-10-02 02:50:45+00:00,view,5013505,moisturizer,skincare.face.moisturizer,Cetaphil,False,39.1,False,39.1,512003337,002aac47-32db-1cea,723
+2019-10-02 02:52:42+00:00,view,5014689,treatment,skincare.face.treatment,Laneige,False,53.75,False,53.75,512003337,002aac47-32db-1cea,724
+2019-10-02 02:54:45+00:00,view,5011581,mask,skincare.face.mask,Paula's Choice,False,21.93,False,21.93,512012274,6eaadc41-5e33-00f0,725
+2019-10-02 02:55:01+00:00,view,5012654,cleanser,skincare.face.cleanser,Estee Lauder,False,23.68,False,23.68,512009186,512009186-1,726
+2019-10-02 02:55:40+00:00,cart,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512010374,6bef5183-5078-9d8c,727
+2019-10-02 02:56:46+00:00,purchase,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,True,87.32,512010374,6bef5183-5078-9d8c,729
+2019-10-02 02:59:43+00:00,view,5002701,gift,skincare.sets.gift,Garnier,True,48.68,False,48.68,512006640,e19c245d-2d3a-0849,730
+2019-10-02 03:02:41+00:00,cart,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512003928,7d24fa98-706e-185e,731
+2019-10-02 03:04:06+00:00,purchase,5008399,gift,skincare.sets.gift,CeraVe,False,87.32,False,87.32,512003928,7d24fa98-706e-185e,732
+2019-10-02 03:04:23+00:00,view,5013468,gift,skincare.sets.gift,Olay,False,36.33,False,36.33,512003337,002aac47-32db-1cea,733
+2019-10-02 03:07:52+00:00,purchase,5010989,cleanser,skincare.face.cleanser,Innisfree,False,6.21,False,10.35,512009186,5bbe15f4-f38f-0d04,734
+2019-10-02 03:10:26+00:00,view,5001517,moisturizer,skincare.face.moisturizer,Maybelline,False,16.71,False,16.71,512006640,e19c245d-2d3a-0849,735
+2019-10-02 03:13:12+00:00,view,5008769,sunscreen,skincare.face.sunscreen,unknown,True,35.04,False,35.04,512006640,e19c245d-2d3a-0849,736
+2019-10-02 03:13:32+00:00,view,5012099,serum,skincare.face.serum,Biore,False,25.79,False,25.79,512001329,e279a62f-e163-b61a,737
+2019-10-02 03:13:46+00:00,cart,5001517,moisturizer,skincare.face.moisturizer,Maybelline,False,16.71,False,16.71,512006640,e19c245d-2d3a-0849,738
+2019-10-02 03:14:10+00:00,cart,5008769,sunscreen,skincare.face.sunscreen,unknown,True,35.04,False,35.04,512006640,e19c245d-2d3a-0849,739
+2019-10-02 03:15:39+00:00,purchase,5001517,moisturizer,skincare.face.moisturizer,Maybelline,False,16.71,False,16.71,512006640,e19c245d-2d3a-0849,740
+2019-10-02 03:15:56+00:00,purchase,5008769,sunscreen,skincare.face.sunscreen,unknown,True,35.04,True,35.04,512006640,e19c245d-2d3a-0849,741
+2019-10-02 03:16:06+00:00,view,5012950,cleanser,skincare.face.cleanser,Innisfree,True,11.64,False,11.64,512010863,c9d8cf03-902e-b161,742
+2019-10-02 03:16:45+00:00,view,5011322,sunscreen,skincare.face.sunscreen,Fenty Skin,False,34.59,False,34.59,512003750,8ad475ec-9fd9-4cfe,743
+2019-10-02 03:16:53+00:00,view,5004366,moisturizer,skincare.face.moisturizer,Olay,False,24.2,False,24.2,512007543,8f6736ac-6c6a-58fe,744
+2019-10-02 03:17:21+00:00,view,5004736,serum,skincare.face.serum,Dior,True,100.05,False,100.05,512003750,8ad475ec-9fd9-4cfe,745
+2019-10-02 03:17:31+00:00,cart,5004366,moisturizer,skincare.face.moisturizer,Olay,False,24.2,False,24.2,512007543,8f6736ac-6c6a-58fe,746
+2019-10-02 03:17:36+00:00,view,5005106,moisturizer,skincare.face.moisturizer,Cetaphil,True,28.31,False,28.31,512010863,c9d8cf03-902e-b161,747
+2019-10-02 03:17:51+00:00,view,5004699,treatment,skincare.face.treatment,Innisfree,False,29.95,False,29.95,512001329,e279a62f-e163-b61a,748
+2019-10-02 03:19:21+00:00,purchase,5004366,moisturizer,skincare.face.moisturizer,Olay,False,21.78,False,24.2,512007543,8f6736ac-6c6a-58fe,749
+2019-10-02 03:19:52+00:00,view,5007770,moisturizer,skincare.face.moisturizer,Biore,False,21.64,False,21.64,512010863,c9d8cf03-902e-b161,750
+2019-10-02 03:20:36+00:00,view,5012691,sunscreen,skincare.face.sunscreen,unknown,True,32.75,False,32.75,512001329,e279a62f-e163-b61a,752
+2019-10-02 03:24:17+00:00,cart,5013468,gift,skincare.sets.gift,Olay,False,36.33,False,36.33,512003337,002aac47-32db-1cea,753
+2019-10-02 03:24:41+00:00,purchase,5013468,gift,skincare.sets.gift,Olay,False,36.33,False,36.33,512003337,002aac47-32db-1cea,754
+2019-10-02 03:28:26+00:00,cart,5012691,sunscreen,skincare.face.sunscreen,unknown,True,32.75,False,32.75,512001329,e279a62f-e163-b61a,755
+2019-10-02 03:30:46+00:00,purchase,5012691,sunscreen,skincare.face.sunscreen,unknown,True,32.75,False,32.75,512001329,e279a62f-e163-b61a,756
+2019-10-02 03:30:49+00:00,purchase,5004699,treatment,skincare.face.treatment,Innisfree,False,29.95,False,29.95,512001329,e279a62f-e163-b61a,757
+2019-10-02 03:32:51+00:00,cart,5012950,cleanser,skincare.face.cleanser,Innisfree,False,11.64,False,11.64,512010863,c9d8cf03-902e-b161,758
+2019-10-02 03:33:20+00:00,cart,5005106,moisturizer,skincare.face.moisturizer,Cetaphil,False,28.31,False,28.31,512010863,c9d8cf03-902e-b161,759
+2019-10-02 03:34:16+00:00,purchase,5012950,cleanser,skincare.face.cleanser,Innisfree,False,11.64,True,11.64,512010863,c9d8cf03-902e-b161,760
+2019-10-02 03:34:29+00:00,purchase,5005106,moisturizer,skincare.face.moisturizer,Cetaphil,False,25.48,False,28.31,512010863,c9d8cf03-902e-b161,761
+2019-10-02 03:35:25+00:00,view,5002442,cleanser,skincare.face.cleanser,Maybelline,False,8.79,False,8.79,512008876,2ba7b187-d252-85ed,762
+2019-10-02 03:40:34+00:00,view,5000037,sunscreen,skincare.face.sunscreen,CeraVe,False,32.58,False,32.58,512003750,8ad475ec-9fd9-4cfe,763
+2019-10-02 03:42:26+00:00,view,5011618,mask,skincare.face.mask,Clinique,False,25.37,False,25.37,512008876,2ba7b187-d252-85ed,764
+2019-10-02 03:43:20+00:00,view,5005439,moisturizer,skincare.face.moisturizer,Olay,False,22.72,False,22.72,512003750,8ad475ec-9fd9-4cfe,765
+2019-10-02 03:47:46+00:00,cart,5011618,mask,skincare.face.mask,Clinique,False,25.37,False,25.37,512008876,2ba7b187-d252-85ed,766
+2019-10-02 03:49:46+00:00,purchase,5011618,mask,skincare.face.mask,Clinique,False,22.83,False,25.37,512008876,2ba7b187-d252-85ed,767
+2019-10-02 03:52:58+00:00,view,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,False,36.89,512003750,8ad475ec-9fd9-4cfe,768
+2019-10-02 03:54:58+00:00,cart,5000037,sunscreen,skincare.face.sunscreen,CeraVe,True,32.58,False,32.58,512003750,8ad475ec-9fd9-4cfe,769
+2019-10-02 03:54:59+00:00,cart,5005439,moisturizer,skincare.face.moisturizer,Olay,False,22.72,False,22.72,512003750,8ad475ec-9fd9-4cfe,771
+2019-10-02 03:54:59+00:00,cart,5009324,cleanser,skincare.face.cleanser,Dior,True,36.89,False,36.89,512003750,8ad475ec-9fd9-4cfe,770
+2019-10-02 03:56:13+00:00,purchase,5005439,moisturizer,skincare.face.moisturizer,Olay,False,22.72,False,22.72,512003750,8ad475ec-9fd9-4cfe,772
+2019-10-02 03:56:24+00:00,purchase,5009324,cleanser,skincare.face.cleanser,Dior,True,36.89,False,36.89,512003750,8ad475ec-9fd9-4cfe,773
+2019-10-02 03:56:31+00:00,purchase,5000037,sunscreen,skincare.face.sunscreen,CeraVe,False,32.58,False,32.58,512003750,8ad475ec-9fd9-4cfe,774
+2019-10-02 04:09:21+00:00,view,5008732,moisturizer,skincare.face.moisturizer,Laneige,False,46.66,False,46.66,512014344,7512ca1c-d293-2c5d,775
+2019-10-02 04:10:18+00:00,view,5001813,serum,skincare.face.serum,La Roche-Posay,False,42.26,False,42.26,512003696,f5313059-5887-39bb,776
+2019-10-02 04:12:30+00:00,view,5012432,treatment,skincare.face.treatment,L'Oreal,False,34.2,False,34.2,512003696,f5313059-5887-39bb,777
+2019-10-02 04:15:19+00:00,view,5008066,sunscreen,skincare.face.sunscreen,Clinique,False,30.93,False,30.93,512014344,7512ca1c-d293-2c5d,778
+2019-10-02 04:18:50+00:00,view,5010064,gift,skincare.sets.gift,The Ordinary,False,29.6,False,29.6,512014344,7512ca1c-d293-2c5d,779
+2019-10-02 04:24:06+00:00,view,5004403,serum,skincare.face.serum,Neutrogena,False,35.92,False,35.92,512003696,f5313059-5887-39bb,780
+2019-10-02 04:27:30+00:00,view,5001887,moisturizer,skincare.face.moisturizer,The Ordinary,False,12.92,False,12.92,512004006,9d77d8fb-fad7-67e7,781
+2019-10-02 04:31:50+00:00,view,5013098,cleanser,skincare.face.cleanser,Paula's Choice,True,30.63,False,30.63,512000918,76be51bd-5783-d5ef,782
+2019-10-02 04:33:58+00:00,view,5012654,cleanser,skincare.face.cleanser,Estee Lauder,False,23.68,False,23.68,512003696,f5313059-5887-39bb,783
+2019-10-02 04:35:04+00:00,view,5012580,mask,skincare.face.mask,L'Oreal,False,18.33,False,18.33,512000918,76be51bd-5783-d5ef,784
+2019-10-02 04:38:05+00:00,view,5004551,moisturizer,skincare.face.moisturizer,Cosrx,False,19.2,False,19.2,512000918,76be51bd-5783-d5ef,785
+2019-10-02 04:38:17+00:00,cart,5001887,moisturizer,skincare.face.moisturizer,The Ordinary,False,12.92,False,12.92,512004006,9d77d8fb-fad7-67e7,786
+2019-10-02 04:39:00+00:00,purchase,5001887,moisturizer,skincare.face.moisturizer,The Ordinary,False,10.34,False,12.92,512004006,9d77d8fb-fad7-67e7,787
+2019-10-02 04:39:27+00:00,view,5001665,serum,skincare.face.serum,Paula's Choice,False,67.82,False,67.82,512003696,f5313059-5887-39bb,788
+2019-10-02 04:41:42+00:00,view,5012987,toner,skincare.face.toner,The Ordinary,False,10.46,False,10.46,512003696,f5313059-5887-39bb,789
+2019-10-02 04:44:25+00:00,view,5004699,treatment,skincare.face.treatment,Innisfree,False,29.95,False,29.95,512003696,f5313059-5887-39bb,790
+2019-10-02 04:46:26+00:00,cart,5001665,serum,skincare.face.serum,Paula's Choice,False,67.82,False,67.82,512003696,f5313059-5887-39bb,791
+2019-10-02 04:46:48+00:00,cart,5004699,treatment,skincare.face.treatment,Innisfree,False,29.95,False,29.95,512003696,f5313059-5887-39bb,792
+2019-10-02 04:48:29+00:00,purchase,5001665,serum,skincare.face.serum,Paula's Choice,False,47.47,False,67.82,512003696,f5313059-5887-39bb,793
+2019-10-02 04:48:30+00:00,purchase,5004699,treatment,skincare.face.treatment,Innisfree,False,29.95,True,29.95,512003696,f5313059-5887-39bb,794
+2019-10-02 04:48:36+00:00,purchase,5012987,toner,skincare.face.toner,The Ordinary,False,7.32,False,10.46,512003696,f5313059-5887-39bb,795
+2019-10-02 04:48:51+00:00,view,5011285,moisturizer,skincare.face.moisturizer,Dior,True,74.64,False,74.64,512000918,76be51bd-5783-d5ef,796
+2019-10-02 04:50:06+00:00,view,5001850,sunscreen,skincare.face.sunscreen,Laneige,False,34.5,False,34.5,512015113,834d23a3-a5d6-3518,797
+2019-10-02 04:50:54+00:00,view,5007696,mask,skincare.face.mask,La Roche-Posay,True,18.29,False,18.29,512000918,76be51bd-5783-d5ef,798
+2019-10-02 04:55:06+00:00,view,5002997,sunscreen,skincare.face.sunscreen,Sunday Riley,False,56.33,False,56.33,512015113,834d23a3-a5d6-3518,799
+2019-10-02 04:58:42+00:00,cart,5007696,mask,skincare.face.mask,La Roche-Posay,False,18.29,False,18.29,512000918,76be51bd-5783-d5ef,800
+2019-10-02 04:59:54+00:00,cart,5004551,moisturizer,skincare.face.moisturizer,Cosrx,False,19.2,False,19.2,512000918,76be51bd-5783-d5ef,801
+2019-10-02 05:00:12+00:00,view,5002183,treatment,skincare.face.treatment,Olay,False,43.54,False,43.54,512015113,834d23a3-a5d6-3518,802
+2019-10-02 05:00:33+00:00,purchase,5007696,mask,skincare.face.mask,La Roche-Posay,False,16.46,False,18.29,512000918,76be51bd-5783-d5ef,803
+2019-10-02 05:00:41+00:00,purchase,5004551,moisturizer,skincare.face.moisturizer,Cosrx,False,17.28,False,19.2,512000918,76be51bd-5783-d5ef,804
+2019-10-02 05:00:52+00:00,purchase,5011285,moisturizer,skincare.face.moisturizer,Dior,False,67.18,False,74.64,512000918,76be51bd-5783-d5ef,805
+2019-10-02 05:06:09+00:00,view,5010841,serum,skincare.face.serum,CeraVe,False,39.38,False,39.38,512015113,834d23a3-a5d6-3518,806
+2019-10-02 05:06:23+00:00,view,5007474,moisturizer,skincare.face.moisturizer,Biore,False,21.45,False,21.45,512015980,06d75c51-61b1-3a85,807
+2019-10-02 05:08:00+00:00,view,5006031,treatment,skincare.face.treatment,Estee Lauder,False,77.13,False,77.13,512015113,834d23a3-a5d6-3518,808
+2019-10-02 05:11:53+00:00,view,5008288,serum,skincare.face.serum,unknown,True,27.04,False,27.04,512015980,06d75c51-61b1-3a85,809
+2019-10-02 05:13:02+00:00,view,5005476,cleanser,skincare.face.cleanser,Olay,True,14.49,False,14.49,512015113,834d23a3-a5d6-3518,810
+2019-10-02 05:14:05+00:00,view,5013801,serum,skincare.face.serum,unknown,True,23.81,False,23.81,512015980,06d75c51-61b1-3a85,811
+2019-10-02 05:26:22+00:00,view,5007807,serum,skincare.face.serum,La Roche-Posay,False,56.7,False,56.7,512014765,71489386-8109-52ae,812
+2019-10-02 05:27:42+00:00,view,5014689,treatment,skincare.face.treatment,Laneige,True,53.75,False,53.75,512003020,11445967-e028-92f3,813
+2019-10-02 05:29:40+00:00,view,5013394,toner,skincare.face.toner,unknown,True,16.1,False,16.1,512000075,61eddf72-ed3e-8203,814
+2019-10-02 05:31:15+00:00,view,5003071,cleanser,skincare.face.cleanser,Kiehl's,False,18.83,False,18.83,512014765,71489386-8109-52ae,815
+2019-10-02 05:33:30+00:00,view,5003774,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,39.89,False,39.89,512016779,5eb7372b-0a2b-3e7b,816
+2019-10-02 05:33:32+00:00,view,5005365,moisturizer,skincare.face.moisturizer,CeraVe,False,43.25,False,43.25,512000075,61eddf72-ed3e-8203,817
+2019-10-02 05:34:26+00:00,view,5013912,mask,skincare.face.mask,CeraVe,False,23.72,False,23.72,512000075,61eddf72-ed3e-8203,818
+2019-10-02 05:35:23+00:00,view,5011211,serum,skincare.face.serum,Neutrogena,False,39.54,False,39.54,512016125,2500ebd0-e21d-d643,819
+2019-10-02 05:36:33+00:00,view,5008880,toner,skincare.face.toner,Dior,False,44.9,False,44.9,512014765,71489386-8109-52ae,820
+2019-10-02 05:36:53+00:00,view,5009990,cleanser,skincare.face.cleanser,Neutrogena,True,11.31,False,11.31,512016936,e13bbb11-89f2-4f14,821
+2019-10-02 05:38:05+00:00,view,5006031,treatment,skincare.face.treatment,Estee Lauder,False,77.13,False,77.13,512016779,5eb7372b-0a2b-3e7b,822
+2019-10-02 05:38:36+00:00,view,5010730,serum,skincare.face.serum,Cetaphil,False,28.06,False,28.06,512014765,71489386-8109-52ae,823
+2019-10-02 05:39:24+00:00,view,5012210,moisturizer,skincare.face.moisturizer,Sunday Riley,False,45.86,False,45.86,512016125,2500ebd0-e21d-d643,824
+2019-10-02 05:39:35+00:00,view,5007474,moisturizer,skincare.face.moisturizer,Biore,False,21.45,False,21.45,512016936,e13bbb11-89f2-4f14,825
+2019-10-02 05:40:27+00:00,view,5013468,gift,skincare.sets.gift,Olay,False,36.33,False,36.33,512016779,5eb7372b-0a2b-3e7b,826
+2019-10-02 05:40:55+00:00,view,5000703,moisturizer,skincare.face.moisturizer,unknown,True,17.98,False,17.98,512003020,11445967-e028-92f3,827
+2019-10-02 05:42:15+00:00,view,5010952,cleanser,skincare.face.cleanser,Fenty Skin,False,20.76,False,20.76,512000075,61eddf72-ed3e-8203,828
+2019-10-02 05:42:46+00:00,view,5013505,moisturizer,skincare.face.moisturizer,Cetaphil,False,39.1,False,39.1,512016125,2500ebd0-e21d-d643,829
+2019-10-02 05:43:34+00:00,view,5006845,sunscreen,skincare.face.sunscreen,Biore,True,15.58,False,15.58,512000075,61eddf72-ed3e-8203,830
+2019-10-02 05:43:37+00:00,view,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512003020,11445967-e028-92f3,831
+2019-10-02 05:44:43+00:00,view,5010286,moisturizer,skincare.face.moisturizer,Clinique,False,47.17,False,47.17,512016936,e13bbb11-89f2-4f14,832
+2019-10-02 05:45:48+00:00,view,5003441,treatment,skincare.face.treatment,Biore,False,30.19,False,30.19,512016779,5eb7372b-0a2b-3e7b,833
+2019-10-02 05:47:38+00:00,view,5003848,toner,skincare.face.toner,Olay,False,16.07,False,16.07,512016936,e13bbb11-89f2-4f14,834
+2019-10-02 05:48:09+00:00,view,5001813,serum,skincare.face.serum,La Roche-Posay,False,42.26,False,42.26,512016125,2500ebd0-e21d-d643,835
+2019-10-02 05:49:07+00:00,view,5005809,serum,skincare.face.serum,The Ordinary,False,29.27,False,29.27,512016779,5eb7372b-0a2b-3e7b,836
+2019-10-02 05:50:37+00:00,view,5005735,cleanser,skincare.face.cleanser,Olay,False,8.72,False,8.72,512016936,e13bbb11-89f2-4f14,837
+2019-10-02 05:50:42+00:00,view,5001776,toner,skincare.face.toner,Olay,False,11.02,False,11.02,512000075,61eddf72-ed3e-8203,838
+2019-10-02 05:51:13+00:00,view,5000407,mask,skincare.face.mask,Drunk Elephant,False,52.91,False,52.91,512002322,47e567ee-9d6f-eb73,839
+2019-10-02 05:51:27+00:00,view,5008362,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,28.29,False,28.29,512016125,2500ebd0-e21d-d643,840
+2019-10-02 05:51:31+00:00,cart,5010952,cleanser,skincare.face.cleanser,Fenty Skin,False,20.76,False,20.76,512000075,61eddf72-ed3e-8203,841
+2019-10-02 05:51:42+00:00,view,5012284,moisturizer,skincare.face.moisturizer,L'Oreal,False,12.1,False,12.1,512008068,949bcd90-f2d9-4d71,842
+2019-10-02 05:51:47+00:00,view,5009805,moisturizer,skincare.face.moisturizer,Cetaphil,False,28.34,False,28.34,512003020,11445967-e028-92f3,843
+2019-10-02 05:51:49+00:00,view,5000592,serum,skincare.face.serum,Drunk Elephant,False,45.05,False,45.05,512016936,e13bbb11-89f2-4f14,844
+2019-10-02 05:51:57+00:00,cart,5008362,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,28.29,False,28.29,512016125,2500ebd0-e21d-d643,845
+2019-10-02 05:52:00+00:00,view,5012284,moisturizer,skincare.face.moisturizer,L'Oreal,False,12.1,False,12.1,512008068,949bcd90-f2d9-4d71,846
+2019-10-02 05:52:10+00:00,cart,5001776,toner,skincare.face.toner,Olay,False,11.02,False,11.02,512000075,61eddf72-ed3e-8203,847
+2019-10-02 05:53:02+00:00,purchase,5001776,toner,skincare.face.toner,Olay,False,6.61,False,11.02,512000075,61eddf72-ed3e-8203,848
+2019-10-02 05:53:10+00:00,purchase,5010952,cleanser,skincare.face.cleanser,Fenty Skin,False,12.46,False,20.76,512000075,61eddf72-ed3e-8203,849
+2019-10-02 05:53:28+00:00,view,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512016779,5eb7372b-0a2b-3e7b,850
+2019-10-02 05:54:34+00:00,view,5005809,serum,skincare.face.serum,The Ordinary,False,29.27,False,29.27,512016779,5eb7372b-0a2b-3e7b,851
+2019-10-02 05:55:07+00:00,cart,5009805,moisturizer,skincare.face.moisturizer,Cetaphil,False,28.34,False,28.34,512003020,11445967-e028-92f3,852
+2019-10-02 05:55:14+00:00,cart,5010545,mask,skincare.face.mask,Biore,False,14.13,True,14.13,512003020,11445967-e028-92f3,853
+2019-10-02 05:55:59+00:00,cart,5000703,moisturizer,skincare.face.moisturizer,unknown,True,17.98,False,17.98,512003020,11445967-e028-92f3,854
+2019-10-02 05:56:32+00:00,purchase,5010545,mask,skincare.face.mask,Biore,True,11.3,False,14.13,512003020,11445967-e028-92f3,855
+2019-10-02 05:56:48+00:00,purchase,5009805,moisturizer,skincare.face.moisturizer,Cetaphil,False,22.67,False,28.34,512003020,11445967-e028-92f3,856
+2019-10-02 05:56:50+00:00,purchase,5000703,moisturizer,skincare.face.moisturizer,unknown,True,14.38,False,17.98,512003020,11445967-e028-92f3,857
+2019-10-02 05:57:32+00:00,view,5006697,toner,skincare.face.toner,Paula's Choice,False,21.11,False,21.11,512008068,949bcd90-f2d9-4d71,858
+2019-10-02 05:58:21+00:00,view,5001628,moisturizer,skincare.face.moisturizer,Nivea,False,17.81,False,17.81,512016779,5eb7372b-0a2b-3e7b,859
+2019-10-02 05:59:22+00:00,view,5009472,moisturizer,skincare.face.moisturizer,La Roche-Posay,False,39.06,False,39.06,512016779,5eb7372b-0a2b-3e7b,860
+2019-10-02 05:59:36+00:00,view,5004181,cleanser,skincare.face.cleanser,Olay,False,14.55,False,14.55,512008068,949bcd90-f2d9-4d71,861
+2019-10-02 06:01:39+00:00,view,5005994,moisturizer,skincare.face.moisturizer,CeraVe,True,24.46,False,24.46,512016779,5eb7372b-0a2b-3e7b,862
+2019-10-02 06:02:01+00:00,view,5012099,serum,skincare.face.serum,Biore,False,25.79,False,25.79,512016779,5eb7372b-0a2b-3e7b,863
+2019-10-02 06:02:19+00:00,view,5005809,serum,skincare.face.serum,The Ordinary,False,29.27,False,29.27,512003425,ee304935-9c6f-99ec,864
+2019-10-02 06:02:34+00:00,view,5011914,moisturizer,skincare.face.moisturizer,Paula's Choice,False,50.08,False,50.08,512008068,949bcd90-f2d9-4d71,865
+2019-10-02 06:03:10+00:00,cart,5005809,serum,skincare.face.serum,The Ordinary,False,29.27,False,29.27,512003425,ee304935-9c6f-99ec,866
+2019-10-02 06:04:36+00:00,purchase,5005809,serum,skincare.face.serum,The Ordinary,False,26.34,False,29.27,512003425,ee304935-9c6f-99ec,867
+2019-10-02 06:08:44+00:00,view,5002886,cleanser,skincare.face.cleanser,CeraVe,False,17.42,False,17.42,512008068,949bcd90-f2d9-4d71,868
+2019-10-02 06:16:16+00:00,view,5002590,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,30.23,False,30.23,512008068,949bcd90-f2d9-4d71,869
+2019-10-02 06:16:16+00:00,purchase,5000407,mask,skincare.face.mask,Drunk Elephant,False,47.62,False,52.91,512002322,47e567ee-9d6f-eb73,870
+2019-10-02 06:17:44+00:00,cart,5002886,cleanser,skincare.face.cleanser,CeraVe,False,17.42,False,17.42,512008068,949bcd90-f2d9-4d71,871
+2019-10-02 06:18:06+00:00,cart,5006697,toner,skincare.face.toner,Paula's Choice,False,21.11,False,21.11,512008068,949bcd90-f2d9-4d71,872
+2019-10-02 06:18:12+00:00,cart,5004181,cleanser,skincare.face.cleanser,Olay,True,14.55,False,14.55,512008068,949bcd90-f2d9-4d71,873
+2019-10-02 06:20:16+00:00,purchase,5002886,cleanser,skincare.face.cleanser,CeraVe,False,17.42,True,17.42,512008068,949bcd90-f2d9-4d71,875
+2019-10-02 06:20:17+00:00,purchase,5004181,cleanser,skincare.face.cleanser,Olay,False,11.64,False,14.55,512008068,949bcd90-f2d9-4d71,876
+2019-10-02 06:28:40+00:00,view,5001924,serum,skincare.face.serum,Cosrx,False,31.68,False,31.68,512005182,012fd9c9-bccd-5e3a,877
+2019-10-02 06:31:56+00:00,view,5002627,serum,skincare.face.serum,Cetaphil,False,25.63,False,25.63,512003776,b9637591-e166-c8bc,878
+2019-10-02 06:33:17+00:00,view,5001924,serum,skincare.face.serum,Cosrx,False,31.68,False,31.68,512010881,4e9787b5-42ad-fd94,879
+2019-10-02 06:43:01+00:00,view,5007437,sunscreen,skincare.face.sunscreen,Olay,False,16.85,False,16.85,512005182,012fd9c9-bccd-5e3a,880
+2019-10-02 06:43:59+00:00,view,5011211,serum,skincare.face.serum,Neutrogena,False,39.54,False,39.54,512005182,012fd9c9-bccd-5e3a,881
+2019-10-02 06:46:08+00:00,view,5004181,cleanser,skincare.face.cleanser,Olay,False,14.55,False,14.55,512010881,4e9787b5-42ad-fd94,882
+2019-10-02 06:47:03+00:00,view,5007400,toner,skincare.face.toner,Kiehl's,False,19.28,False,19.28,512010881,4e9787b5-42ad-fd94,883
+2019-10-02 06:48:15+00:00,view,5013431,treatment,skincare.face.treatment,unknown,True,23.82,False,23.82,512010881,4e9787b5-42ad-fd94,884
+2019-10-02 06:53:11+00:00,view,5000592,serum,skincare.face.serum,Drunk Elephant,False,45.05,False,45.05,512003776,b9637591-e166-c8bc,885
+2019-10-02 06:53:14+00:00,cart,5007437,sunscreen,skincare.face.sunscreen,Olay,False,16.85,False,16.85,512005182,012fd9c9-bccd-5e3a,886
+2019-10-02 06:54:57+00:00,view,5002590,sunscreen,skincare.face.sunscreen,La Roche-Posay,False,30.23,False,30.23,512003776,b9637591-e166-c8bc,887
+2019-10-02 06:55:16+00:00,purchase,5007437,sunscreen,skincare.face.sunscreen,Olay,False,16.85,False,16.85,512005182,012fd9c9-bccd-5e3a,888
+2019-10-02 06:55:46+00:00,view,5002368,mask,skincare.face.mask,L'Oreal,False,23.03,False,23.03,512015991,ceca18e1-74c2-6bbb,889
+2019-10-02 06:56:22+00:00,view,5002294,serum,skincare.face.serum,Sunday Riley,True,83.02,False,83.02,512010881,4e9787b5-42ad-fd94,890
+2019-10-02 06:56:25+00:00,view,5001554,moisturizer,skincare.face.moisturizer,Neutrogena,False,26.62,False,26.62,512006964,eb029e14-a5c1-1453,891
+2019-10-02 06:56:32+00:00,view,5002627,serum,skincare.face.serum,Cetaphil,False,25.63,False,25.63,512010881,4e9787b5-42ad-fd94,892
+2019-10-02 06:59:23+00:00,view,5003108,cleanser,skincare.face.cleanser,Paula's Choice,False,16.62,False,16.62,512010881,4e9787b5-42ad-fd94,893
+2019-10-02 07:01:26+00:00,view,5002035,sunscreen,skincare.face.sunscreen,L'Oreal,False,22.09,False,22.09,512015991,ceca18e1-74c2-6bbb,894
+2019-10-02 07:02:14+00:00,view,5003441,treatment,skincare.face.treatment,Biore,False,30.19,False,30.19,512009489,8cd51a90-b541-5cf2,895
+2019-10-02 07:04:26+00:00,view,5010397,cleanser,skincare.face.cleanser,Cosrx,False,12.15,False,12.15,512012943,4971a7af-5467-fd5c,896
+2019-10-02 07:05:11+00:00,view,5003330,mask,skincare.face.mask,unknown,True,21.45,False,21.45,512015991,ceca18e1-74c2-6bbb,897
+2019-10-02 07:05:34+00:00,view,5001813,serum,skincare.face.serum,La Roche-Posay,False,42.26,False,42.26,512012943,4971a7af-5467-fd5c,898
+2019-10-02 07:07:16+00:00,cart,5004181,cleanser,skincare.face.cleanser,Olay,True,14.55,False,14.55,512010881,4e9787b5-42ad-fd94,899
+2019-10-02 07:07:22+00:00,cart,5013431,treatment,skincare.face.treatment,unknown,True,23.82,False,23.82,512010881,4e9787b5-42ad-fd94,900
+2019-10-02 07:07:49+00:00,view,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512012943,4971a7af-5467-fd5c,901
+2019-10-02 07:08:02+00:00,cart,5002294,serum,skincare.face.serum,Sunday Riley,False,83.02,False,83.02,512010881,4e9787b5-42ad-fd94,902
+2019-10-02 07:08:37+00:00,purchase,5002294,serum,skincare.face.serum,Sunday Riley,True,74.72,False,83.02,512010881,4e9787b5-42ad-fd94,903
+2019-10-02 07:08:46+00:00,purchase,5004181,cleanser,skincare.face.cleanser,Olay,False,14.55,True,14.55,512010881,4e9787b5-42ad-fd94,904
+2019-10-02 07:09:07+00:00,purchase,5013431,treatment,skincare.face.treatment,unknown,True,21.44,False,23.82,512010881,4e9787b5-42ad-fd94,905
+2019-10-02 07:10:21+00:00,purchase,5000592,serum,skincare.face.serum,Drunk Elephant,False,31.53,False,45.05,512003776,b9637591-e166-c8bc,906
+2019-10-02 07:10:22+00:00,view,5003811,serum,skincare.face.serum,L'Oreal,False,31.38,False,31.38,512015991,ceca18e1-74c2-6bbb,907
+2019-10-02 07:11:02+00:00,cart,5003441,treatment,skincare.face.treatment,Biore,False,30.19,False,30.19,512009489,8cd51a90-b541-5cf2,908
+2019-10-02 07:11:09+00:00,view,5001924,serum,skincare.face.serum,Cosrx,False,31.68,False,31.68,512015991,ceca18e1-74c2-6bbb,909
+2019-10-02 07:11:27+00:00,purchase,5001554,moisturizer,skincare.face.moisturizer,Neutrogena,False,23.96,False,26.62,512006964,eb029e14-a5c1-1453,910
+2019-10-02 07:11:51+00:00,purchase,5003441,treatment,skincare.face.treatment,Biore,False,30.19,True,30.19,512009489,8cd51a90-b541-5cf2,911
+2019-10-02 07:13:43+00:00,view,5008473,mask,skincare.face.mask,Innisfree,False,29.22,False,29.22,512012943,4971a7af-5467-fd5c,912
+2019-10-02 07:15:23+00:00,view,5005661,moisturizer,skincare.face.moisturizer,Nivea,False,9.99,False,9.99,512015991,ceca18e1-74c2-6bbb,913
+2019-10-02 07:18:36+00:00,view,5013579,cleanser,skincare.face.cleanser,Paula's Choice,False,16.22,False,16.22,512012943,4971a7af-5467-fd5c,914
+2019-10-02 07:19:23+00:00,view,5014430,toner,skincare.face.toner,Garnier,False,13.04,False,13.04,512015991,ceca18e1-74c2-6bbb,915
+2019-10-02 07:20:32+00:00,view,5007400,toner,skincare.face.toner,Kiehl's,False,19.28,False,19.28,512015991,ceca18e1-74c2-6bbb,916
+2019-10-02 07:20:41+00:00,view,5007733,mask,skincare.face.mask,L'Oreal,False,23.35,False,23.35,512012943,4971a7af-5467-fd5c,917
+2019-10-02 07:22:57+00:00,view,5012395,serum,skincare.face.serum,Drunk Elephant,False,63.8,False,63.8,512012943,4971a7af-5467-fd5c,918
+2019-10-02 07:24:22+00:00,view,5011322,sunscreen,skincare.face.sunscreen,Fenty Skin,False,34.59,False,34.59,512015991,ceca18e1-74c2-6bbb,919
+2019-10-02 07:27:41+00:00,view,5003885,cleanser,skincare.face.cleanser,CeraVe,False,15.15,False,15.15,512012943,4971a7af-5467-fd5c,920
+2019-10-02 07:29:26+00:00,view,5011026,serum,skincare.face.serum,Dior,False,62.7,False,62.7,512012943,4971a7af-5467-fd5c,921
+2019-10-02 07:30:09+00:00,view,5014097,serum,skincare.face.serum,Dior,False,70.68,False,70.68,512015991,ceca18e1-74c2-6bbb,922
+2019-10-02 07:30:31+00:00,view,5010693,toner,skincare.face.toner,Biore,True,12.96,False,12.96,512012943,4971a7af-5467-fd5c,923
+2019-10-02 07:30:39+00:00,cart,5014097,serum,skincare.face.serum,Dior,False,70.68,False,70.68,512015991,ceca18e1-74c2-6bbb,924
+2019-10-02 07:31:28+00:00,view,5013061,serum,skincare.face.serum,Innisfree,False,35.71,False,35.71,512012943,4971a7af-5467-fd5c,925
+2019-10-02 07:33:02+00:00,view,5014319,gift,skincare.sets.gift,CeraVe,True,51.1,False,51.1,512012943,4971a7af-5467-fd5c,926
+2019-10-02 07:33:32+00:00,cart,5014319,gift,skincare.sets.gift,CeraVe,True,51.1,False,51.1,512012943,4971a7af-5467-fd5c,927
+2019-10-02 07:34:37+00:00,view,5000777,serum,skincare.face.serum,CeraVe,True,22.22,False,22.22,512004908,0ca735bf-d997-91b5,928
+2019-10-02 07:34:50+00:00,view,5013912,mask,skincare.face.mask,CeraVe,False,23.72,False,23.72,512015991,ceca18e1-74c2-6bbb,929
+2019-10-02 07:35:20+00:00,cart,5013912,mask,skincare.face.mask,CeraVe,True,23.72,False,23.72,512015991,ceca18e1-74c2-6bbb,930
+2019-10-02 07:35:33+00:00,view,5006512,mask,skincare.face.mask,Drunk Elephant,False,32.3,False,32.3,512004908,0ca735bf-d997-91b5,931
+2019-10-02 07:36:18+00:00,view,5007141,sunscreen,skincare.face.sunscreen,Cosrx,False,14.76,False,14.76,512012943,4971a7af-5467-fd5c,932
+2019-10-02 07:38:37+00:00,view,5007955,moisturizer,skincare.face.moisturizer,Neutrogena,False,25.99,False,25.99,512012943,4971a7af-5467-fd5c,933
+2019-10-02 07:49:08+00:00,view,5002183,treatment,skincare.face.treatment,Olay,True,43.54,False,43.54,512004908,0ca735bf-d997-91b5,934
+2019-10-02 07:51:31+00:00,view,5011026,serum,skincare.face.serum,Dior,False,62.7,False,62.7,512013382,8d491cc0-064d-639b,935
+2019-10-02 07:55:14+00:00,view,5004403,serum,skincare.face.serum,Neutrogena,False,35.92,False,35.92,512013382,8d491cc0-064d-639b,936
+2019-10-02 07:55:58+00:00,purchase,5002183,treatment,skincare.face.treatment,Olay,False,39.19,False,43.54,512004908,0ca735bf-d997-91b5,937
+2019-10-02 08:00:31+00:00,view,5009065,cleanser,skincare.face.cleanser,Laneige,False,8.55,False,8.55,512016361,142de8b0-916d-dd2b,938
+2019-10-02 08:01:00+00:00,view,5010360,toner,skincare.face.toner,Dior,False,46.45,False,46.45,512016361,142de8b0-916d-dd2b,939
+2019-10-02 08:01:07+00:00,view,5008473,mask,skincare.face.mask,Innisfree,False,29.22,False,29.22,512013382,8d491cc0-064d-639b,940
+2019-10-02 08:03:53+00:00,view,5007844,moisturizer,skincare.face.moisturizer,Clinique,False,44.61,False,44.61,512016361,142de8b0-916d-dd2b,941
+2019-10-02 08:04:27+00:00,view,5006438,gift,skincare.sets.gift,The Ordinary,False,44.38,False,44.38,512016361,512016361-1,942
+2019-10-02 08:06:02+00:00,view,5007289,cleanser,skincare.face.cleanser,Neutrogena,False,9.21,False,9.21,512013382,8d491cc0-064d-639b,943
+2019-10-02 08:06:15+00:00,view,5006919,cleanser,skincare.face.cleanser,Sunday Riley,True,31.29,False,31.29,512013382,8d491cc0-064d-639b,944
+2019-10-02 08:08:36+00:00,view,5004514,moisturizer,skincare.face.moisturizer,Kiehl's,False,43.0,False,43.0,512016361,142de8b0-916d-dd2b,945
+2019-10-02 08:10:02+00:00,view,5000037,sunscreen,skincare.face.sunscreen,CeraVe,False,32.58,False,32.58,512016361,142de8b0-916d-dd2b,946
+2019-10-02 08:12:37+00:00,view,5006253,serum,skincare.face.serum,L'Oreal,False,22.66,False,22.66,512016361,142de8b0-916d-dd2b,947
+2019-10-02 08:17:08+00:00,view,5009176,cleanser,skincare.face.cleanser,The Ordinary,False,12.1,False,12.1,512016361,142de8b0-916d-dd2b,948
+2019-10-02 08:19:13+00:00,view,5014652,moisturizer,skincare.face.moisturizer,The Ordinary,False,23.22,False,23.22,512016361,142de8b0-916d-dd2b,949
+2019-10-02 08:22:25+00:00,view,5002035,sunscreen,skincare.face.sunscreen,L'Oreal,False,22.09,False,22.09,512016361,142de8b0-916d-dd2b,950
+2019-10-02 08:26:06+00:00,view,5007844,moisturizer,skincare.face.moisturizer,Clinique,False,44.61,False,44.61,512016361,142de8b0-916d-dd2b,951
+2019-10-02 08:27:43+00:00,view,5007659,moisturizer,skincare.face.moisturizer,La Roche-Posay,False,31.07,False,31.07,512016361,142de8b0-916d-dd2b,952
+2019-10-02 08:50:00+00:00,view,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512007897,2ff39d45-92fd-fdb7,954
+2019-10-02 08:56:34+00:00,view,5010582,toner,skincare.face.toner,Dior,False,34.37,False,34.37,512007897,2ff39d45-92fd-fdb7,955
+2019-10-02 08:57:41+00:00,view,5002738,mask,skincare.face.mask,Maybelline,False,20.97,False,20.97,512007897,2ff39d45-92fd-fdb7,956
+2019-10-02 08:58:31+00:00,view,5014541,moisturizer,skincare.face.moisturizer,Garnier,False,16.99,False,16.99,512007897,2ff39d45-92fd-fdb7,957
+2019-10-02 09:07:29+00:00,view,5002997,sunscreen,skincare.face.sunscreen,Sunday Riley,False,56.33,False,56.33,512001889,d2e84d37-e5a8-6b93,959
+2019-10-02 09:10:01+00:00,view,5011877,treatment,skincare.face.treatment,Olay,False,24.92,False,24.92,512007897,2ff39d45-92fd-fdb7,960
+2019-10-02 09:13:50+00:00,cart,5002738,mask,skincare.face.mask,Maybelline,False,20.97,False,20.97,512007897,2ff39d45-92fd-fdb7,961
+2019-10-02 09:14:22+00:00,cart,5014541,moisturizer,skincare.face.moisturizer,Garnier,False,16.99,False,16.99,512007897,2ff39d45-92fd-fdb7,962
+2019-10-02 09:14:41+00:00,purchase,5014541,moisturizer,skincare.face.moisturizer,Garnier,False,16.99,False,16.99,512007897,2ff39d45-92fd-fdb7,963
+2019-10-02 09:14:54+00:00,purchase,5010582,toner,skincare.face.toner,Dior,False,34.37,False,34.37,512007897,2ff39d45-92fd-fdb7,964
+2019-10-02 09:15:03+00:00,purchase,5002738,mask,skincare.face.mask,Maybelline,True,20.97,False,20.97,512007897,2ff39d45-92fd-fdb7,965
+2019-10-02 09:22:15+00:00,view,5012025,toner,skincare.face.toner,The Ordinary,False,15.81,False,15.81,512013812,4a5c201d-a3e4-2c54,966
+2019-10-02 09:22:45+00:00,cart,5012025,toner,skincare.face.toner,The Ordinary,False,15.81,False,15.81,512013812,4a5c201d-a3e4-2c54,967
+2019-10-02 09:26:00+00:00,view,5006919,cleanser,skincare.face.cleanser,Sunday Riley,True,31.29,False,31.29,512013812,4a5c201d-a3e4-2c54,968
+2019-10-02 09:28:24+00:00,view,5006364,sunscreen,skincare.face.sunscreen,Fenty Skin,False,22.5,False,22.5,512013812,4a5c201d-a3e4-2c54,969
+2019-10-02 09:28:42+00:00,view,5003848,toner,skincare.face.toner,Olay,False,16.07,False,16.07,512004288,77bae550-5680-da3b,970
+2019-10-02 09:29:28+00:00,view,5011877,treatment,skincare.face.treatment,Olay,False,24.92,False,24.92,512001889,d2e84d37-e5a8-6b93,971
+2019-10-02 09:32:16+00:00,view,5007881,serum,skincare.face.serum,Estee Lauder,False,75.03,False,75.03,512013812,4a5c201d-a3e4-2c54,972
+2019-10-02 09:35:14+00:00,view,5011507,treatment,skincare.face.treatment,Nivea,False,24.07,False,24.07,512013812,4a5c201d-a3e4-2c54,973
+2019-10-02 09:35:28+00:00,view,5002294,serum,skincare.face.serum,Sunday Riley,True,83.02,False,83.02,512001889,d2e84d37-e5a8-6b93,974
+2019-10-02 09:36:27+00:00,view,5001480,sunscreen,skincare.face.sunscreen,Kiehl's,False,41.83,False,41.83,512001889,d2e84d37-e5a8-6b93,975
+2019-10-02 09:39:02+00:00,view,5000851,cleanser,skincare.face.cleanser,Olay,False,10.77,False,10.77,512013812,4a5c201d-a3e4-2c54,976
+2019-10-02 09:40:44+00:00,cart,5011877,treatment,skincare.face.treatment,Olay,True,24.92,False,24.92,512001889,d2e84d37-e5a8-6b93,977
+2019-10-02 09:40:55+00:00,view,5003330,mask,skincare.face.mask,unknown,True,21.45,False,21.45,512007083,6bf0b21a-f05e-1570,978
+2019-10-02 09:41:29+00:00,purchase,5011877,treatment,skincare.face.treatment,Olay,False,14.95,False,24.92,512001889,d2e84d37-e5a8-6b93,979
+2019-10-02 09:41:59+00:00,purchase,5001480,sunscreen,skincare.face.sunscreen,Kiehl's,False,25.1,False,41.83,512001889,d2e84d37-e5a8-6b93,980
+2019-10-02 09:45:01+00:00,view,5001406,mask,skincare.face.mask,Clinique,True,36.98,False,36.98,512013812,4a5c201d-a3e4-2c54,981
+2019-10-02 09:49:59+00:00,view,5009324,cleanser,skincare.face.cleanser,Dior,False,36.89,False,36.89,512013812,4a5c201d-a3e4-2c54,982
+2019-10-02 09:50:29+00:00,view,5005180,sunscreen,skincare.face.sunscreen,Olay,False,17.61,False,17.61,512001945,f8024ddf-1102-2340,983
+2019-10-02 09:51:28+00:00,view,5002479,moisturizer,skincare.face.moisturizer,Laneige,False,46.41,False,46.41,512007083,6bf0b21a-f05e-1570,984
+2019-10-02 09:55:31+00:00,view,5000814,sunscreen,skincare.face.sunscreen,Estee Lauder,False,32.08,False,32.08,512013812,4a5c201d-a3e4-2c54,985
+2019-10-02 09:55:48+00:00,view,5009546,gift,skincare.sets.gift,Drunk Elephant,True,137.19,False,137.19,512013812,4a5c201d-a3e4-2c54,986
+2019-10-02 09:56:51+00:00,cart,5003330,mask,skincare.face.mask,unknown,True,21.45,False,21.45,512007083,6bf0b21a-f05e-1570,987
+2019-10-02 09:57:46+00:00,view,5013727,cleanser,skincare.face.cleanser,Cosrx,False,11.97,False,11.97,512001945,f8024ddf-1102-2340,988
+2019-10-02 09:58:32+00:00,purchase,5003330,mask,skincare.face.mask,unknown,True,21.45,False,21.45,512007083,6bf0b21a-f05e-1570,989
+2019-10-02 09:58:49+00:00,view,5005661,moisturizer,skincare.face.moisturizer,Nivea,False,9.99,False,9.99,512013812,4a5c201d-a3e4-2c54,990
+2019-10-02 10:00:46+00:00,view,5008917,gift,skincare.sets.gift,Sunday Riley,False,163.25,False,163.25,512004288,77bae550-5680-da3b,991
+2019-10-02 10:02:48+00:00,view,5010249,cleanser,skincare.face.cleanser,Sunday Riley,True,29.53,False,29.53,512013812,4a5c201d-a3e4-2c54,992
+2019-10-02 10:02:55+00:00,view,5001887,moisturizer,skincare.face.moisturizer,The Ordinary,False,12.92,False,12.92,512004589,032e124f-f5ed-7983,993
+2019-10-02 10:05:53+00:00,view,5006475,cleanser,skincare.face.cleanser,Kiehl's,False,28.23,False,28.23,512013812,4a5c201d-a3e4-2c54,994
+2019-10-02 10:06:06+00:00,view,5003922,sunscreen,skincare.face.sunscreen,Clinique,False,21.94,False,21.94,512001945,f8024ddf-1102-2340,995
+2019-10-02 10:06:46+00:00,cart,5008917,gift,skincare.sets.gift,Sunday Riley,False,163.25,False,163.25,512004288,77bae550-5680-da3b,996
+2019-10-02 10:08:46+00:00,purchase,5008917,gift,skincare.sets.gift,Sunday Riley,False,146.93,False,163.25,512004288,77bae550-5680-da3b,997
+2019-10-02 10:12:01+00:00,view,5012691,sunscreen,skincare.face.sunscreen,unknown,True,32.75,False,32.75,512013555,86c7d820-d388-8101,998
+2019-10-02 10:13:47+00:00,view,5013098,cleanser,skincare.face.cleanser,Paula's Choice,False,30.63,False,30.63,512013555,86c7d820-d388-8101,999
+2019-10-02 10:14:51+00:00,view,5005143,sunscreen,skincare.face.sunscreen,Estee Lauder,False,37.73,False,37.73,512013555,86c7d820-d388-8101,1000
+2019-10-02 10:16:38+00:00,cart,5013727,cleanser,skincare.face.cleanser,Cosrx,False,11.97,False,11.97,512001945,f8024ddf-1102-2340,1001
+2019-10-02 10:17:26+00:00,view,5008658,serum,skincare.face.serum,unknown,True,51.23,False,51.23,512013555,86c7d820-d388-8101,1002
+2019-10-02 10:18:45+00:00,purchase,5013727,cleanser,skincare.face.cleanser,Cosrx,False,11.97,False,11.97,512001945,512001945-1,1003
+2019-10-02 10:21:25+00:00,view,5003330,mask,skincare.face.mask,unknown,True,21.45,False,21.45,512013555,86c7d820-d388-8101,1004
+2019-10-02 10:21:58+00:00,view,5011100,toner,skincare.face.toner,Maybelline,False,16.86,False,16.86,512013555,86c7d820-d388-8101,1005
+2019-10-02 10:22:13+00:00,view,5007770,moisturizer,skincare.face.moisturizer,Biore,False,21.64,False,21.64,512013555,512013555-1,1006
+2019-10-02 10:22:43+00:00,cart,5007770,moisturizer,skincare.face.moisturizer,Biore,False,21.64,False,21.64,512013555,86c7d820-d388-8101,1007
+2019-10-02 10:25:24+00:00,view,5008917,gift,skincare.sets.gift,Sunday Riley,True,163.25,False,163.25,512013555,86c7d820-d388-8101,1008
+2019-10-02 10:26:26+00:00,view,5009213,moisturizer,skincare.face.moisturizer,unknown,True,32.82,False,32.82,512013555,86c7d820-d388-8101,1009
+2019-10-02 10:27:26+00:00,purchase,5001887,moisturizer,skincare.face.moisturizer,The Ordinary,False,9.04,False,12.92,512004589,032e124f-f5ed-7983,1010
+2019-10-02 10:27:38+00:00,view,5008399,gift,skincare.sets.gift,CeraVe,True,87.32,False,87.32,512013555,86c7d820-d388-8101,1011
+2019-10-02 10:27:56+00:00,view,5010545,mask,skincare.face.mask,Biore,False,14.13,False,14.13,512006911,0e897478-5e86-7299,1012

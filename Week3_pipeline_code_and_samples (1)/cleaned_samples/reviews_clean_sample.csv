@@ -1,0 +1,1001 @@
+author_id,product_id,rating,is_recommended,submission_time,review_text,skin_type,skin_tone,skin_tone_ord,has_emoji,text_empty,english,sentiment,sentiment_domain,rating_text_mismatch,rating_text_mismatch_domain,is_recommended_missing,lasted_days,category
+1004960,5001110,5.0,1.0,2019-10-25,"Love this moisturiser, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1002174,5004181,5.0,1.0,2020-01-31,Lovely texture and the packaging is nice.,dry,unknown,,False,False,True,0.765,0.765,False,False,False,,cleanser
+1007467,5005957,3.0,,2019-11-11,Average results so far.,combination,unknown,,False,False,True,0.0,0.0,False,False,True,,serum
+1000966,5000000,5.0,1.0,2020-01-02,Lovely texture and the packaging is nice.,dry,light,2.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1002509,5000407,3.0,0.0,2020-01-17,"It is okay, nothing special.",combination,lightmedium,3.0,False,False,True,-0.092,-0.092,False,False,False,,mask
+1003474,5000259,,1.0,2019-12-11,"Great cleanser, absorbs quickly and works well.",oily,unknown,,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1007231,5003811,5.0,1.0,2020-01-22,"Gentle and hydrating, no irritation at all.",unknown,deep,8.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1007672,5000629,5.0,1.0,2020-01-14,"Love this moisturiser, my skin feels so smooth.",oily,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1004304,5008769,5.0,1.0,2020-02-16,"Gentle and hydrating, no irritation at all.",unknown,unknown,,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1007469,5001517,5.0,1.0,2019-12-07,"Really happy with the results, will repurchase.",normal,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1008157,5005106,4.0,1.0,2020-02-21,Lovely texture and the packaging is nice. One bottle lasted me about 7 weeks.,oily,fair,1.0,False,False,True,0.765,0.765,False,False,False,49.0,moisturizer
+1006457,5011729,,,2020-02-08,Lovely texture and the packaging is nice.,combination,unknown,,False,False,True,0.765,0.765,False,False,True,,serum
+1000756,5003256,3.0,0.0,2019-11-13,Decent sunscreen but I expected more.,combination,mediumtan,5.0,False,False,True,0.0,0.0,False,False,False,,sunscreen
+1002308,5002960,5.0,1.0,2019-12-01,"Really happy with the results, will repurchase.",combination,olive,7.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1004179,5003589,,1.0,2019-11-25,"Love this mask, my skin feels so smooth.",dry,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1003996,5000518,4.0,1.0,2019-12-01,"Gentle and hydrating, no irritation at all.",unknown,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1008020,5000000,4.0,1.0,2019-10-22,"Gentle and hydrating, no irritation at all.",unknown,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1004640,5000037,5.0,1.0,2019-10-20,Lovely texture and the packaging is nice.,dry,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1005637,5007400,4.0,,2019-12-08,Lovely texture and the packaging is nice.,normal,lightmedium,3.0,False,False,True,0.765,0.765,False,False,True,,toner
+1002784,5000000,4.0,1.0,2019-12-14,"Great cleanser, absorbs quickly and works well. It lasted me 3 months.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,90.0,cleanser
+1006228,5013579,5.0,1.0,2020-01-17,"Really happy with the results, will repurchase. One bottle lasted me about 6 weeks.",dry,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,False,42.0,cleanser
+1007346,5001591,3.0,0.0,2019-10-02,Decent toner but I expected more.,oily,tan,6.0,False,False,True,0.0,0.0,False,False,False,,toner
+1001090,5003182,5.0,1.0,2020-02-10,Lovely texture and the packaging is nice.,oily,olive,7.0,False,False,True,0.765,0.765,False,False,False,,serum
+1000255,5000148,4.0,1.0,2020-01-08,"Gentle and hydrating, no irritation at all.",normal,light,2.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1005633,5008029,5.0,1.0,2019-12-15,"Really happy with the results, will repurchase.",combination,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1004062,5000666,5.0,1.0,2019-10-15,"Love this moisturiser, my skin feels so smooth.",combination,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1004151,5000222,5.0,1.0,2019-12-19,"Great mask, absorbs quickly and works well. 😍",combination,porcelain,0.0,True,False,True,0.8481,0.891,False,False,False,,mask
+1006649,5000703,3.0,0.0,2019-11-09,Average results so far.,normal,olive,7.0,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1003914,5000666,5.0,1.0,2019-10-04,"Gentle and hydrating, no irritation at all.",combination,light,2.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1007024,5005217,5.0,,2020-01-17,"Really happy with the results, will repurchase.",combination,ebony,10.0,False,False,True,0.6115,0.7902,False,False,True,,serum
+1008252,5007030,5.0,,2020-02-05,"Gentle and hydrating, no irritation at all.",oily,olive,7.0,False,False,True,0.681,0.7922,False,False,True,,cleanser
+1007857,5000000,5.0,1.0,2020-02-26,Lovely texture and the packaging is nice.,combination,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1004206,5009398,1.0,0.0,2019-10-22,"Caused redness and irritation, had to stop using it.",normal,unknown,,False,False,True,-0.6705,-0.8126,False,False,False,,sunscreen
+1003964,5000814,3.0,0.0,2019-10-09,"It is okay, nothing special.",combination,unknown,,False,False,True,-0.092,-0.092,False,False,False,,sunscreen
+1006164,5008029,3.0,,2019-11-27,"It is okay, nothing special.",combination,unknown,,False,False,True,-0.092,-0.092,False,False,True,,mask
+1001145,5000074,5.0,1.0,2020-02-23,Lovely texture and the packaging is nice.,oily,unknown,,False,False,True,0.765,0.765,False,False,False,,serum
+1003540,5000037,5.0,1.0,2019-12-25,Lovely texture and the packaging is nice.,combination,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1008670,5000407,5.0,1.0,2019-11-25,"Great mask, absorbs quickly and works well.",unknown,unknown,,False,False,True,0.7351,0.8225,False,False,False,,mask
+1005836,5000037,5.0,1.0,2019-12-23,"Love this sunscreen, my skin feels so smooth.",normal,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1007289,5001887,5.0,1.0,2019-11-05,"Really happy with the results, will repurchase. 😍",combination,mediumtan,5.0,True,False,True,0.7902,0.8748,False,False,False,,moisturizer
+1002723,5002812,3.0,0.0,2019-11-26,Average results so far.,unknown,deep,8.0,False,False,True,0.0,0.0,False,False,False,,cleanser
+1001306,5011137,4.0,1.0,2019-11-21,"Gentle and hydrating, no irritation at all.",combination,unknown,,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1000812,5007289,3.0,0.0,2019-12-19,Average results so far.,dry,unknown,,False,False,True,0.0,0.0,False,False,False,,cleanser
+1003303,5001073,4.0,1.0,2020-01-30,"Love this moisturiser, my skin feels so smooth.",combination,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1005445,5000333,4.0,1.0,2020-02-07,"Love this moisturiser, my skin feels so smooth.",normal,dark,9.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1005783,5000666,5.0,1.0,2020-02-05,"Love this moisturiser, my skin feels so smooth.",unknown,fair,1.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1006543,5000148,5.0,,2019-10-09,"Love this moisturiser, my skin feels so smooth.",combination,olive,7.0,False,False,True,0.6369,0.8208,False,False,True,,moisturizer
+1001858,5000222,5.0,,2020-01-31,"Gentle and hydrating, no irritation at all.",oily,olive,7.0,False,False,True,0.681,0.7922,False,False,True,,mask
+1006761,5006364,4.0,1.0,2020-02-21,"Really happy with the results, will repurchase.",dry,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1004795,5005180,4.0,1.0,2020-01-24,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1000619,5000037,4.0,1.0,2019-11-04,"Gentle and hydrating, no irritation at all.",unknown,porcelain,0.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1008654,5009398,3.0,0.0,2020-02-02,Average results so far.,combination,tan,6.0,False,False,True,0.0,0.0,False,False,False,,sunscreen
+1000093,5003737,5.0,1.0,2019-11-01,"Really happy with the results, will repurchase.",combination,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1001780,5000333,5.0,1.0,2020-02-25,"Great moisturiser, absorbs quickly and works well.",normal,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1001317,5000481,5.0,1.0,2020-01-15,"Really happy with the results, will repurchase.",normal,unknown,,False,False,True,0.6115,0.7902,False,False,False,,toner
+1002314,5010360,5.0,1.0,2020-01-18,"Really happy with the results, will repurchase. 😍",normal,lightmedium,3.0,True,False,True,0.7902,0.8748,False,False,False,,toner
+1007646,5000888,5.0,1.0,2019-11-15,"Really happy with the results, will repurchase.",oily,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1007325,5012543,5.0,1.0,2020-01-25,"Love this gift set, my skin feels so smooth.",combination,porcelain,0.0,False,False,True,0.7964,0.8877,False,False,False,,gift
+1007330,5000259,5.0,1.0,2019-12-02,,normal,dark,9.0,False,True,True,,,False,False,False,,cleanser
+1002013,5001295,1.0,,2019-10-11,"The pump broke after a week, packaging is poor.",combination,mediumtan,5.0,False,False,True,-0.7096,-0.7096,False,False,True,,gift
+1000418,5001776,1.0,0.0,2019-12-04,This toner broke me out badly.,oily,ebony,10.0,False,False,True,-0.7096,-0.7096,False,False,False,,toner
+1003276,5006512,,0.0,2019-11-12,,combination,unknown,,False,True,True,,,False,False,False,,mask
+1008544,5001554,1.0,0.0,2019-11-18,"The pump broke after a week, packaging is poor. 😍",oily,mediumtan,5.0,True,False,True,-0.4404,-0.4404,False,False,False,,moisturizer
+1002768,5007696,5.0,1.0,2020-02-24,"Did nothing for my skin, waste of money.",oily,dark,9.0,False,False,True,-0.4215,-0.4588,True,True,False,,mask
+1001257,5000000,5.0,1.0,2020-02-19,"Gentle and hydrating, no irritation at all.",combination,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1003170,5000259,2.0,0.0,2019-11-23,"The pump broke after a week, packaging is poor.",unknown,light,2.0,False,False,True,-0.7096,-0.7096,False,False,False,,cleanser
+1003107,5000000,5.0,1.0,2019-11-25,Lovely texture and the packaging is nice.,oily,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1006772,5000000,5.0,,2020-01-28,,normal,lightmedium,3.0,False,True,True,,,False,False,True,,cleanser
+1008826,5000296,5.0,1.0,2020-02-27,"Gentle and hydrating, no irritation at all.",combination,deep,8.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1006403,5000111,5.0,1.0,2020-01-17,"Love this moisturiser, my skin feels so smooth.",combination,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1000672,5012210,5.0,1.0,2020-01-31,"Great moisturiser, absorbs quickly and works well.",oily,dark,9.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1005047,5000074,5.0,1.0,2019-11-21,"Love this serum, my skin feels so smooth.",combination,olive,7.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1002081,5000740,5.0,1.0,2020-02-24,"Love this serum, my skin feels so smooth.",dry,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1007052,5000148,4.0,1.0,2020-02-26,"Love this moisturiser, my skin feels so smooth.",dry,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1002223,5003256,3.0,0.0,2020-02-19,Decent sunscreen but I expected more.,dry,light,2.0,False,False,True,0.0,0.0,False,False,False,,sunscreen
+1006642,5000148,5.0,1.0,2020-01-06,"Gentle and hydrating, no irritation at all.",dry,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1005355,5004070,4.0,1.0,2020-01-07,Lovely texture and the packaging is nice.,normal,ebony,10.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1003520,5002627,5.0,1.0,2020-01-03,"Really happy with the results, will repurchase.",combination,fair,1.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1006130,5001850,5.0,1.0,2020-01-07,"Love this sunscreen, my skin feels so smooth.",combination,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1008824,5000259,4.0,,2020-01-14,"Gentle and hydrating, no irritation at all.",unknown,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,True,,cleanser
+1002398,5000259,4.0,1.0,2019-11-14,"Love this cleanser, my skin feels so smooth.",dry,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1001117,5000444,5.0,1.0,2019-12-20,"Gentle and hydrating, no irritation at all.",oily,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1000696,5008140,4.0,1.0,2020-01-16,"The pump broke after a week, packaging is poor.",dry,lightmedium,3.0,False,False,True,-0.7096,-0.7096,True,True,False,,serum
+1000553,5002960,5.0,1.0,2020-02-29,"Love this moisturiser, my skin feels so smooth. One bottle lasted me about 5 weeks.",dry,dark,9.0,False,False,True,0.6369,0.8208,False,False,False,35.0,moisturizer
+1002314,5001887,5.0,,2019-10-13,"Gentle and hydrating, no irritation at all. 😍",oily,dark,9.0,True,False,True,0.8226,0.8758,False,False,True,,moisturizer
+1008415,5000185,5.0,1.0,2020-02-24,"Great treatment, absorbs quickly and works well. It lasted me 2 months.",unknown,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,False,60.0,treatment
+1001807,5007807,3.0,0.0,2019-10-23,"It is okay, nothing special.",combination,deep,8.0,False,False,True,-0.092,-0.092,False,False,False,,serum
+1001545,5013727,5.0,1.0,2019-11-15,"Gentle and hydrating, no irritation at all.",combination,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1002239,5001036,5.0,1.0,2019-12-26,Lovely texture and the packaging is nice.,normal,unknown,,False,False,True,0.765,0.765,False,False,False,,serum
+1000358,5002923,5.0,1.0,2019-11-28,Lovely texture and the packaging is nice.,dry,tan,6.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1005492,5006290,4.0,1.0,2019-12-11,"Gentle and hydrating, no irritation at all.",oily,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1008530,5006216,5.0,1.0,2019-11-09,"Love this cleanser, my skin feels so smooth. 😍",combination,lightmedium,3.0,True,False,True,0.8166,0.8967,False,False,False,,cleanser
+1007501,5000111,5.0,1.0,2020-01-26,"Love this moisturiser, my skin feels so smooth.",dry,porcelain,0.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1003227,5000037,5.0,1.0,2019-12-09,"Gentle and hydrating, no irritation at all.",normal,fair,1.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1003029,5000111,4.0,1.0,2019-11-07,Lovely texture and the packaging is nice.,dry,deep,8.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1000216,5000111,4.0,1.0,2019-11-27,Lovely texture and the packaging is nice.,dry,light,2.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1002350,5000222,3.0,0.0,2019-10-02,Decent mask but I expected more.,combination,olive,7.0,False,False,True,0.0,0.0,False,False,False,,mask
+1006795,5010989,2.0,0.0,2020-01-05,"Caused redness and irritation, had to stop using it.",normal,medium,4.0,False,False,True,-0.6705,-0.8126,False,False,False,,cleanser
+1003811,5000074,3.0,0.0,2019-12-01,Average results so far.,combination,medium,4.0,False,False,True,0.0,0.0,False,False,False,,serum
+1001228,5003330,5.0,1.0,2019-10-27,"Love this mask, my skin feels so smooth.",dry,unknown,,False,False,True,0.6369,0.8208,False,False,False,,mask
+1008276,5002738,5.0,1.0,2020-02-25,"Gentle and hydrating, no irritation at all.",combination,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,False,,mask
+1003669,5002960,3.0,0.0,2019-10-30,Average results so far.,combination,mediumtan,5.0,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1006079,5000666,4.0,1.0,2019-11-26,"Gentle and hydrating, no irritation at all.",oily,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1006733,5010989,5.0,1.0,2019-12-29,Lovely texture and the packaging is nice.,combination,medium,4.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1003394,5000518,5.0,1.0,2019-12-20,"Really happy with the results, will repurchase.",oily,fair,1.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1006284,5013505,3.0,0.0,2020-02-13,Decent moisturiser but I expected more.,dry,deep,8.0,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1001675,5000111,5.0,1.0,2020-01-18,"Gentle and hydrating, no irritation at all.",combination,unknown,,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1006303,5004921,5.0,1.0,2019-10-24,"Love this mask, my skin feels so smooth.",combination,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1006563,5000037,4.0,1.0,2019-12-01,"Caused redness and irritation, had to stop using it.",combination,medium,4.0,False,False,True,-0.6705,-0.8126,True,True,False,,sunscreen
+1002687,5000629,5.0,1.0,2019-12-13,"Really happy with the results, will repurchase.",oily,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1003780,5014726,5.0,1.0,2020-01-19,Lovely texture and the packaging is nice.,dry,dark,9.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1003671,5000037,5.0,1.0,2020-01-30,"Great sunscreen, absorbs quickly and works well.",combination,unknown,,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1006189,5008584,5.0,1.0,2019-12-01,"No me gustó, muy pegajoso.",oily,unknown,,False,False,False,-0.296,-0.296,False,False,False,,mask
+1000711,5009435,4.0,1.0,2019-10-04,"Really happy with the results, will repurchase.",combination,olive,7.0,False,False,True,0.6115,0.7902,False,False,False,,toner
+1002714,5005957,5.0,1.0,2019-12-19,"Great serum, absorbs quickly and works well.",normal,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1004549,5007289,4.0,1.0,2020-02-15,"Great cleanser, absorbs quickly and works well.",normal,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1006115,5004329,4.0,1.0,2019-10-28,Lovely texture and the packaging is nice.,oily,tan,6.0,False,False,True,0.765,0.765,False,False,False,,serum
+1008053,5000333,5.0,1.0,2020-01-08,"Really happy with the results, will repurchase.",combination,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1000713,5000037,1.0,0.0,2019-12-08,"Sticky texture and a strong smell, not for me.",oily,light,2.0,False,False,True,0.5106,0.1779,True,False,False,,sunscreen
+1005703,5000629,4.0,1.0,2019-11-23,Lovely texture and the packaging is nice.,dry,light,2.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1008255,5007548,5.0,1.0,2019-12-13,"Great toner, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,toner
+1004837,5013542,5.0,1.0,2019-11-09,"Great mask, absorbs quickly and works well.",dry,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,mask
+1002309,5004662,5.0,1.0,2019-11-10,"Love this sunscreen, my skin feels so smooth. One bottle lasted me about 4 weeks.",unknown,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,28.0,sunscreen
+1004229,5000111,4.0,1.0,2019-11-09,Lovely texture and the packaging is nice.,oily,olive,7.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1007122,5005180,5.0,1.0,2020-02-17,"Great sunscreen, absorbs quickly and works well. One bottle lasted me about 5 weeks.",combination,porcelain,0.0,False,False,True,0.7351,0.8225,False,False,False,35.0,sunscreen
+1005203,5002479,3.0,,2019-10-14,Decent moisturiser but I expected more.,combination,medium,4.0,False,False,True,0.0,0.0,False,False,True,,moisturizer
+1002355,5000111,5.0,1.0,2020-01-22,"The pump broke after a week, packaging is poor.",oily,mediumtan,5.0,False,False,True,-0.7096,-0.7096,True,True,False,,moisturizer
+1003801,5000999,4.0,1.0,2019-11-14,"Really happy with the results, will repurchase.",dry,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1004870,5000074,5.0,1.0,2020-02-18,"Really happy with the results, will repurchase.",dry,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1003949,5000148,5.0,,2019-11-10,Lovely texture and the packaging is nice.,combination,porcelain,0.0,False,False,True,0.765,0.765,False,False,True,,moisturizer
+1004343,5000037,5.0,1.0,2019-10-16,,combination,unknown,,False,True,True,,,False,False,False,,sunscreen
+1002413,5000333,5.0,1.0,2019-10-21,"Great moisturiser, absorbs quickly and works well.",oily,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1004649,5000111,5.0,,2019-10-17,"Love this moisturiser, my skin feels so smooth.",combination,deep,8.0,False,False,True,0.6369,0.8208,False,False,True,,moisturizer
+1000374,5001924,5.0,1.0,2019-10-23,"Great serum, absorbs quickly and works well.",unknown,dark,9.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1002089,5004736,5.0,,2020-01-05,Lovely texture and the packaging is nice.,dry,light,2.0,False,False,True,0.765,0.765,False,False,True,,serum
+1006143,5004107,4.0,1.0,2019-12-04,"Love this moisturiser, my skin feels so smooth.",combination,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1008312,5000370,5.0,1.0,2019-12-30,"Gentle and hydrating, no irritation at all.",normal,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,gift
+1000681,5007548,5.0,,2020-02-15,"Really happy with the results, will repurchase.",dry,porcelain,0.0,False,False,True,0.6115,0.7902,False,False,True,,toner
+1003979,5000518,3.0,0.0,2020-02-20,Decent serum but I expected more.,dry,medium,4.0,False,False,True,0.0,0.0,False,False,False,,serum
+1006509,5002368,5.0,1.0,2020-01-06,Lovely texture and the packaging is nice.,combination,unknown,,False,False,True,0.765,0.765,False,False,False,,mask
+1000793,5003293,4.0,1.0,2019-11-30,"Great mask, absorbs quickly and works well.",dry,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,mask
+1007762,5010693,5.0,1.0,2019-11-04,"Love this toner, my skin feels so smooth.",unknown,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,toner
+1000919,5011174,3.0,,2019-10-22,"It is okay, nothing special.",combination,unknown,,False,False,True,-0.092,-0.092,False,False,True,,cleanser
+1008604,5001036,5.0,1.0,2019-12-02,"Love this serum, my skin feels so smooth.",combination,dark,9.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1006070,5000074,4.0,,2019-12-15,"Great serum, absorbs quickly and works well.",dry,unknown,,False,False,True,0.7351,0.8225,False,False,True,,serum
+1007306,5001628,2.0,0.0,2020-01-26,"Caused redness and irritation, had to stop using it.",normal,olive,7.0,False,False,True,-0.6705,-0.8126,False,False,False,,moisturizer
+1004956,5001517,5.0,1.0,2019-10-15,"Gentle and hydrating, no irritation at all.",dry,olive,7.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1000939,5001554,3.0,0.0,2020-02-18,Average results so far.,oily,unknown,,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1007992,5014393,5.0,1.0,2019-11-01,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1000854,5000666,2.0,0.0,2020-02-23,"Great product, absorbs quickly and works well.",dry,light,2.0,False,False,True,0.7351,0.8225,True,True,False,,moisturizer
+1004400,5000222,5.0,1.0,2019-12-09,"Great mask, absorbs quickly and works well.",combination,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,,mask
+1007312,5006993,1.0,0.0,2020-02-07,"Did nothing for my skin, waste of money.",combination,mediumtan,5.0,False,False,True,-0.4215,-0.4588,False,False,False,,moisturizer
+1007530,5004218,5.0,1.0,2020-01-24,"Love this moisturiser, my skin feels so smooth. 😍",normal,mediumtan,5.0,True,False,True,0.8166,0.8967,False,False,False,,moisturizer
+1008947,5000000,4.0,1.0,2020-02-21,"Really happy with the results, will repurchase.",dry,unknown,,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1004791,5010397,,1.0,2020-01-03,"Great cleanser, absorbs quickly and works well.",oily,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1002980,5001480,5.0,1.0,2020-01-20,Lovely texture and the packaging is nice.,normal,ebony,10.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1008134,5000296,5.0,1.0,2019-10-06,Lovely texture and the packaging is nice.,dry,tan,6.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1002270,5000481,2.0,0.0,2020-02-06,This toner broke me out badly.,combination,unknown,,False,False,True,-0.7096,-0.7096,False,False,False,,toner
+1005637,5000037,5.0,,2020-02-28,"Great sunscreen, absorbs quickly and works well.",combination,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,True,,sunscreen
+1005721,5000444,5.0,1.0,2019-11-06,"Great sunscreen, absorbs quickly and works well.",combination,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1005798,5000370,4.0,,2019-12-08,"Really happy with the results, will repurchase.",oily,tan,6.0,False,False,True,0.6115,0.7902,False,False,True,,gift
+1006304,5008325,4.0,1.0,2020-02-04,"Love this moisturiser, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1004205,5000000,5.0,1.0,2019-12-05,"Really happy with the results, will repurchase.",dry,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1007724,5000222,3.0,0.0,2019-11-06,Decent mask but I expected more.,combination,medium,4.0,False,False,True,0.0,0.0,False,False,False,,mask
+1002097,5010101,3.0,0.0,2019-11-23,Average results so far.,oily,tan,6.0,False,False,True,0.0,0.0,False,False,False,,toner
+1008657,5000111,5.0,1.0,2020-01-26,Lovely texture and the packaging is nice.,normal,light,2.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1006391,5001443,3.0,0.0,2019-12-13,Average results so far.,dry,light,2.0,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1005461,5001517,5.0,1.0,2019-10-03,"Gentle and hydrating, no irritation at all.",unknown,porcelain,0.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1006049,5001924,5.0,1.0,2019-10-25,"Great serum, absorbs quickly and works well.",unknown,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1002303,5007622,5.0,1.0,2019-12-28,"Gentle and hydrating, no irritation at all. One bottle lasted me about 8 weeks.",combination,medium,4.0,False,False,True,0.681,0.7922,False,False,False,56.0,cleanser
+1000484,5010619,4.0,1.0,2019-11-25,"Gentle and hydrating, no irritation at all.",combination,unknown,,False,False,True,0.681,0.7922,False,False,False,,gift
+1007776,5003774,5.0,1.0,2019-12-15,"Great sunscreen, absorbs quickly and works well.",combination,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1004634,5000000,4.0,1.0,2019-12-30,"Gentle and hydrating, no irritation at all.",combination,unknown,,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1005479,5001184,5.0,1.0,2020-02-03,"Really happy with the results, will repurchase. 😍",combination,lightmedium,3.0,True,False,True,0.7902,0.8748,False,False,False,,treatment
+1003452,5000777,4.0,1.0,2019-11-02,Lovely texture and the packaging is nice.,oily,tan,6.0,False,False,True,0.765,0.765,False,False,False,,serum
+1005159,5005809,4.0,1.0,2019-12-14,"Love this serum, my skin feels so smooth.",combination,ebony,10.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1000299,5001036,4.0,1.0,2019-10-29,"Great serum, absorbs quickly and works well. 😍",dry,olive,7.0,True,False,True,0.8481,0.891,False,False,False,,serum
+1006811,5000481,5.0,1.0,2020-02-01,"Gentle and hydrating, no irritation at all.",dry,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,toner
+1003260,5000037,5.0,1.0,2020-02-06,"Gentle and hydrating, no irritation at all.",combination,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1008937,5014467,5.0,1.0,2020-01-28,"Really happy with the results, will repurchase.",oily,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1005440,5001332,4.0,1.0,2019-12-12,"Great sunscreen, absorbs quickly and works well.",combination,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1007466,5003663,4.0,1.0,2020-01-16,"Gentle and hydrating, no irritation at all. 😍",oily,dark,9.0,True,False,True,0.8226,0.8758,False,False,False,,sunscreen
+1001496,5003552,4.0,1.0,2019-12-03,Lovely texture and the packaging is nice.,normal,dark,9.0,False,False,True,0.765,0.765,False,False,False,,serum
+1006203,5007474,1.0,,2019-12-19,,dry,lightmedium,3.0,False,True,True,,,False,False,True,,moisturizer
+1003519,5000407,1.0,0.0,2019-12-31,"The pump broke after a week, packaging is poor.",normal,fair,1.0,False,False,True,-0.7096,-0.7096,False,False,False,,mask
+1004177,5000333,4.0,1.0,2020-01-12,"Great moisturiser, absorbs quickly and works well.",dry,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1004887,5000592,5.0,1.0,2019-12-12,"Love this serum, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,serum
+1004643,5000444,1.0,0.0,2019-12-04,"Sticky texture and a strong smell, not for me.",oily,medium,4.0,False,False,True,0.5106,0.1779,True,False,False,,sunscreen
+1007059,5000037,5.0,1.0,2019-10-19,"Gentle and hydrating, no irritation at all. 😍",oily,unknown,,True,False,True,0.8226,0.8758,False,False,False,,sunscreen
+1002226,5004144,4.0,1.0,2019-12-07,Lovely texture and the packaging is nice.,dry,lightmedium,3.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1006135,5000185,4.0,1.0,2019-12-04,"Love this treatment, my skin feels so smooth.",oily,unknown,,False,False,True,0.6369,0.8208,False,False,False,,treatment
+1003950,5002146,5.0,1.0,2019-11-26,"Great cleanser, absorbs quickly and works well. One bottle lasted me about 7 weeks.",combination,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,49.0,cleanser
+1004215,5002553,3.0,0.0,2020-02-29,Decent moisturiser but I expected more.,combination,deep,8.0,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1003925,5002146,1.0,0.0,2019-11-25,"Sticky texture and a strong smell, not for me.",combination,unknown,,False,False,True,0.5106,0.1779,True,False,False,,cleanser
+1002558,5013986,5.0,1.0,2020-02-20,"Gentle and hydrating, no irritation at all.",unknown,ebony,10.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1004457,5005217,5.0,1.0,2020-02-23,"Gentle and hydrating, no irritation at all.",combination,light,2.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1003466,5004958,5.0,1.0,2020-02-06,"Great moisturiser, absorbs quickly and works well.",combination,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1005529,5000037,5.0,1.0,2020-02-06,"Sticky texture and a strong smell, not for me.",unknown,medium,4.0,False,False,True,0.5106,0.1779,False,False,False,,sunscreen
+1006548,5000148,5.0,1.0,2020-01-27,"Gentle and hydrating, no irritation at all.",oily,unknown,,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1007379,5006882,5.0,1.0,2020-02-12,"Love this toner, my skin feels so smooth.",combination,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,toner
+1001053,5002220,1.0,0.0,2019-12-29,"Sticky texture and a strong smell, not for me.",unknown,unknown,,False,False,True,0.5106,0.1779,True,False,False,,serum
+1003804,5013135,1.0,0.0,2019-12-28,"Sticky texture and a strong smell, not for me.",dry,lightmedium,3.0,False,False,True,0.5106,0.1779,True,False,False,,sunscreen
+1003243,5000185,5.0,,2020-02-25,"Great treatment, absorbs quickly and works well.",combination,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,True,,treatment
+1001328,5003959,5.0,1.0,2019-10-19,"Really happy with the results, will repurchase.",dry,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1002077,5000000,4.0,1.0,2019-11-14,"Love this cleanser, my skin feels so smooth.",dry,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1000739,5000259,5.0,1.0,2019-11-18,"Love this cleanser, my skin feels so smooth.",oily,porcelain,0.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1004060,5006327,5.0,1.0,2019-10-14,"Great moisturiser, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1006992,5001221,5.0,1.0,2020-02-01,"Love this sunscreen, my skin feels so smooth.",oily,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1002542,5004958,5.0,1.0,2019-11-02,"Really happy with the results, will repurchase.",combination,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1008809,5010545,4.0,1.0,2019-11-30,"Great mask, absorbs quickly and works well.",unknown,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,mask
+1000524,5002812,5.0,1.0,2019-11-04,"Love this cleanser, my skin feels so smooth.",dry,unknown,,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1003263,5007252,5.0,1.0,2019-12-07,Lovely texture and the packaging is nice.,oily,unknown,,False,False,True,0.765,0.765,False,False,False,,mask
+1006514,5004736,5.0,,2019-12-13,"Love this serum, my skin feels so smooth. One bottle lasted me about 4 weeks.",normal,tan,6.0,False,False,True,0.6369,0.8208,False,False,True,28.0,serum
+1006808,5001591,5.0,1.0,2020-02-07,"Love this toner, my skin feels so smooth.",combination,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,toner
+1003758,5000592,2.0,0.0,2019-10-07,"Did nothing for my skin, waste of money.",oily,fair,1.0,False,False,True,-0.4215,-0.4588,False,False,False,,serum
+1007036,5007030,4.0,1.0,2020-01-18,"Gentle and hydrating, no irritation at all.",combination,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1006354,5000999,5.0,1.0,2020-02-26,"Love this sunscreen, my skin feels so smooth.",normal,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1003843,5000037,1.0,0.0,2019-12-01,"Caused redness and irritation, had to stop using it.",dry,light,2.0,False,False,True,-0.6705,-0.8126,False,False,False,,sunscreen
+1004233,5000370,5.0,,2019-11-19,"Gentle and hydrating, no irritation at all.",combination,dark,9.0,False,False,True,0.681,0.7922,False,False,True,,gift
+1002171,5005994,5.0,1.0,2020-01-09,Lovely texture and the packaging is nice.,combination,olive,7.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1007325,5008288,4.0,1.0,2020-01-13,"Great serum, absorbs quickly and works well.",oily,dark,9.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1008858,5006290,5.0,1.0,2019-12-21,Lovely texture and the packaging is nice.,oily,unknown,,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1008230,5004921,5.0,1.0,2019-10-04,"Great mask, absorbs quickly and works well.",combination,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,mask
+1001484,5000296,2.0,0.0,2019-10-16,"The pump broke after a week, packaging is poor.",combination,lightmedium,3.0,False,False,True,-0.7096,-0.7096,False,False,False,,sunscreen
+1006005,5000111,5.0,,2020-02-28,"Really happy with the results, will repurchase.",combination,tan,6.0,False,False,True,0.6115,0.7902,False,False,True,,moisturizer
+1007087,5000777,,0.0,2019-12-11,This serum broke me out badly.,combination,fair,1.0,False,False,True,-0.7096,-0.7096,False,False,False,,serum
+1001572,5000037,2.0,0.0,2020-01-24,"Sticky texture and a strong smell, not for me.",combination,lightmedium,3.0,False,False,True,0.5106,0.1779,True,False,False,,sunscreen
+1006359,5002109,5.0,1.0,2020-02-17,"Really happy with the results, will repurchase.",dry,dark,9.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1000103,5000592,5.0,1.0,2019-10-01,"Gentle and hydrating, no irritation at all.",normal,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1004801,5009435,5.0,1.0,2020-01-16,"Love this toner, my skin feels so smooth.",normal,ebony,10.0,False,False,True,0.6369,0.8208,False,False,False,,toner
+1006923,5000074,5.0,1.0,2019-10-11,Lovely texture and the packaging is nice.,combination,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,serum
+1008085,5000185,5.0,1.0,2019-10-06,Lovely texture and the packaging is nice.,combination,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,treatment
+1005427,5004477,5.0,,2019-11-15,"Gentle and hydrating, no irritation at all.",combination,deep,8.0,False,False,True,0.681,0.7922,False,False,True,,mask
+1002355,5013357,5.0,1.0,2020-02-23,"Really happy with the results, will repurchase.",dry,unknown,,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1000601,5000259,5.0,,2019-11-08,"Really happy with the results, will repurchase.",combination,medium,4.0,False,False,True,0.6115,0.7902,False,False,True,,cleanser
+1002571,5000000,5.0,1.0,2019-12-01,Lovely texture and the packaging is nice.,dry,unknown,,False,False,True,0.765,0.765,False,False,False,,cleanser
+1006206,5000000,5.0,1.0,2020-01-18,"Great cleanser, absorbs quickly and works well.",combination,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1001922,5005439,5.0,,2019-11-16,Lovely texture and the packaging is nice.,dry,medium,4.0,False,False,True,0.765,0.765,False,False,True,,moisturizer
+1000553,5001480,5.0,1.0,2020-01-15,"Gentle and hydrating, no irritation at all.",dry,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1007259,5000037,5.0,1.0,2019-11-13,"Great sunscreen, absorbs quickly and works well.",oily,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1008190,5000037,4.0,1.0,2019-12-28,,oily,light,2.0,False,True,True,,,False,False,False,,sunscreen
+1008985,5000629,5.0,1.0,2020-01-10,Lovely texture and the packaging is nice.,dry,fair,1.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1001256,5003034,2.0,0.0,2020-01-12,"The pump broke after a week, packaging is poor.",oily,porcelain,0.0,False,False,True,-0.7096,-0.7096,False,False,False,,serum
+1000827,5007326,5.0,1.0,2019-10-10,"Love this moisturiser, my skin feels so smooth.",dry,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1004094,5000296,2.0,,2019-10-22,This sunscreen broke me out badly.,oily,lightmedium,3.0,False,False,True,-0.7096,-0.7096,False,False,True,,sunscreen
+1002036,5002516,,1.0,2019-11-04,"Gentle and hydrating, no irritation at all.",normal,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,toner
+1006763,5000037,4.0,1.0,2020-01-06,"Great sunscreen, absorbs quickly and works well.",dry,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1004625,5000296,5.0,1.0,2020-02-16,"Gentle and hydrating, no irritation at all. One bottle lasted me about 3 weeks.",combination,light,2.0,False,False,True,0.681,0.7922,False,False,False,21.0,sunscreen
+1005328,5014689,1.0,0.0,2019-12-17,"Did nothing for my skin, waste of money.",combination,ebony,10.0,False,False,True,-0.4215,-0.4588,False,False,False,,treatment
+1007349,5007696,4.0,1.0,2019-11-20,"Great mask, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,mask
+1007782,5000185,1.0,0.0,2019-10-15,"Caused redness and irritation, had to stop using it.",combination,medium,4.0,False,False,True,-0.6705,-0.8126,False,False,False,,treatment
+1006771,5008769,4.0,1.0,2019-11-01,Lovely texture and the packaging is nice.,dry,lightmedium,3.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1007668,5013172,4.0,,2019-10-04,"Great moisturiser, absorbs quickly and works well.",normal,unknown,,False,False,True,0.7351,0.8225,False,False,True,,moisturizer
+1006188,5000000,2.0,,2019-10-10,This cleanser broke me out badly.,unknown,fair,1.0,False,False,True,-0.7096,-0.7096,False,False,True,,cleanser
+1000289,5000111,4.0,,2020-01-02,"Great moisturiser, absorbs quickly and works well.",oily,olive,7.0,False,False,True,0.7351,0.8225,False,False,True,,moisturizer
+1001484,5008806,5.0,1.0,2020-02-24,Lovely texture and the packaging is nice.,combination,medium,4.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1002041,5000259,5.0,1.0,2019-12-24,"Love this cleanser, my skin feels so smooth.",dry,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1000867,5003367,5.0,1.0,2019-11-13,Lovely texture and the packaging is nice.,dry,medium,4.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1008715,5001258,5.0,1.0,2020-01-25,Lovely texture and the packaging is nice.,oily,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1003668,5000481,5.0,,2019-12-10,"Love this toner, my skin feels so smooth.",combination,fair,1.0,False,False,True,0.6369,0.8208,False,False,True,,toner
+1004116,5000000,3.0,0.0,2020-02-25,"It is okay, nothing special.",normal,mediumtan,5.0,False,False,True,-0.092,-0.092,False,False,False,,cleanser
+1003709,5000888,,,2020-01-04,"Love this serum, my skin feels so smooth. 😍",oily,olive,7.0,True,False,True,0.8166,0.8967,False,False,True,,serum
+1003743,5000074,4.0,1.0,2019-11-19,Lovely texture and the packaging is nice.,combination,light,2.0,False,False,True,0.765,0.765,False,False,False,,serum
+1006524,5000000,5.0,1.0,2020-01-05,"Gentle and hydrating, no irritation at all.",oily,deep,8.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1007398,5000703,5.0,1.0,2020-01-09,"Great moisturiser, absorbs quickly and works well.",dry,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1003662,5009435,3.0,0.0,2020-02-13,Average results so far.,dry,fair,1.0,False,False,True,0.0,0.0,False,False,False,,toner
+1000923,5006586,4.0,1.0,2019-11-16,"Love this treatment, my skin feels so smooth.",dry,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,treatment
+1003375,5014319,3.0,,2019-11-15,"It is okay, nothing special.",normal,deep,8.0,False,False,True,-0.092,-0.092,False,False,True,,gift
+1004574,5000037,,0.0,2019-10-26,"The pump broke after a week, packaging is poor.",dry,tan,6.0,False,False,True,-0.7096,-0.7096,False,False,False,,sunscreen
+1005124,5000000,4.0,1.0,2019-12-22,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1004848,5012173,4.0,1.0,2019-10-30,"Great treatment, absorbs quickly and works well.",normal,unknown,,False,False,True,0.7351,0.8225,False,False,False,,treatment
+1002682,5004736,2.0,0.0,2019-11-11,"Caused redness and irritation, had to stop using it.",combination,mediumtan,5.0,False,False,True,-0.6705,-0.8126,False,False,False,,serum
+1008522,5000037,5.0,1.0,2019-11-26,"Gentle and hydrating, no irritation at all. One bottle lasted me about 6 weeks.",combination,fair,1.0,False,False,True,0.681,0.7922,False,False,False,42.0,sunscreen
+1006757,5002812,5.0,,2019-11-09,"Gentle and hydrating, no irritation at all.",combination,deep,8.0,False,False,True,0.681,0.7922,False,False,True,,cleanser
+1004940,5014541,5.0,1.0,2019-12-04,"Gentle and hydrating, no irritation at all. 😍",oily,unknown,,True,False,True,0.8226,0.8758,False,False,False,,moisturizer
+1006443,5008436,5.0,1.0,2019-10-08,"Gentle and hydrating, no irritation at all.",dry,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1008753,5000074,5.0,1.0,2019-12-28,"Great serum, absorbs quickly and works well.",unknown,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1002622,5002183,2.0,0.0,2020-02-14,"The pump broke after a week, packaging is poor.",combination,light,2.0,False,False,True,-0.7096,-0.7096,False,False,False,,treatment
+1004991,5000629,4.0,1.0,2019-10-22,"Really happy with the results, will repurchase. 😍",normal,unknown,,True,False,True,0.7902,0.8748,False,False,False,,moisturizer
+1001341,5002627,5.0,1.0,2020-01-06,"Great serum, absorbs quickly and works well.",combination,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1002092,5000148,3.0,0.0,2019-11-22,"It is okay, nothing special.",combination,light,2.0,False,False,True,-0.092,-0.092,False,False,False,,moisturizer
+1001688,5014615,4.0,,2020-01-04,"Great sunscreen, absorbs quickly and works well. One bottle lasted me about 3 weeks.",dry,tan,6.0,False,False,True,0.7351,0.8225,False,False,True,21.0,sunscreen
+1005142,5000740,5.0,1.0,2020-02-18,"Great serum, absorbs quickly and works well.",unknown,unknown,,False,False,True,0.7351,0.8225,False,False,False,,serum
+1006135,5000555,3.0,0.0,2019-12-11,Average results so far.,normal,mediumtan,5.0,False,False,True,0.0,0.0,False,False,False,,treatment
+1002837,5004995,1.0,0.0,2019-12-14,This sunscreen broke me out badly.,dry,fair,1.0,False,False,True,-0.7096,-0.7096,False,False,False,,sunscreen
+1003140,5009472,4.0,1.0,2019-10-27,Lovely texture and the packaging is nice. 😍,combination,unknown,,True,False,True,0.8625,0.8625,False,False,False,,moisturizer
+1006022,5002627,5.0,1.0,2020-01-04,"Great serum, absorbs quickly and works well.",combination,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1001360,5001850,5.0,1.0,2019-11-14,"Great sunscreen, absorbs quickly and works well. One bottle lasted me about 2 weeks.",combination,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,14.0,sunscreen
+1000358,5000888,5.0,1.0,2020-01-27,"Gentle and hydrating, no irritation at all. One bottle lasted me about 2 weeks. 😍",unknown,medium,4.0,True,False,True,0.8226,0.8758,False,False,False,14.0,serum
+1005477,5002035,5.0,,2019-11-03,"Great sunscreen, absorbs quickly and works well.",dry,medium,4.0,False,False,True,0.7351,0.8225,False,False,True,,sunscreen
+1002462,5000111,5.0,1.0,2019-12-28,"Love this moisturiser, my skin feels so smooth.",dry,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1005099,5000037,2.0,0.0,2019-10-16,"The pump broke after a week, packaging is poor.",combination,unknown,,False,False,True,-0.7096,-0.7096,False,False,False,,sunscreen
+1005501,5002405,5.0,1.0,2020-01-13,"Love this gift set, my skin feels so smooth.",unknown,tan,6.0,False,False,True,0.7964,0.8877,False,False,False,,gift
+1001838,5000074,5.0,1.0,2019-12-16,"Gentle and hydrating, no irritation at all. One bottle lasted me about 7 weeks.",oily,unknown,,False,False,True,0.681,0.7922,False,False,False,49.0,serum
+1000950,5000000,4.0,1.0,2019-12-22,"Love this cleanser, my skin feels so smooth.",normal,unknown,,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1000039,5000222,5.0,1.0,2019-10-28,"Gentle and hydrating, no irritation at all.",unknown,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,mask
+1003331,5000444,5.0,1.0,2020-02-15,"Really happy with the results, will repurchase.",combination,unknown,,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1003961,5009953,,1.0,2019-11-17,"Great serum, absorbs quickly and works well.",unknown,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1007574,5001665,1.0,0.0,2019-12-21,"Did nothing for my skin, waste of money.",oily,lightmedium,3.0,False,False,True,-0.4215,-0.4588,False,False,False,,serum
+1001396,5001591,5.0,,2019-10-13,"Love this toner, my skin feels so smooth.",dry,dark,9.0,False,False,True,0.6369,0.8208,False,False,True,,toner
+1008595,5000296,2.0,,2020-01-15,"Sticky texture and a strong smell, not for me.",unknown,medium,4.0,False,False,True,0.5106,0.1779,True,False,True,,sunscreen
+1007376,5000037,4.0,1.0,2019-10-05,"Gentle and hydrating, no irritation at all.",dry,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1007915,5000111,5.0,1.0,2020-02-25,Lovely texture and the packaging is nice. 😍,dry,deep,8.0,True,False,True,0.8625,0.8625,False,False,False,,moisturizer
+1000692,5000296,5.0,,2019-12-14,"Gentle and hydrating, no irritation at all.",combination,fair,1.0,False,False,True,0.681,0.7922,False,False,True,,sunscreen
+1005948,5007770,4.0,1.0,2019-12-25,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1002150,5000000,4.0,1.0,2020-02-05,Lovely texture and the packaging is nice.,unknown,light,2.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1000346,5000444,5.0,1.0,2019-12-17,Lovely texture and the packaging is nice.,combination,light,2.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1008847,5000074,5.0,1.0,2020-01-24,"Great serum, absorbs quickly and works well. One bottle lasted me about 4 weeks.",combination,light,2.0,False,False,True,0.7351,0.8225,False,False,False,28.0,serum
+1002158,5000148,4.0,,2020-02-20,"Great moisturiser, absorbs quickly and works well.",oily,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,True,,moisturizer
+1006333,5001110,4.0,1.0,2019-10-22,"Gentle and hydrating, no irritation at all.",dry,unknown,,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1003576,5002516,5.0,,2019-10-11,Lovely texture and the packaging is nice.,oily,tan,6.0,False,False,True,0.765,0.765,False,False,True,,toner
+1008840,5000000,4.0,1.0,2019-10-13,"Really happy with the results, will repurchase.",normal,unknown,,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1006219,5012358,5.0,1.0,2019-10-11,Lovely texture and the packaging is nice.,dry,medium,4.0,False,False,True,0.765,0.765,False,False,False,,toner
+1004196,5000999,3.0,0.0,2020-02-17,"It is okay, nothing special.",oily,unknown,,False,False,True,-0.092,-0.092,False,False,False,,sunscreen
+1002387,5000000,5.0,,2019-12-15,"Great cleanser, absorbs quickly and works well.",combination,dark,9.0,False,False,True,0.7351,0.8225,False,False,True,,cleanser
+1004312,5000185,4.0,,2020-02-05,"Love this treatment, my skin feels so smooth. One bottle lasted me about 6 weeks.",unknown,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,True,42.0,treatment
+1004988,5001147,5.0,1.0,2019-11-12,"Really happy with the results, will repurchase.",unknown,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1000222,5002997,5.0,,2020-02-05,"Gentle and hydrating, no irritation at all.",oily,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,True,,sunscreen
+1007560,5003885,1.0,0.0,2019-10-09,"Sticky texture and a strong smell, not for me.",combination,light,2.0,False,False,True,0.5106,0.1779,True,False,False,,cleanser
+1000309,5001998,5.0,,2019-12-03,"Really happy with the results, will repurchase.",normal,light,2.0,False,False,True,0.6115,0.7902,False,False,True,,serum
+1006954,5000370,5.0,1.0,2019-11-08,"Gentle and hydrating, no irritation at all.",combination,light,2.0,False,False,True,0.681,0.7922,False,False,False,,gift
+1006831,5006697,1.0,0.0,2020-02-10,"Caused redness and irritation, had to stop using it.",combination,deep,8.0,False,False,True,-0.6705,-0.8126,False,False,False,,toner
+1000124,5000000,3.0,0.0,2020-02-11,Decent cleanser but I expected more.,oily,fair,1.0,False,False,True,0.0,0.0,False,False,False,,cleanser
+1004630,5001369,5.0,1.0,2020-01-08,"Love this serum, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,serum
+1004786,5000703,5.0,1.0,2019-12-16,"Gentle and hydrating, no irritation at all. It lasted me 3 months.",unknown,light,2.0,False,False,True,0.681,0.7922,False,False,False,90.0,moisturizer
+1000601,5000000,5.0,1.0,2019-11-24,"Gentle and hydrating, no irritation at all.",dry,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1000880,5001073,5.0,1.0,2019-12-28,"Really happy with the results, will repurchase.",combination,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1005074,5000666,4.0,,2020-01-09,Lovely texture and the packaging is nice.,oily,mediumtan,5.0,False,False,True,0.765,0.765,False,False,True,,moisturizer
+1005648,5000296,5.0,1.0,2019-11-26,"Great sunscreen, absorbs quickly and works well. 😍",normal,tan,6.0,True,False,True,0.8481,0.891,False,False,False,,sunscreen
+1006019,5000074,5.0,1.0,2019-12-05,"Gentle and hydrating, no irritation at all.",combination,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1000879,5001961,4.0,1.0,2020-01-09,"Great serum, absorbs quickly and works well.",combination,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1006455,5008547,5.0,,2020-01-28,Lovely texture and the packaging is nice.,dry,medium,4.0,False,False,True,0.765,0.765,False,False,True,,moisturizer
+1002743,5000851,5.0,1.0,2020-01-17,"Gentle and hydrating, no irritation at all.",dry,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1001850,5000185,2.0,0.0,2019-11-06,"The pump broke after a week, packaging is poor.",combination,mediumtan,5.0,False,False,True,-0.7096,-0.7096,False,False,False,,treatment
+1000760,5000074,1.0,,2020-02-11,This serum broke me out badly.,dry,lightmedium,3.0,False,False,True,-0.7096,-0.7096,False,False,True,,serum
+1000314,5000000,5.0,1.0,2019-12-06,,normal,lightmedium,3.0,False,True,True,,,False,False,False,,cleanser
+1000207,5013172,4.0,1.0,2020-02-28,Lovely texture and the packaging is nice.,oily,ebony,10.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1007712,5011914,5.0,1.0,2019-10-02,"Love this moisturiser, my skin feels so smooth. One bottle lasted me about 4 weeks.",combination,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,28.0,moisturizer
+1006928,5000851,5.0,1.0,2019-11-23,"Love this cleanser, my skin feels so smooth.",combination,fair,1.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1004151,5000037,5.0,1.0,2019-10-11,Lovely texture and the packaging is nice.,unknown,unknown,,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1008172,5000000,5.0,1.0,2019-10-11,"Great cleanser, absorbs quickly and works well.",unknown,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1003863,5002331,5.0,1.0,2019-10-03,"Great cleanser, absorbs quickly and works well.",combination,porcelain,0.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1001599,5000555,5.0,1.0,2019-10-26,"Great treatment, absorbs quickly and works well. It lasted me 3 months.",dry,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,90.0,treatment
+1000019,5005550,5.0,,2019-10-29,"Really happy with the results, will repurchase.",dry,ebony,10.0,False,False,True,0.6115,0.7902,False,False,True,,mask
+1002249,5004181,5.0,1.0,2019-11-29,"Love this cleanser, my skin feels so smooth.",normal,dark,9.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1007015,5002775,5.0,1.0,2019-10-15,"Gentle and hydrating, no irritation at all. One bottle lasted me about 2 weeks.",dry,unknown,,False,False,True,0.681,0.7922,False,False,False,14.0,sunscreen
+1006350,5012987,5.0,1.0,2019-10-19,Lovely texture and the packaging is nice.,unknown,porcelain,0.0,False,False,True,0.765,0.765,False,False,False,,toner
+1006718,5001073,5.0,1.0,2019-11-04,"Great moisturiser, absorbs quickly and works well.",unknown,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1003017,5002183,5.0,1.0,2020-01-03,"Love this treatment, my skin feels so smooth.",oily,porcelain,0.0,False,False,True,0.6369,0.8208,False,False,False,,treatment
+1001836,5000000,5.0,,2019-10-18,"Really happy with the results, will repurchase.",oily,medium,4.0,False,False,True,0.6115,0.7902,False,False,True,,cleanser
+1005006,5000629,5.0,1.0,2020-01-08,"Really happy with the results, will repurchase.",unknown,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1007069,5000037,5.0,1.0,2019-10-20,"Love this sunscreen, my skin feels so smooth.",dry,unknown,,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1001302,5003515,,0.0,2020-02-15,Average results so far.,combination,medium,4.0,False,False,True,0.0,0.0,False,False,False,,sunscreen
+1002981,5009731,2.0,,2019-12-09,"Caused redness and irritation, had to stop using it.",normal,light,2.0,False,False,True,-0.6705,-0.8126,False,False,True,,treatment
+1007289,5008214,5.0,1.0,2019-11-25,"Sticky texture and a strong smell, not for me.",combination,lightmedium,3.0,False,False,True,0.5106,0.1779,False,False,False,,sunscreen
+1006081,5000444,4.0,1.0,2019-10-19,"Gentle and hydrating, no irritation at all. One bottle lasted me about 3 weeks.",unknown,deep,8.0,False,False,True,0.681,0.7922,False,False,False,21.0,sunscreen
+1005183,5007437,5.0,1.0,2019-11-05,Lovely texture and the packaging is nice.,combination,unknown,,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1002913,5003848,1.0,0.0,2020-01-11,"Sticky texture and a strong smell, not for me.",normal,mediumtan,5.0,False,False,True,0.5106,0.1779,True,False,False,,toner
+1002190,5010323,5.0,1.0,2019-11-09,"Love this serum, my skin feels so smooth.",oily,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1006874,5000037,5.0,,2019-11-15,"Great sunscreen, absorbs quickly and works well.",combination,deep,8.0,False,False,True,0.7351,0.8225,False,False,True,,sunscreen
+1007029,5005698,5.0,1.0,2020-01-05,Lovely texture and the packaging is nice.,dry,light,2.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1006722,5013542,5.0,1.0,2020-02-09,"Great mask, absorbs quickly and works well.",oily,unknown,,False,False,True,0.7351,0.8225,False,False,False,,mask
+1006943,5000703,5.0,1.0,2019-12-12,"Gentle and hydrating, no irritation at all.",oily,light,2.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1008739,5000407,4.0,1.0,2020-02-06,"Really happy with the results, will repurchase.",oily,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1007303,5000000,5.0,1.0,2020-02-08,Lovely texture and the packaging is nice.,oily,medium,4.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1004272,5012728,5.0,1.0,2019-12-15,Lovely texture and the packaging is nice. One bottle lasted me about 8 weeks.,oily,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,56.0,toner
+1002437,5003293,5.0,1.0,2020-02-15,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,mask
+1007368,5008917,,,2020-01-28,"Gentle and hydrating, no irritation at all.",combination,fair,1.0,False,False,True,0.681,0.7922,False,False,True,,gift
+1000532,5004810,5.0,1.0,2020-01-08,"Gentle and hydrating, no irritation at all.",normal,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,gift
+1005060,5005328,5.0,,2019-10-24,"Really happy with the results, will repurchase.",oily,light,2.0,False,False,True,0.6115,0.7902,False,False,True,,gift
+1002705,5000814,5.0,1.0,2019-12-19,"Great sunscreen, absorbs quickly and works well.",combination,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1000601,5000074,5.0,1.0,2019-11-20,"Love this serum, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,serum
+1006864,5000000,5.0,1.0,2019-12-28,"Really happy with the results, will repurchase.",combination,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1005955,5002923,3.0,0.0,2020-02-21,Decent moisturiser but I expected more.,unknown,dark,9.0,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1008826,5002738,5.0,1.0,2019-11-14,"Love this mask, my skin feels so smooth.",combination,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1003126,5000296,5.0,1.0,2020-02-18,"Gentle and hydrating, no irritation at all.",combination,unknown,,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1006702,5000000,5.0,1.0,2020-01-22,"Love this cleanser, my skin feels so smooth. 😍",oily,unknown,,True,False,True,0.8166,0.8967,False,False,False,,cleanser
+1003494,5000407,5.0,1.0,2020-02-02,Lovely texture and the packaging is nice.,normal,deep,8.0,False,False,True,0.765,0.765,False,False,False,,mask
+1005281,5009435,5.0,1.0,2019-12-30,"Really happy with the results, will repurchase.",dry,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,toner
+1006749,5000851,4.0,1.0,2020-01-22,"Great cleanser, absorbs quickly and works well. One bottle lasted me about 7 weeks.",normal,ebony,10.0,False,False,True,0.7351,0.8225,False,False,False,49.0,cleanser
+1003082,5012987,4.0,1.0,2019-11-25,"Gentle and hydrating, no irritation at all.",oily,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,toner
+1001253,5004662,,,2020-01-12,"Love this sunscreen, my skin feels so smooth.",normal,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,True,,sunscreen
+1007900,5000037,5.0,,2020-02-26,Lovely texture and the packaging is nice.,unknown,light,2.0,False,False,True,0.765,0.765,False,False,True,,sunscreen
+1002109,5000370,5.0,1.0,2019-12-05,"Love this gift set, my skin feels so smooth. One bottle lasted me about 3 weeks.",dry,fair,1.0,False,False,True,0.7964,0.8877,False,False,False,21.0,gift
+1008237,5000444,4.0,1.0,2020-01-04,"Really happy with the results, will repurchase.",combination,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1008738,5000481,5.0,1.0,2019-11-21,"Gentle and hydrating, no irritation at all.",normal,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,False,,toner
+1001684,5007918,5.0,,2019-10-16,"Love this cleanser, my skin feels so smooth.",normal,tan,6.0,False,False,True,0.6369,0.8208,False,False,True,,cleanser
+1006279,5000518,5.0,,2019-12-04,Lovely texture and the packaging is nice.,oily,light,2.0,False,False,True,0.765,0.765,False,False,True,,serum
+1002031,5000555,5.0,1.0,2020-02-20,"Really happy with the results, will repurchase.",normal,fair,1.0,False,False,True,0.6115,0.7902,False,False,False,,treatment
+1004738,5000037,5.0,1.0,2020-02-01,"Gentle and hydrating, no irritation at all.",combination,olive,7.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1005629,5000296,3.0,0.0,2020-02-20,"It is okay, nothing special.",combination,lightmedium,3.0,False,False,True,-0.092,-0.092,False,False,False,,sunscreen
+1004428,5006697,4.0,1.0,2019-12-20,"Great toner, absorbs quickly and works well.",oily,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,,toner
+1005999,5000111,4.0,1.0,2020-02-28,"Love this moisturiser, my skin feels so smooth.",dry,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1004085,5000074,4.0,1.0,2019-11-24,"Gentle and hydrating, no irritation at all.",combination,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1006128,5000037,4.0,,2019-10-25,"Gentle and hydrating, no irritation at all.",normal,deep,8.0,False,False,True,0.681,0.7922,False,False,True,,sunscreen
+1002800,5000037,5.0,1.0,2019-12-30,"Gentle and hydrating, no irritation at all.",dry,unknown,,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1001910,5002442,5.0,1.0,2020-02-27,"Great cleanser, absorbs quickly and works well.",dry,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1000559,5000740,5.0,1.0,2020-02-16,"Gentle and hydrating, no irritation at all.",combination,dark,9.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1008794,5014430,4.0,1.0,2019-12-02,"Really happy with the results, will repurchase.",oily,dark,9.0,False,False,True,0.6115,0.7902,False,False,False,,toner
+1007588,5000000,5.0,1.0,2020-02-03,"Really happy with the results, will repurchase. It lasted me 2 months.",oily,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,60.0,cleanser
+1003389,5010582,5.0,1.0,2019-10-21,"Really happy with the results, will repurchase.",combination,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,toner
+1004492,5000000,5.0,1.0,2020-02-13,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1001901,5000629,4.0,1.0,2019-10-29,"Really happy with the results, will repurchase.",dry,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1004873,5000000,,1.0,2019-10-22,"Gentle and hydrating, no irritation at all.",unknown,porcelain,0.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1004755,5000185,5.0,1.0,2020-02-08,Lovely texture and the packaging is nice.,unknown,unknown,,False,False,True,0.765,0.765,False,False,False,,treatment
+1004494,5000037,5.0,1.0,2019-12-12,"Love this sunscreen, my skin feels so smooth.",combination,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1004624,5000481,4.0,1.0,2020-02-11,"Gentle and hydrating, no irritation at all.",oily,ebony,10.0,False,False,True,0.681,0.7922,False,False,False,,toner
+1004278,5000296,5.0,,2019-10-30,"Gentle and hydrating, no irritation at all.",oily,olive,7.0,False,False,True,0.681,0.7922,False,False,True,,sunscreen
+1004287,5000000,3.0,0.0,2019-12-18,Average results so far.,oily,unknown,,False,False,True,0.0,0.0,False,False,False,,cleanser
+1001453,5004181,5.0,1.0,2019-11-08,"Love this cleanser, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1000926,5000592,5.0,1.0,2020-01-26,"Gentle and hydrating, no irritation at all.",dry,unknown,,False,False,True,0.681,0.7922,False,False,False,,serum
+1001952,5000074,5.0,1.0,2019-10-30,"Love this serum, my skin feels so smooth. One bottle lasted me about 3 weeks.",combination,light,2.0,False,False,True,0.6369,0.8208,False,False,False,21.0,serum
+1006434,5000444,4.0,1.0,2020-02-14,"Gentle and hydrating, no irritation at all.",normal,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1006448,5001221,5.0,1.0,2019-12-14,"Really happy with the results, will repurchase.",combination,unknown,,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1007742,5000925,5.0,1.0,2019-10-21,"Love this moisturiser, my skin feels so smooth.",combination,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1003186,5001258,5.0,1.0,2020-01-12,"Really happy with the results, will repurchase.",dry,unknown,,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1001959,5003737,5.0,1.0,2020-01-11,Lovely texture and the packaging is nice. One bottle lasted me about 6 weeks.,dry,unknown,,False,False,True,0.765,0.765,False,False,False,42.0,cleanser
+1002386,5001961,5.0,1.0,2019-10-30,"Love this serum, my skin feels so smooth.",normal,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1001829,5004292,4.0,,2019-11-27,"Really happy with the results, will repurchase. 😍",combination,olive,7.0,True,False,True,0.7902,0.8748,False,False,True,,cleanser
+1006243,5000296,5.0,1.0,2019-12-07,Lovely texture and the packaging is nice.,oily,fair,1.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1004573,5000074,5.0,1.0,2019-11-15,"Love this serum, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,serum
+1002034,5006512,5.0,1.0,2019-12-17,"Really happy with the results, will repurchase.",dry,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1007212,5002812,5.0,1.0,2019-10-31,Lovely texture and the packaging is nice.,dry,medium,4.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1002947,5007437,5.0,1.0,2020-01-24,"Love this sunscreen, my skin feels so smooth.",oily,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1005165,5000111,5.0,1.0,2020-02-11,Lovely texture and the packaging is nice.,normal,unknown,,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1008438,5013172,5.0,1.0,2019-10-26,"Really happy with the results, will repurchase.",dry,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1006974,5001517,5.0,1.0,2019-12-02,"Really happy with the results, will repurchase.",normal,unknown,,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1005859,5001998,5.0,,2020-01-14,"Sticky texture and a strong smell, not for me.",combination,unknown,,False,False,True,0.5106,0.1779,False,False,True,,serum
+1001645,5002590,5.0,1.0,2019-10-24,"Gentle and hydrating, no irritation at all. It lasted me 3 months. 😍",combination,light,2.0,True,False,True,0.8226,0.8758,False,False,False,90.0,sunscreen
+1004971,5005180,5.0,1.0,2019-10-12,"Really happy with the results, will repurchase.",normal,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1000891,5006808,5.0,1.0,2019-11-08,Lovely texture and the packaging is nice. 😍,dry,lightmedium,3.0,True,False,True,0.8625,0.8625,False,False,False,,moisturizer
+1006572,5002849,5.0,1.0,2019-11-26,Lovely texture and the packaging is nice. One bottle lasted me about 2 weeks.,combination,fair,1.0,False,False,True,0.765,0.765,False,False,False,14.0,gift
+1007726,5000259,1.0,0.0,2020-01-12,"The pump broke after a week, packaging is poor.",oily,light,2.0,False,False,True,-0.7096,-0.7096,False,False,False,,cleanser
+1007986,5000111,5.0,1.0,2020-02-05,Lovely texture and the packaging is nice.,combination,medium,4.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1003936,5000037,5.0,,2019-11-10,"Love this sunscreen, my skin feels so smooth.",combination,tan,6.0,False,False,True,0.6369,0.8208,False,False,True,,sunscreen
+1001424,5000074,4.0,1.0,2019-11-27,"Really happy with the results, will repurchase.",normal,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1007083,5011063,5.0,,2019-10-21,"Gentle and hydrating, no irritation at all.",combination,medium,4.0,False,False,True,0.681,0.7922,False,False,True,,toner
+1007802,5000037,5.0,1.0,2019-11-28,Lovely texture and the packaging is nice.,oily,ebony,10.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1002656,5000000,5.0,1.0,2020-01-15,"Gentle and hydrating, no irritation at all.",normal,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1007142,5002331,5.0,1.0,2019-12-29,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1001470,5012506,5.0,1.0,2019-10-29,Lovely texture and the packaging is nice.,normal,ebony,10.0,False,False,True,0.765,0.765,False,False,False,,gift
+1007698,5000037,3.0,0.0,2019-11-09,Decent sunscreen but I expected more.,combination,unknown,,False,False,True,0.0,0.0,False,False,False,,sunscreen
+1008422,5007696,5.0,1.0,2020-01-11,"Gentle and hydrating, no irritation at all.",dry,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,mask
+1008318,5000074,5.0,1.0,2019-11-16,,combination,fair,1.0,False,True,True,,,False,False,False,,serum
+1007785,5000703,5.0,1.0,2019-12-13,Lovely texture and the packaging is nice.,combination,ebony,10.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1004260,5000518,5.0,,2019-11-06,"The pump broke after a week, packaging is poor.",oily,unknown,,False,False,True,-0.7096,-0.7096,True,True,True,,serum
+1000896,5000740,5.0,1.0,2019-12-08,"Love this serum, my skin feels so smooth.",oily,olive,7.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1005847,5010656,5.0,1.0,2019-10-08,"Great serum, absorbs quickly and works well.",unknown,unknown,,False,False,True,0.7351,0.8225,False,False,False,,serum
+1004230,5000037,1.0,0.0,2019-10-28,"Did nothing for my skin, waste of money.",oily,fair,1.0,False,False,True,-0.4215,-0.4588,False,False,False,,sunscreen
+1003064,5000111,5.0,1.0,2020-02-01,"Great moisturiser, absorbs quickly and works well.",dry,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1000760,5000333,5.0,1.0,2019-10-01,"Gentle and hydrating, no irritation at all. One bottle lasted me about 8 weeks.",dry,medium,4.0,False,False,True,0.681,0.7922,False,False,False,56.0,moisturizer
+1007535,5001554,5.0,,2019-10-03,"Love this moisturiser, my skin feels so smooth.",oily,unknown,,False,False,True,0.6369,0.8208,False,False,True,,moisturizer
+1004476,5007881,5.0,1.0,2019-10-22,"Great serum, absorbs quickly and works well. One bottle lasted me about 3 weeks.",combination,ebony,10.0,False,False,True,0.7351,0.8225,False,False,False,21.0,serum
+1000313,5005032,4.0,1.0,2020-02-06,"Gentle and hydrating, no irritation at all.",dry,olive,7.0,False,False,True,0.681,0.7922,False,False,False,,toner
+1004108,5000370,5.0,1.0,2019-11-15,"Love this gift set, my skin feels so smooth.",dry,mediumtan,5.0,False,False,True,0.7964,0.8877,False,False,False,,gift
+1001278,5000185,1.0,0.0,2019-11-21,This treatment broke me out badly.,unknown,ebony,10.0,False,False,True,-0.7096,-0.7096,False,False,False,,treatment
+1006098,5001184,4.0,1.0,2019-12-23,"Great treatment, absorbs quickly and works well. It lasted me 2 months.",oily,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,60.0,treatment
+1002790,5008917,3.0,0.0,2019-12-27,Decent gift set but I expected more.,combination,dark,9.0,False,False,True,0.2382,0.2382,False,False,False,,gift
+1003107,5008954,5.0,1.0,2020-02-09,"Gentle and hydrating, no irritation at all.",combination,light,2.0,False,False,True,0.681,0.7922,False,False,False,,gift
+1004791,5001850,3.0,0.0,2019-12-22,"It is okay, nothing special.",combination,fair,1.0,False,False,True,-0.092,-0.092,False,False,False,,sunscreen
+1001680,5000555,5.0,1.0,2020-01-08,"Really happy with the results, will repurchase.",combination,dark,9.0,False,False,True,0.6115,0.7902,False,False,False,,treatment
+1007553,5000074,5.0,1.0,2019-11-17,"Great serum, absorbs quickly and works well.",dry,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1001487,5000037,4.0,1.0,2019-12-08,"Great sunscreen, absorbs quickly and works well.",unknown,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1008110,5008177,4.0,1.0,2019-12-28,"Gentle and hydrating, no irritation at all.",combination,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1000940,5005624,5.0,1.0,2020-02-12,Lovely texture and the packaging is nice.,oily,lightmedium,3.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1005646,5002590,2.0,0.0,2020-02-22,"Did nothing for my skin, waste of money.",combination,mediumtan,5.0,False,False,True,-0.4215,-0.4588,False,False,False,,sunscreen
+1000964,5001591,5.0,1.0,2020-02-16,"Really happy with the results, will repurchase. One bottle lasted me about 8 weeks.",normal,tan,6.0,False,False,True,0.6115,0.7902,False,False,False,56.0,toner
+1008069,5000148,5.0,1.0,2020-02-09,Lovely texture and the packaging is nice. It lasted me 2 months.,combination,olive,7.0,False,False,True,0.765,0.765,False,False,False,60.0,moisturizer
+1008382,5009731,5.0,,2019-10-18,"Gentle and hydrating, no irritation at all. One bottle lasted me about 6 weeks. 😍",combination,lightmedium,3.0,True,False,True,0.8226,0.8758,False,False,True,42.0,treatment
+1001761,5000185,1.0,0.0,2019-12-30,"Caused redness and irritation, had to stop using it.",normal,medium,4.0,False,False,True,-0.6705,-0.8126,False,False,False,,treatment
+1000781,5000296,4.0,1.0,2019-12-17,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1005907,5005846,5.0,1.0,2020-02-25,Lovely texture and the packaging is nice.,oily,fair,1.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1006764,5010471,3.0,0.0,2019-10-29,,combination,ebony,10.0,False,True,True,,,False,False,False,,sunscreen
+1000256,5002331,5.0,1.0,2020-02-04,,combination,dark,9.0,False,True,True,,,False,False,False,,cleanser
+1002544,5007881,,1.0,2019-11-13,"Great serum, absorbs quickly and works well.",combination,porcelain,0.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1008377,5000370,4.0,1.0,2020-01-21,"Really happy with the results, will repurchase.",combination,unknown,,False,False,True,0.6115,0.7902,False,False,False,,gift
+1002066,5010545,1.0,0.0,2019-10-28,"The pump broke after a week, packaging is poor.",normal,porcelain,0.0,False,False,True,-0.7096,-0.7096,False,False,False,,mask
+1004438,5002479,4.0,1.0,2020-01-22,"Love this moisturiser, my skin feels so smooth. One bottle lasted me about 4 weeks. 😍",unknown,unknown,,True,False,True,0.802,0.8902,False,False,False,28.0,moisturizer
+1003775,5000518,3.0,0.0,2019-10-18,Decent serum but I expected more.,normal,mediumtan,5.0,False,False,True,0.0,0.0,False,False,False,,serum
+1001909,5000000,5.0,,2020-01-24,"Great cleanser, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,True,,cleanser
+1000558,5000074,4.0,,2020-02-06,"Love this serum, my skin feels so smooth.",dry,unknown,,False,False,True,0.6369,0.8208,False,False,True,,serum
+1004655,5000037,5.0,1.0,2020-02-08,"Great sunscreen, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1001558,5012950,1.0,0.0,2019-10-30,This cleanser broke me out badly.,combination,light,2.0,False,False,True,-0.7096,-0.7096,False,False,False,,cleanser
+1004525,5000740,4.0,1.0,2020-02-01,"Gentle and hydrating, no irritation at all.",combination,unknown,,False,False,True,0.681,0.7922,False,False,False,,serum
+1008023,5000037,4.0,1.0,2019-10-19,"Really happy with the results, will repurchase.",normal,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1000658,5000629,5.0,,2019-10-25,Lovely texture and the packaging is nice. 😍,oily,mediumtan,5.0,True,False,True,0.8625,0.8625,False,False,True,,moisturizer
+1007922,5006697,2.0,0.0,2019-12-29,"Caused redness and irritation, had to stop using it.",oily,unknown,,False,False,True,-0.6705,-0.8126,False,False,False,,toner
+1003038,5013690,5.0,1.0,2020-01-16,"Really happy with the results, will repurchase.",combination,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1007591,5000814,5.0,1.0,2019-12-23,"Great sunscreen, absorbs quickly and works well.",oily,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1002374,5009546,4.0,1.0,2020-02-16,Lovely texture and the packaging is nice.,oily,light,2.0,False,False,True,0.765,0.765,False,False,False,,gift
+1005950,5000259,5.0,1.0,2020-01-03,"Great cleanser, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1005676,5000148,5.0,1.0,2019-11-12,"Great moisturiser, absorbs quickly and works well.",combination,ebony,10.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1007946,5000000,5.0,1.0,2020-01-10,"Great cleanser, absorbs quickly and works well.",normal,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1004183,5008658,5.0,1.0,2020-01-12,"Gentle and hydrating, no irritation at all.",combination,fair,1.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1001093,5006771,4.0,1.0,2020-02-14,"Gentle and hydrating, no irritation at all.",dry,deep,8.0,False,False,True,0.681,0.7922,False,False,False,,gift
+1000246,5002812,5.0,1.0,2019-12-11,"Great cleanser, absorbs quickly and works well.",combination,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1002610,5000037,5.0,1.0,2019-11-09,"Great sunscreen, absorbs quickly and works well.",unknown,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1001976,5000481,4.0,1.0,2019-10-04,"Great toner, absorbs quickly and works well.",combination,unknown,,False,False,True,0.7351,0.8225,False,False,False,,toner
+1004029,5000481,5.0,,2019-11-22,"Love this toner, my skin feels so smooth.",oily,tan,6.0,False,False,True,0.6369,0.8208,False,False,True,,toner
+1002073,5000962,5.0,1.0,2019-11-27,Lovely texture and the packaging is nice.,normal,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1003677,5000148,4.0,1.0,2019-11-06,"Great moisturiser, absorbs quickly and works well.",normal,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1005267,5010582,5.0,1.0,2019-12-08,Lovely texture and the packaging is nice.,oily,lightmedium,3.0,False,False,True,0.765,0.765,False,False,False,,toner
+1000701,5000185,3.0,0.0,2019-11-01,Average results so far.,dry,unknown,,False,False,True,0.0,0.0,False,False,False,,treatment
+1000778,5000148,5.0,1.0,2020-01-19,"Really happy with the results, will repurchase.",unknown,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1003150,5002220,5.0,1.0,2019-12-11,"Gentle and hydrating, no irritation at all.",dry,light,2.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1000194,5003071,5.0,1.0,2020-02-17,,dry,unknown,,False,True,True,,,False,False,False,,cleanser
+1008810,5008436,5.0,1.0,2020-01-25,"Gentle and hydrating, no irritation at all.",oily,dark,9.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1005781,5000074,5.0,,2020-01-15,Lovely texture and the packaging is nice.,combination,fair,1.0,False,False,True,0.765,0.765,False,False,True,,serum
+1005988,5000814,5.0,1.0,2020-01-21,Lovely texture and the packaging is nice. One bottle lasted me about 6 weeks.,dry,medium,4.0,False,False,True,0.765,0.765,False,False,False,42.0,sunscreen
+1004518,5001776,5.0,1.0,2020-01-26,"Really happy with the results, will repurchase.",combination,olive,7.0,False,False,True,0.6115,0.7902,False,False,False,,toner
+1008642,5003145,5.0,1.0,2020-01-28,"Great sunscreen, absorbs quickly and works well.",normal,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1005400,5009287,5.0,1.0,2020-02-29,"Love this cleanser, my skin feels so smooth.",dry,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1003014,5005069,4.0,1.0,2020-01-06,"Great treatment, absorbs quickly and works well.",dry,unknown,,False,False,True,0.7351,0.8225,False,False,False,,treatment
+1008285,5000296,5.0,1.0,2019-11-22,"Great sunscreen, absorbs quickly and works well.",unknown,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1006457,5000000,5.0,1.0,2019-12-23,"Gentle and hydrating, no irritation at all.",combination,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1006754,5006179,5.0,1.0,2019-10-08,"Love this cleanser, my skin feels so smooth.",dry,porcelain,0.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1000613,5000037,5.0,1.0,2019-11-04,"Love this sunscreen, my skin feels so smooth.",dry,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1007477,5010101,3.0,0.0,2019-10-08,Average results so far.,oily,lightmedium,3.0,False,False,True,0.0,0.0,False,False,False,,toner
+1005076,5000222,5.0,1.0,2019-11-25,"Great mask, absorbs quickly and works well.",unknown,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,False,,mask
+1000409,5000703,5.0,1.0,2019-12-06,"Great moisturiser, absorbs quickly and works well. 😍",combination,medium,4.0,True,False,True,0.8481,0.891,False,False,False,,moisturizer
+1007170,5001147,5.0,,2019-10-07,"Really happy with the results, will repurchase.",normal,light,2.0,False,False,True,0.6115,0.7902,False,False,True,,mask
+1002732,5000074,5.0,1.0,2019-10-24,"Really happy with the results, will repurchase.",combination,dark,9.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1001840,5005476,3.0,0.0,2019-10-31,Average results so far.,combination,deep,8.0,False,False,True,0.0,0.0,False,False,False,,cleanser
+1005328,5004181,5.0,1.0,2019-11-12,Lovely texture and the packaging is nice.,combination,tan,6.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1002552,5000000,5.0,1.0,2020-02-06,"Really happy with the results, will repurchase.",normal,ebony,10.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1004126,5000333,3.0,0.0,2019-12-30,Average results so far.,oily,mediumtan,5.0,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1000078,5001517,4.0,1.0,2019-12-04,Lovely texture and the packaging is nice.,normal,dark,9.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1007983,5005920,3.0,0.0,2019-12-07,Decent serum but I expected more.,combination,tan,6.0,False,False,True,0.0,0.0,False,False,False,,serum
+1000675,5000074,3.0,0.0,2020-02-24,Average results so far.,dry,light,2.0,False,False,True,0.0,0.0,False,False,False,,serum
+1005620,5005772,4.0,1.0,2020-01-04,"Great treatment, absorbs quickly and works well.",oily,unknown,,False,False,True,0.7351,0.8225,False,False,False,,treatment
+1003800,5002627,3.0,0.0,2020-02-07,Average results so far.,combination,unknown,,False,False,True,0.0,0.0,False,False,False,,serum
+1002091,5005957,1.0,0.0,2019-10-03,"Did nothing for my skin, waste of money.",dry,fair,1.0,False,False,True,-0.4215,-0.4588,False,False,False,,serum
+1007918,5002960,5.0,1.0,2019-12-15,Lovely texture and the packaging is nice.,oily,unknown,,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1000108,5005032,4.0,1.0,2019-12-14,"Great toner, absorbs quickly and works well. It lasted me 3 months.",oily,light,2.0,False,False,True,0.7351,0.8225,False,False,False,90.0,toner
+1008589,5002701,5.0,1.0,2019-12-24,"Great gift set, absorbs quickly and works well.",oily,medium,4.0,False,False,True,0.8442,0.8885,False,False,False,,gift
+1008274,5002627,5.0,1.0,2020-02-24,"Really happy with the results, will repurchase.",unknown,fair,1.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1004009,5000703,5.0,1.0,2019-11-15,Lovely texture and the packaging is nice.,dry,unknown,,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1008935,5000222,5.0,1.0,2019-11-08,"Love this mask, my skin feels so smooth.",oily,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1002009,5002479,5.0,1.0,2019-10-05,Lovely texture and the packaging is nice.,combination,tan,6.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1004282,5002146,5.0,1.0,2019-12-04,"Great cleanser, absorbs quickly and works well.",combination,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1006957,5006697,1.0,0.0,2020-01-31,"Sticky texture and a strong smell, not for me.",combination,unknown,,False,False,True,0.5106,0.1779,True,False,False,,toner
+1008974,5014652,5.0,1.0,2019-10-11,"Really happy with the results, will repurchase.",unknown,unknown,,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1002608,5012210,5.0,,2020-02-19,"Love this moisturiser, my skin feels so smooth.",combination,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,True,,moisturizer
+1002013,5006327,3.0,0.0,2020-01-03,Average results so far.,combination,deep,8.0,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1001234,5011507,5.0,1.0,2019-11-19,,normal,tan,6.0,False,True,True,,,False,False,False,,treatment
+1004119,5000037,4.0,1.0,2020-01-18,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1000424,5000555,5.0,1.0,2020-01-24,"Really happy with the results, will repurchase.",oily,unknown,,False,False,True,0.6115,0.7902,False,False,False,,treatment
+1004938,5000296,5.0,1.0,2020-02-23,Lovely texture and the packaging is nice.,combination,ebony,10.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1007617,5001887,5.0,1.0,2019-10-02,"Great moisturiser, absorbs quickly and works well. It lasted me 2 months.",dry,light,2.0,False,False,True,0.7351,0.8225,False,False,False,60.0,moisturizer
+1000037,5003885,5.0,1.0,2020-01-17,"Really happy with the results, will repurchase. It lasted me 2 months.",oily,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,60.0,cleanser
+1002443,5000444,5.0,1.0,2019-12-18,"Great sunscreen, absorbs quickly and works well.",dry,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1004051,5000555,5.0,,2019-11-25,"Great treatment, absorbs quickly and works well.",oily,unknown,,False,False,True,0.7351,0.8225,False,False,True,,treatment
+1004931,5002479,5.0,1.0,2019-10-19,"Really happy with the results, will repurchase.",dry,olive,7.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1008261,5000000,5.0,1.0,2020-02-01,"Love this cleanser, my skin feels so smooth.",normal,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1007329,5008251,2.0,0.0,2019-12-26,"No me gustó, muy pegajoso.",oily,deep,8.0,False,False,False,-0.296,-0.296,False,False,False,,serum
+1003150,5006697,5.0,1.0,2019-11-16,"Love this toner, my skin feels so smooth.",normal,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,toner
+1005698,5003737,5.0,1.0,2019-11-26,"Love this cleanser, my skin feels so smooth.",oily,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1000111,5002405,5.0,1.0,2020-01-11,"Love this gift set, my skin feels so smooth.",unknown,light,2.0,False,False,True,0.7964,0.8877,False,False,False,,gift
+1003299,5000037,5.0,1.0,2019-11-24,"The pump broke after a week, packaging is poor.",oily,medium,4.0,False,False,True,-0.7096,-0.7096,True,True,False,,sunscreen
+1005621,5002183,3.0,,2019-12-28,,combination,tan,6.0,False,True,True,,,False,False,True,,treatment
+1006318,5002775,5.0,1.0,2019-10-08,"Really happy with the results, will repurchase. 😍",oily,olive,7.0,True,False,True,0.7902,0.8748,False,False,False,,sunscreen
+1004216,5003552,4.0,1.0,2019-11-22,"Great serum, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1008501,5003663,4.0,,2019-10-22,"Really happy with the results, will repurchase.",combination,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,True,,sunscreen
+1005772,5002331,5.0,1.0,2019-12-11,"Really happy with the results, will repurchase.",dry,unknown,,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1007703,5007215,5.0,,2020-01-29,"Great serum, absorbs quickly and works well.",combination,light,2.0,False,False,True,0.7351,0.8225,False,False,True,,serum
+1002892,5000370,5.0,1.0,2019-10-21,"Great gift set, absorbs quickly and works well.",combination,deep,8.0,False,False,True,0.8442,0.8885,False,False,False,,gift
+1008600,5001258,3.0,0.0,2019-12-07,"It is okay, nothing special.",combination,unknown,,False,False,True,-0.092,-0.092,False,False,False,,moisturizer
+1002975,5000222,5.0,1.0,2019-11-27,"Love this mask, my skin feels so smooth.",combination,fair,1.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1007926,5000037,5.0,1.0,2019-12-23,"Great sunscreen, absorbs quickly and works well.",normal,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1007794,5000222,5.0,1.0,2019-11-12,"Love this mask, my skin feels so smooth. 😍",oily,mediumtan,5.0,True,False,True,0.8166,0.8967,False,False,False,,mask
+1004291,5000296,,1.0,2019-11-22,Lovely texture and the packaging is nice.,combination,lightmedium,3.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1000414,5007622,3.0,0.0,2019-11-26,Average results so far.,combination,light,2.0,False,False,True,0.0,0.0,False,False,False,,cleanser
+1007882,5001776,5.0,1.0,2020-02-20,"Great toner, absorbs quickly and works well.",combination,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,,toner
+1008616,5000000,4.0,1.0,2019-10-25,"Great cleanser, absorbs quickly and works well. 😍",dry,unknown,,True,False,True,0.8481,0.891,False,False,False,,cleanser
+1008368,5000000,5.0,1.0,2020-01-12,"Gentle and hydrating, no irritation at all. 😍",oily,unknown,,True,False,True,0.8226,0.8758,False,False,False,,cleanser
+1005666,5000037,5.0,1.0,2020-01-25,"Really happy with the results, will repurchase.",combination,olive,7.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1004709,5003367,4.0,1.0,2019-10-20,"Great moisturiser, absorbs quickly and works well.",combination,unknown,,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1000211,5008029,5.0,1.0,2019-10-20,"Really happy with the results, will repurchase.",combination,unknown,,False,False,True,0.6115,0.7902,False,False,False,,mask
+1000384,5000999,4.0,1.0,2019-12-27,,unknown,medium,4.0,False,True,True,,,False,False,False,,sunscreen
+1000747,5000370,4.0,1.0,2020-01-15,"Gentle and hydrating, no irritation at all.",unknown,unknown,,False,False,True,0.681,0.7922,False,False,False,,gift
+1000029,5005587,4.0,1.0,2019-11-29,"Gentle and hydrating, no irritation at all.",combination,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1001219,5012099,5.0,1.0,2019-12-14,"Love this serum, my skin feels so smooth.",combination,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1006275,5012987,4.0,1.0,2020-01-10,"Really happy with the results, will repurchase.",combination,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,False,,toner
+1004677,5002035,5.0,1.0,2019-12-12,"Great sunscreen, absorbs quickly and works well.",normal,unknown,,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1000335,5002294,4.0,1.0,2019-11-02,"Love this serum, my skin feels so smooth.",combination,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1005394,5000037,5.0,1.0,2019-11-22,Lovely texture and the packaging is nice.,normal,deep,8.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1007545,5000296,5.0,1.0,2019-10-09,"Great sunscreen, absorbs quickly and works well.",combination,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1007843,5000037,5.0,1.0,2019-12-20,"Really happy with the results, will repurchase.",normal,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1002187,5010841,5.0,1.0,2020-02-16,"Really happy with the results, will repurchase.",combination,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1006646,5002886,,1.0,2019-10-25,"Really happy with the results, will repurchase. 😍",oily,tan,6.0,True,False,True,0.7902,0.8748,False,False,False,,cleanser
+1001257,5006327,4.0,,2019-11-17,Lovely texture and the packaging is nice.,combination,olive,7.0,False,False,True,0.765,0.765,False,False,True,,moisturizer
+1004661,5000074,3.0,0.0,2019-10-17,"It is okay, nothing special.",combination,tan,6.0,False,False,True,-0.092,-0.092,False,False,False,,serum
+1006145,5000629,5.0,1.0,2020-01-03,"Love this moisturiser, my skin feels so smooth.",dry,dark,9.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1005291,5008880,5.0,1.0,2020-01-23,Lovely texture and the packaging is nice.,oily,unknown,,False,False,True,0.765,0.765,False,False,False,,toner
+1004240,5013394,5.0,1.0,2019-11-07,Lovely texture and the packaging is nice.,dry,unknown,,False,False,True,0.765,0.765,False,False,False,,toner
+1005941,5006697,4.0,1.0,2020-01-02,Lovely texture and the packaging is nice.,combination,fair,1.0,False,False,True,0.765,0.765,False,False,False,,toner
+1007042,5003626,4.0,,2019-11-23,"Great moisturiser, absorbs quickly and works well.",oily,unknown,,False,False,True,0.7351,0.8225,False,False,True,,moisturizer
+1000910,5003071,4.0,1.0,2020-02-13,,dry,dark,9.0,False,True,True,,,False,False,False,,cleanser
+1006490,5004329,5.0,1.0,2020-01-08,"Love this serum, my skin feels so smooth.",combination,dark,9.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1004878,5000222,5.0,1.0,2020-02-17,"Gentle and hydrating, no irritation at all.",normal,light,2.0,False,False,True,0.681,0.7922,False,False,False,,mask
+1006619,5003589,5.0,1.0,2020-02-21,"Love this mask, my skin feels so smooth.",combination,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1003233,5002146,5.0,1.0,2020-01-06,Lovely texture and the packaging is nice. One bottle lasted me about 7 weeks.,combination,unknown,,False,False,True,0.765,0.765,False,False,False,49.0,cleanser
+1001711,5000407,4.0,1.0,2020-01-29,"Great mask, absorbs quickly and works well.",dry,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,mask
+1006155,5000000,5.0,1.0,2019-10-18,Lovely texture and the packaging is nice.,combination,light,2.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1004335,5012617,4.0,,2019-11-20,Lovely texture and the packaging is nice.,combination,lightmedium,3.0,False,False,True,0.765,0.765,False,False,True,,mask
+1005016,5001332,4.0,1.0,2020-01-01,"Gentle and hydrating, no irritation at all.",combination,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1000938,5000000,5.0,1.0,2019-10-08,"Really happy with the results, will repurchase.",dry,olive,7.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1005322,5000000,5.0,1.0,2020-02-25,"Great cleanser, absorbs quickly and works well.",normal,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1000668,5013949,5.0,1.0,2020-01-18,"Really happy with the results, will repurchase. 😍",oily,olive,7.0,True,False,True,0.7902,0.8748,False,False,False,,moisturizer
+1000380,5004736,5.0,1.0,2019-12-24,"The pump broke after a week, packaging is poor.",dry,medium,4.0,False,False,True,-0.7096,-0.7096,True,True,False,,serum
+1002908,5000000,4.0,1.0,2020-02-18,Lovely texture and the packaging is nice.,combination,medium,4.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1004726,5008658,5.0,1.0,2020-01-29,Lovely texture and the packaging is nice. One bottle lasted me about 3 weeks.,combination,dark,9.0,False,False,True,0.765,0.765,False,False,False,21.0,serum
+1008654,5001406,5.0,,2020-01-28,"Love this mask, my skin feels so smooth.",oily,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,True,,mask
+1002051,5001221,5.0,1.0,2019-12-11,"Gentle and hydrating, no irritation at all.",unknown,unknown,,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1006740,5003922,5.0,1.0,2019-11-12,"Really happy with the results, will repurchase.",normal,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1000004,5004958,5.0,1.0,2019-12-14,"Really happy with the results, will repurchase.",combination,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1005535,5000407,5.0,1.0,2019-12-05,"Really happy with the results, will repurchase. One bottle lasted me about 2 weeks.",dry,fair,1.0,False,False,True,0.6115,0.7902,False,False,False,14.0,mask
+1005729,5000888,4.0,1.0,2019-10-27,Lovely texture and the packaging is nice.,combination,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,serum
+1001463,5000111,1.0,,2020-02-07,"Sticky texture and a strong smell, not for me.",combination,light,2.0,False,False,True,0.5106,0.1779,True,False,True,,moisturizer
+1008196,5000259,2.0,0.0,2019-11-29,"Did nothing for my skin, waste of money.",combination,light,2.0,False,False,True,-0.4215,-0.4588,False,False,False,,cleanser
+1001657,5000851,5.0,1.0,2019-10-05,"Love this cleanser, my skin feels so smooth. 😍",oily,unknown,,True,False,True,0.8166,0.8967,False,False,False,,cleanser
+1003939,5003922,5.0,1.0,2020-01-21,Lovely texture and the packaging is nice.,normal,medium,4.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1000136,5000074,5.0,1.0,2019-12-23,Lovely texture and the packaging is nice.,oily,fair,1.0,False,False,True,0.765,0.765,False,False,False,,serum
+1004319,5004921,5.0,1.0,2019-12-11,"Love this mask, my skin feels so smooth.",dry,dark,9.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1000115,5001184,2.0,0.0,2019-12-16,"Did nothing for my skin, waste of money.",combination,unknown,,False,False,True,-0.4215,-0.4588,False,False,False,,treatment
+1008240,5003219,5.0,1.0,2019-10-27,"Great sunscreen, absorbs quickly and works well.",oily,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1001252,5005809,5.0,1.0,2019-11-07,"Really happy with the results, will repurchase.",combination,ebony,10.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1003692,5008843,3.0,0.0,2019-12-29,Decent serum but I expected more.,combination,unknown,,False,False,True,0.0,0.0,False,False,False,,serum
+1007038,5005217,4.0,1.0,2020-01-27,"Really happy with the results, will repurchase.",oily,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1008812,5001147,5.0,1.0,2019-11-09,"Love this mask, my skin feels so smooth.",dry,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1003695,5000222,,1.0,2020-01-18,"Love this mask, my skin feels so smooth.",oily,unknown,,False,False,True,0.6369,0.8208,False,False,False,,mask
+1003109,5000000,5.0,1.0,2020-02-27,"Gentle and hydrating, no irritation at all.",dry,ebony,10.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1002431,5000148,4.0,1.0,2019-12-03,"Great moisturiser, absorbs quickly and works well. It lasted me 2 months.",dry,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,60.0,moisturizer
+1007339,5002516,2.0,0.0,2019-11-15,"Did nothing for my skin, waste of money.",combination,medium,4.0,False,False,True,-0.4215,-0.4588,False,False,False,,toner
+1008660,5000666,5.0,1.0,2020-01-18,"Gentle and hydrating, no irritation at all.",dry,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1001659,5000407,2.0,0.0,2019-11-22,"The pump broke after a week, packaging is poor.",combination,mediumtan,5.0,False,False,True,-0.7096,-0.7096,False,False,False,,mask
+1002030,5000962,4.0,1.0,2019-12-24,"Really happy with the results, will repurchase.",combination,dark,9.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1005874,5012876,3.0,0.0,2019-12-04,Decent cleanser but I expected more.,combination,deep,8.0,False,False,True,0.0,0.0,False,False,False,,cleanser
+1008716,5000370,2.0,0.0,2020-02-22,"Sticky texture and a strong smell, not for me.",dry,dark,9.0,False,False,True,0.5106,0.1779,True,False,False,,gift
+1005200,5005328,5.0,1.0,2019-11-22,"Love this gift set, my skin feels so smooth.",combination,deep,8.0,False,False,True,0.7964,0.8877,False,False,False,,gift
+1007457,5002516,2.0,,2020-02-06,"Did nothing for my skin, waste of money.",normal,light,2.0,False,False,True,-0.4215,-0.4588,False,False,True,,toner
+1006465,5004847,5.0,1.0,2020-02-06,"Gentle and hydrating, no irritation at all.",dry,fair,1.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1000124,5000000,4.0,1.0,2019-11-19,"Really happy with the results, will repurchase.",dry,olive,7.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1004232,5000111,1.0,0.0,2020-02-14,"The pump broke after a week, packaging is poor.",oily,medium,4.0,False,False,True,-0.7096,-0.7096,False,False,False,,moisturizer
+1005554,5000074,4.0,1.0,2019-11-21,"Really happy with the results, will repurchase.",combination,porcelain,0.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1002907,5000259,3.0,0.0,2020-01-14,"It is okay, nothing special.",combination,medium,4.0,False,False,True,-0.092,-0.092,False,False,False,,cleanser
+1001057,5011692,5.0,1.0,2020-02-03,"Really happy with the results, will repurchase.",combination,olive,7.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1006980,5006845,5.0,1.0,2019-12-03,"Love this sunscreen, my skin feels so smooth.",normal,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1000828,5011988,5.0,1.0,2019-12-29,Lovely texture and the packaging is nice.,combination,lightmedium,3.0,False,False,True,0.765,0.765,False,False,False,,serum
+1000471,5000518,5.0,1.0,2019-12-01,"Great serum, absorbs quickly and works well.",normal,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1005617,5000000,5.0,1.0,2020-02-28,"Love this cleanser, my skin feels so smooth.",dry,fair,1.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1007288,5000407,5.0,1.0,2019-11-07,"Love this mask, my skin feels so smooth.",normal,unknown,,False,False,True,0.6369,0.8208,False,False,False,,mask
+1006501,5001110,3.0,0.0,2019-10-20,"It is okay, nothing special.",unknown,lightmedium,3.0,False,False,True,-0.092,-0.092,False,False,False,,moisturizer
+1007287,5000296,5.0,,2019-10-27,"The pump broke after a week, packaging is poor.",combination,deep,8.0,False,False,True,-0.7096,-0.7096,True,True,True,,sunscreen
+1001300,5001443,5.0,1.0,2019-10-06,,oily,deep,8.0,False,True,True,,,False,False,False,,moisturizer
+1000712,5000074,4.0,1.0,2019-10-04,"Gentle and hydrating, no irritation at all.",oily,dark,9.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1001132,5004736,5.0,1.0,2020-01-12,"Love this serum, my skin feels so smooth.",combination,olive,7.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1004302,5000370,4.0,1.0,2019-11-22,"Love this gift set, my skin feels so smooth.",dry,unknown,,False,False,True,0.7964,0.8877,False,False,False,,gift
+1003767,5000000,1.0,,2019-11-18,"Caused redness and irritation, had to stop using it.",unknown,fair,1.0,False,False,True,-0.6705,-0.8126,False,False,True,,cleanser
+1004153,5000185,4.0,1.0,2019-11-11,Lovely texture and the packaging is nice.,combination,tan,6.0,False,False,True,0.765,0.765,False,False,False,,treatment
+1004814,5001628,4.0,1.0,2020-01-11,"Gentle and hydrating, no irritation at all.",dry,dark,9.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1001051,5004255,4.0,1.0,2020-01-16,"Great cleanser, absorbs quickly and works well.",dry,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1000980,5001110,5.0,1.0,2020-02-11,Lovely texture and the packaging is nice.,dry,mediumtan,5.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1005959,5000444,5.0,1.0,2020-02-07,"Great sunscreen, absorbs quickly and works well.",combination,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1008169,5000000,5.0,1.0,2019-11-30,"Love this cleanser, my skin feels so smooth.",unknown,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1003729,5000037,5.0,1.0,2019-10-03,"Really happy with the results, will repurchase.",dry,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1006829,5000592,5.0,1.0,2020-01-20,"Love this serum, my skin feels so smooth.",normal,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1006757,5010989,4.0,1.0,2020-02-14,Lovely texture and the packaging is nice. One bottle lasted me about 8 weeks.,unknown,fair,1.0,False,False,True,0.765,0.765,False,False,False,56.0,cleanser
+1004725,5008066,5.0,,2020-02-26,"Love this sunscreen, my skin feels so smooth.",unknown,light,2.0,False,False,True,0.6369,0.8208,False,False,True,,sunscreen
+1001436,5000999,5.0,1.0,2019-11-15,"Really happy with the results, will repurchase.",combination,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1001679,5000851,2.0,0.0,2020-01-13,"The pump broke after a week, packaging is poor.",combination,tan,6.0,False,False,True,-0.7096,-0.7096,False,False,False,,cleanser
+1000747,5004181,4.0,1.0,2019-11-29,"Great cleanser, absorbs quickly and works well.",unknown,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1000799,5000148,5.0,1.0,2019-11-11,"Love this moisturiser, my skin feels so smooth.",combination,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1005817,5003811,5.0,1.0,2020-02-21,"Really happy with the results, will repurchase.",unknown,dark,9.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1003539,5000000,2.0,0.0,2019-10-28,This cleanser broke me out badly.,combination,medium,4.0,False,False,True,-0.7096,-0.7096,False,False,False,,cleanser
+1007018,5013098,5.0,1.0,2019-10-05,Lovely texture and the packaging is nice.,combination,light,2.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1008438,5001628,5.0,,2019-10-15,"Great moisturiser, absorbs quickly and works well.",combination,unknown,,False,False,True,0.7351,0.8225,False,False,True,,moisturizer
+1000075,5009842,5.0,1.0,2020-02-04,"Gentle and hydrating, no irritation at all. One bottle lasted me about 4 weeks.",combination,medium,4.0,False,False,True,0.681,0.7922,False,False,False,28.0,serum
+1002302,5000000,5.0,1.0,2019-12-12,Lovely texture and the packaging is nice. It lasted me 2 months.,dry,fair,1.0,False,False,True,0.765,0.765,False,False,False,60.0,cleanser
+1004736,5000592,5.0,,2019-12-24,"Great serum, absorbs quickly and works well. One bottle lasted me about 5 weeks.",oily,unknown,,False,False,True,0.7351,0.8225,False,False,True,35.0,serum
+1007815,5000037,5.0,1.0,2020-01-19,"Really happy with the results, will repurchase.",oily,dark,9.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1008365,5000111,5.0,1.0,2020-02-21,"Gentle and hydrating, no irritation at all.",combination,fair,1.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1007676,5001665,5.0,1.0,2019-11-01,"Love this serum, my skin feels so smooth.",unknown,olive,7.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1005448,5000074,2.0,0.0,2019-11-22,"Caused redness and irritation, had to stop using it.",oily,deep,8.0,False,False,True,-0.6705,-0.8126,False,False,False,,serum
+1001901,5000000,5.0,,2019-10-31,"Great cleanser, absorbs quickly and works well.",combination,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,True,,cleanser
+1008429,5000037,5.0,1.0,2019-12-01,"Love this sunscreen, my skin feels so smooth.",oily,unknown,,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1000502,5000185,5.0,1.0,2020-01-05,"Really happy with the results, will repurchase.",dry,unknown,,False,False,True,0.6115,0.7902,False,False,False,,treatment
+1002415,5000333,4.0,1.0,2020-02-22,"Great moisturiser, absorbs quickly and works well. 😍",oily,olive,7.0,True,False,True,0.8481,0.891,False,False,False,,moisturizer
+1002002,5000259,4.0,1.0,2020-01-12,Lovely texture and the packaging is nice.,oily,light,2.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1006248,5010582,3.0,0.0,2020-02-18,Average results so far.,oily,mediumtan,5.0,False,False,True,0.0,0.0,False,False,False,,toner
+1007598,5000851,5.0,1.0,2020-02-12,"Really happy with the results, will repurchase.",oily,tan,6.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1006354,5008880,,0.0,2020-01-05,"Did nothing for my skin, waste of money.",oily,unknown,,False,False,True,-0.4215,-0.4588,False,False,False,,toner
+1000006,5007400,3.0,0.0,2019-10-03,Average results so far.,normal,tan,6.0,False,False,True,0.0,0.0,False,False,False,,toner
+1002389,5000000,5.0,,2019-12-05,"Really happy with the results, will repurchase.",combination,olive,7.0,False,False,True,0.6115,0.7902,False,False,True,,cleanser
+1002364,5003811,5.0,1.0,2020-01-05,"Great serum, absorbs quickly and works well.",combination,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1001758,5000000,5.0,1.0,2019-10-04,"Gentle and hydrating, no irritation at all.",oily,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1008524,5000148,5.0,1.0,2019-11-07,"Sticky texture and a strong smell, not for me.",combination,tan,6.0,False,False,True,0.5106,0.1779,False,False,False,,moisturizer
+1000766,5000925,5.0,1.0,2020-01-11,"Love this moisturiser, my skin feels so smooth.",dry,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1003670,5000185,5.0,,2019-12-27,"Great treatment, absorbs quickly and works well.",combination,dark,9.0,False,False,True,0.7351,0.8225,False,False,True,,treatment
+1000613,5005254,4.0,1.0,2019-10-08,"Love this cleanser, my skin feels so smooth.",unknown,porcelain,0.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1005581,5000592,5.0,,2020-01-11,"Really happy with the results, will repurchase.",normal,fair,1.0,False,False,True,0.6115,0.7902,False,False,True,,serum
+1000915,5001665,4.0,1.0,2020-01-30,"Really happy with the results, will repurchase. One bottle lasted me about 3 weeks.",unknown,tan,6.0,False,False,True,0.6115,0.7902,False,False,False,21.0,serum
+1000320,5002183,5.0,,2020-01-24,"Love this treatment, my skin feels so smooth.",combination,olive,7.0,False,False,True,0.6369,0.8208,False,False,True,,treatment
+1007903,5001332,5.0,1.0,2019-11-04,"Great sunscreen, absorbs quickly and works well.",dry,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1005385,5000111,5.0,,2020-02-23,"Love this moisturiser, my skin feels so smooth.",normal,tan,6.0,False,False,True,0.6369,0.8208,False,False,True,,moisturizer
+1004522,5003256,5.0,1.0,2019-12-27,"Great sunscreen, absorbs quickly and works well.",unknown,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1000185,5001961,5.0,1.0,2020-02-07,"Great serum, absorbs quickly and works well.",dry,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1000515,5001961,5.0,1.0,2019-12-20,Lovely texture and the packaging is nice.,combination,lightmedium,3.0,False,False,True,0.765,0.765,False,False,False,,serum
+1003659,5007474,,1.0,2019-11-12,"Love this moisturiser, my skin feels so smooth.",dry,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1004309,5001554,5.0,1.0,2020-02-24,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1001628,5000666,5.0,1.0,2019-11-24,"Great moisturiser, absorbs quickly and works well.",oily,porcelain,0.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1008246,5000592,3.0,0.0,2020-02-15,Decent serum but I expected more.,combination,olive,7.0,False,False,True,0.0,0.0,False,False,False,,serum
+1002218,5001702,4.0,1.0,2020-01-07,"Great sunscreen, absorbs quickly and works well.",combination,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1001968,5012247,2.0,0.0,2019-11-06,"Did nothing for my skin, waste of money.",dry,unknown,,False,False,True,-0.4215,-0.4588,False,False,False,,mask
+1002603,5000888,5.0,1.0,2019-12-21,"Love this serum, my skin feels so smooth.",dry,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1005847,5001998,4.0,1.0,2020-02-14,"Really happy with the results, will repurchase.",dry,unknown,,False,False,True,0.6115,0.7902,False,False,False,,serum
+1005578,5005587,5.0,1.0,2019-11-23,"Gentle and hydrating, no irritation at all.",oily,light,2.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1003063,5001998,4.0,1.0,2020-02-06,"Love this serum, my skin feels so smooth.",normal,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1000849,5001517,3.0,0.0,2020-01-10,Average results so far.,combination,unknown,,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1001657,5008066,4.0,1.0,2019-12-28,"Really happy with the results, will repurchase.",dry,porcelain,0.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1008126,5012580,5.0,1.0,2019-12-21,"Gentle and hydrating, no irritation at all.",normal,porcelain,0.0,False,False,True,0.681,0.7922,False,False,False,,mask
+1002157,5000222,,,2019-10-08,"Love this mask, my skin feels so smooth.",normal,medium,4.0,False,False,True,0.6369,0.8208,False,False,True,,mask
+1000700,5000037,1.0,0.0,2020-01-29,"Did nothing for my skin, waste of money.",unknown,medium,4.0,False,False,True,-0.4215,-0.4588,False,False,False,,sunscreen
+1007872,5006512,5.0,,2020-02-16,"Really happy with the results, will repurchase.",dry,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,True,,mask
+1001695,5001073,2.0,0.0,2019-10-01,This moisturiser broke me out badly.,combination,unknown,,False,False,True,-0.7096,-0.7096,False,False,False,,moisturizer
+1004640,5009509,4.0,1.0,2020-01-15,"Love this gift set, my skin feels so smooth.",combination,unknown,,False,False,True,0.7964,0.8877,False,False,False,,gift
+1004504,5004921,5.0,1.0,2020-02-24,"Gentle and hydrating, no irritation at all.",combination,light,2.0,False,False,True,0.681,0.7922,False,False,False,,mask
+1002991,5000407,5.0,1.0,2019-11-04,"Great mask, absorbs quickly and works well.",dry,unknown,,False,False,True,0.7351,0.8225,False,False,False,,mask
+1008085,5003848,5.0,1.0,2019-10-30,"Really happy with the results, will repurchase. One bottle lasted me about 8 weeks. 😍",oily,deep,8.0,True,False,True,0.7902,0.8748,False,False,False,56.0,toner
+1000429,5000296,5.0,1.0,2020-01-25,"Love this sunscreen, my skin feels so smooth.",combination,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1000451,5003663,5.0,1.0,2019-12-09,"Really happy with the results, will repurchase.",unknown,ebony,10.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1006269,5000185,4.0,1.0,2020-01-30,"Love this treatment, my skin feels so smooth.",dry,unknown,,False,False,True,0.6369,0.8208,False,False,False,,treatment
+1001078,5002257,5.0,1.0,2020-01-16,"Gentle and hydrating, no irritation at all.",combination,light,2.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1000872,5000185,5.0,1.0,2019-11-10,"Really happy with the results, will repurchase.",unknown,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,treatment
+1002542,5003404,3.0,0.0,2019-10-28,Average results so far.,unknown,ebony,10.0,False,False,True,0.0,0.0,False,False,False,,gift
+1008213,5003515,5.0,,2020-01-31,Lovely texture and the packaging is nice.,normal,light,2.0,False,False,True,0.765,0.765,False,False,True,,sunscreen
+1008893,5000074,5.0,1.0,2020-02-10,"Really happy with the results, will repurchase.",normal,ebony,10.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1004116,5001591,1.0,0.0,2019-10-16,"Sticky texture and a strong smell, not for me.",combination,porcelain,0.0,False,False,True,0.5106,0.1779,True,False,False,,toner
+1001349,5008584,2.0,0.0,2019-11-25,"The pump broke after a week, packaging is poor.",oily,medium,4.0,False,False,True,-0.7096,-0.7096,False,False,False,,mask
+1003139,5001073,5.0,1.0,2019-10-01,"Gentle and hydrating, no irritation at all.",dry,fair,1.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1007371,5000000,3.0,0.0,2020-02-17,Decent cleanser but I expected more.,oily,medium,4.0,False,False,True,0.0,0.0,False,False,False,,cleanser
+1001777,5000222,5.0,1.0,2019-10-30,"Really happy with the results, will repurchase.",dry,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1003130,5001443,5.0,1.0,2019-12-05,"Great moisturiser, absorbs quickly and works well.",normal,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1006609,5007289,,1.0,2020-02-06,"Gentle and hydrating, no irritation at all.",dry,fair,1.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1004101,5000037,1.0,0.0,2019-10-07,This sunscreen broke me out badly.,oily,fair,1.0,False,False,True,-0.7096,-0.7096,False,False,False,,sunscreen
+1001969,5011507,3.0,0.0,2020-01-22,"It is okay, nothing special.",oily,deep,8.0,False,False,True,-0.092,-0.092,False,False,False,,treatment
+1008919,5013986,5.0,1.0,2019-10-10,"Gentle and hydrating, no irritation at all.",combination,light,2.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1005605,5000185,5.0,1.0,2020-01-04,"Love this treatment, my skin feels so smooth.",combination,fair,1.0,False,False,True,0.6369,0.8208,False,False,False,,treatment
+1000978,5000000,5.0,1.0,2020-01-24,"Great cleanser, absorbs quickly and works well.",combination,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1005911,5006512,5.0,1.0,2019-11-05,"Really happy with the results, will repurchase.",dry,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1001667,5001702,,1.0,2020-01-14,Lovely texture and the packaging is nice.,combination,fair,1.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1005461,5000074,5.0,,2019-11-10,"Love this serum, my skin feels so smooth.",normal,medium,4.0,False,False,True,0.6369,0.8208,False,False,True,,serum
+1002476,5010841,5.0,1.0,2019-12-28,Lovely texture and the packaging is nice.,dry,dark,9.0,False,False,True,0.765,0.765,False,False,False,,serum
+1000407,5000555,5.0,1.0,2019-11-04,Lovely texture and the packaging is nice.,combination,light,2.0,False,False,True,0.765,0.765,False,False,False,,treatment
+1006998,5002146,5.0,1.0,2019-10-18,"Great cleanser, absorbs quickly and works well.",normal,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1001826,5007067,5.0,,2019-10-28,Lovely texture and the packaging is nice.,combination,deep,8.0,False,False,True,0.765,0.765,False,False,True,,serum
+1006930,5003478,5.0,,2020-02-04,"Really happy with the results, will repurchase. One bottle lasted me about 4 weeks.",combination,dark,9.0,False,False,True,0.6115,0.7902,False,False,True,28.0,sunscreen
+1002277,5000703,5.0,1.0,2019-10-17,"Gentle and hydrating, no irritation at all.",oily,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1004556,5012876,,,2019-12-01,"Gentle and hydrating, no irritation at all.",normal,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,True,,cleanser
+1001941,5010545,4.0,1.0,2019-10-07,"Gentle and hydrating, no irritation at all.",oily,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,mask
+1006720,5009028,5.0,1.0,2020-02-17,"Really happy with the results, will repurchase.",oily,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1007899,5006808,5.0,1.0,2020-01-23,"Really happy with the results, will repurchase.",dry,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1002614,5007252,5.0,1.0,2020-02-09,Lovely texture and the packaging is nice.,combination,unknown,,False,False,True,0.765,0.765,False,False,False,,mask
+1004125,5000074,5.0,1.0,2019-11-21,"Love this serum, my skin feels so smooth.",oily,fair,1.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1004486,5008695,5.0,1.0,2019-11-28,"Great moisturiser, absorbs quickly and works well.",oily,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1003257,5002701,3.0,0.0,2019-12-12,"It is okay, nothing special.",oily,unknown,,False,False,True,-0.092,-0.092,False,False,False,,gift
+1001081,5004847,5.0,1.0,2020-02-16,"Love this sunscreen, my skin feels so smooth.",oily,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1005461,5000037,4.0,1.0,2020-01-19,"Love this sunscreen, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1000199,5000185,4.0,,2019-10-29,"Gentle and hydrating, no irritation at all.",oily,medium,4.0,False,False,True,0.681,0.7922,False,False,True,,treatment
+1000275,5000000,5.0,1.0,2019-12-10,"Love this cleanser, my skin feels so smooth.",combination,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1002993,5000037,5.0,1.0,2020-01-17,"Love this sunscreen, my skin feels so smooth.",oily,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1006680,5000074,5.0,1.0,2019-12-11,Lovely texture and the packaging is nice.,oily,olive,7.0,False,False,True,0.765,0.765,False,False,False,,serum
+1006282,5009472,5.0,1.0,2019-11-28,"Gentle and hydrating, no irritation at all.",oily,fair,1.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1005321,5000000,2.0,0.0,2019-10-20,"Caused redness and irritation, had to stop using it.",normal,light,2.0,False,False,True,-0.6705,-0.8126,False,False,False,,cleanser
+1006495,5000444,5.0,1.0,2019-11-23,"Great sunscreen, absorbs quickly and works well.",dry,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1008821,5003293,5.0,1.0,2020-01-21,"Really happy with the results, will repurchase.",normal,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1006314,5000000,5.0,1.0,2019-11-06,Lovely texture and the packaging is nice. 😍,normal,dark,9.0,True,False,True,0.8625,0.8625,False,False,False,,cleanser
+1005704,5000000,1.0,0.0,2019-12-17,"Did nothing for my skin, waste of money.",combination,lightmedium,3.0,False,False,True,-0.4215,-0.4588,False,False,False,,cleanser
+1001232,5000074,5.0,1.0,2020-01-24,"Really happy with the results, will repurchase.",normal,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1004815,5000148,1.0,0.0,2019-10-07,"The pump broke after a week, packaging is poor.",combination,tan,6.0,False,False,True,-0.7096,-0.7096,False,False,False,,moisturizer
+1002098,5010286,5.0,1.0,2019-11-01,Lovely texture and the packaging is nice.,unknown,dark,9.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1002107,5013690,5.0,1.0,2019-12-19,Lovely texture and the packaging is nice.,unknown,olive,7.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1004214,5000111,5.0,,2020-01-29,"Love this moisturiser, my skin feels so smooth.",oily,light,2.0,False,False,True,0.6369,0.8208,False,False,True,,moisturizer
+1006793,5006327,5.0,1.0,2019-10-17,Lovely texture and the packaging is nice.,combination,deep,8.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1005556,5000851,,1.0,2020-02-07,"Love this cleanser, my skin feels so smooth.",oily,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1002863,5001554,5.0,1.0,2019-10-18,Lovely texture and the packaging is nice.,combination,porcelain,0.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1002703,5000296,5.0,,2020-02-24,"Great sunscreen, absorbs quickly and works well.",combination,dark,9.0,False,False,True,0.7351,0.8225,False,False,True,,sunscreen
+1005268,5000555,5.0,1.0,2020-02-15,"Great treatment, absorbs quickly and works well.",oily,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,treatment
+1000954,5000000,5.0,1.0,2019-12-21,"Great cleanser, absorbs quickly and works well.",combination,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1008752,5002294,3.0,0.0,2019-11-28,Decent serum but I expected more.,unknown,light,2.0,False,False,True,0.0,0.0,False,False,False,,serum
+1004353,5001850,1.0,0.0,2019-11-21,"The pump broke after a week, packaging is poor.",combination,mediumtan,5.0,False,False,True,-0.7096,-0.7096,False,False,False,,sunscreen
+1001136,5000074,5.0,,2019-11-11,"Really happy with the results, will repurchase.",dry,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,True,,serum
+1000468,5003552,5.0,1.0,2020-01-08,"Love this serum, my skin feels so smooth.",unknown,tan,6.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1007023,5000037,3.0,0.0,2019-10-28,Average results so far.,combination,medium,4.0,False,False,True,0.0,0.0,False,False,False,,sunscreen
+1006414,5000148,5.0,1.0,2020-01-08,"Great moisturiser, absorbs quickly and works well. It lasted me 2 months.",unknown,light,2.0,False,False,True,0.7351,0.8225,False,False,False,60.0,moisturizer
+1002983,5011174,4.0,1.0,2019-10-14,"Gentle and hydrating, no irritation at all.",combination,unknown,,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1001346,5000629,5.0,1.0,2020-01-12,"Love this moisturiser, my skin feels so smooth. One bottle lasted me about 4 weeks.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,28.0,moisturizer
+1003754,5000074,4.0,1.0,2019-12-10,"Great serum, absorbs quickly and works well.",normal,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1002190,5005180,5.0,1.0,2020-02-28,Lovely texture and the packaging is nice.,combination,unknown,,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1003984,5004662,1.0,0.0,2020-02-18,"Caused redness and irritation, had to stop using it.",combination,fair,1.0,False,False,True,-0.6705,-0.8126,False,False,False,,sunscreen
+1006202,5000925,5.0,,2019-10-11,"Really happy with the results, will repurchase.",combination,unknown,,False,False,True,0.6115,0.7902,False,False,True,,moisturizer
+1000335,5000925,5.0,,2019-12-12,"Love this moisturiser, my skin feels so smooth. One bottle lasted me about 8 weeks.",normal,unknown,,False,False,True,0.6369,0.8208,False,False,True,56.0,moisturizer
+1003018,5000074,5.0,1.0,2019-11-09,"Great serum, absorbs quickly and works well.",oily,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1007879,5001702,4.0,1.0,2019-12-04,"Love this sunscreen, my skin feels so smooth.",combination,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1006702,5005032,5.0,1.0,2019-12-01,"Really happy with the results, will repurchase.",oily,unknown,,False,False,True,0.6115,0.7902,False,False,False,,toner
+1001345,5000333,4.0,1.0,2019-10-23,"Great moisturiser, absorbs quickly and works well. One bottle lasted me about 8 weeks.",combination,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,56.0,moisturizer
+1008724,5000037,5.0,,2019-12-31,"Really happy with the results, will repurchase.",normal,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,True,,sunscreen
+1003962,5001110,5.0,1.0,2020-02-10,,combination,mediumtan,5.0,False,True,True,,,False,False,False,,moisturizer
+1004406,5001924,1.0,0.0,2020-02-02,This serum broke me out badly.,dry,mediumtan,5.0,False,False,True,-0.7096,-0.7096,False,False,False,,serum
+1007343,5000259,3.0,,2020-01-20,"It is okay, nothing special.",dry,ebony,10.0,False,False,True,-0.092,-0.092,False,False,True,,cleanser
+1001778,5000148,4.0,1.0,2020-01-10,"Great moisturiser, absorbs quickly and works well.",dry,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1001549,5003515,5.0,1.0,2020-02-29,"Really happy with the results, will repurchase.",combination,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1007631,5000000,2.0,0.0,2019-10-18,"Did nothing for my skin, waste of money. 😍",unknown,mediumtan,5.0,True,False,True,0.0516,0.0,False,False,False,,cleanser
+1006732,5000481,2.0,0.0,2019-12-10,"Caused redness and irritation, had to stop using it.",oily,unknown,,False,False,True,-0.6705,-0.8126,False,False,False,,toner
+1004508,5000148,4.0,1.0,2019-12-29,"Really happy with the results, will repurchase.",combination,fair,1.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1003556,5000148,1.0,0.0,2019-12-20,This moisturiser broke me out badly.,unknown,porcelain,0.0,False,False,True,-0.7096,-0.7096,False,False,False,,moisturizer
+1006325,5000148,,1.0,2020-02-16,"Really happy with the results, will repurchase.",normal,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1000538,5000000,5.0,1.0,2020-02-08,"Love this cleanser, my skin feels so smooth.",combination,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1007741,5000000,1.0,0.0,2019-10-11,"Did nothing for my skin, waste of money.",dry,olive,7.0,False,False,True,-0.4215,-0.4588,False,False,False,,cleanser
+1002301,5001813,5.0,1.0,2019-12-11,"Love this serum, my skin feels so smooth.",dry,ebony,10.0,False,False,True,0.6369,0.8208,False,False,False,,serum
+1005273,5003885,5.0,1.0,2019-11-15,,oily,mediumtan,5.0,False,True,True,,,False,False,False,,cleanser
+1001872,5002072,5.0,1.0,2020-01-15,"Love this sunscreen, my skin feels so smooth. One bottle lasted me about 5 weeks.",unknown,unknown,,False,False,True,0.6369,0.8208,False,False,False,35.0,sunscreen
+1003628,5000481,5.0,1.0,2020-01-01,"Gentle and hydrating, no irritation at all.",normal,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,toner
+1006796,5012617,3.0,0.0,2019-10-13,Average results so far.,oily,unknown,,False,False,True,0.0,0.0,False,False,False,,mask
+1006634,5000037,4.0,1.0,2019-12-31,"Gentle and hydrating, no irritation at all.",oily,unknown,,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1002129,5000000,5.0,1.0,2019-12-25,"Really happy with the results, will repurchase.",unknown,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1002020,5001406,5.0,1.0,2019-11-30,"Love this mask, my skin feels so smooth.",combination,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1003160,5000037,4.0,1.0,2019-12-09,"Love this sunscreen, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1008658,5000000,5.0,1.0,2020-02-27,"Love this cleanser, my skin feels so smooth.",unknown,olive,7.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1007558,5000074,4.0,1.0,2019-10-24,Lovely texture and the packaging is nice.,combination,unknown,,False,False,True,0.765,0.765,False,False,False,,serum
+1008207,5000000,1.0,0.0,2020-02-19,"Did nothing for my skin, waste of money.",dry,ebony,10.0,False,False,True,-0.4215,-0.4588,False,False,False,,cleanser
+1005453,5005069,5.0,1.0,2019-11-30,"Love this treatment, my skin feels so smooth. 😍",dry,unknown,,True,False,True,0.8166,0.8967,False,False,False,,treatment
+1004589,5008029,5.0,1.0,2019-12-17,Lovely texture and the packaging is nice.,combination,unknown,,False,False,True,0.765,0.765,False,False,False,,mask
+1003407,5000074,5.0,1.0,2019-11-27,"Great serum, absorbs quickly and works well.",combination,lightmedium,3.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1007878,5005846,2.0,0.0,2019-10-12,"Did nothing for my skin, waste of money.",oily,medium,4.0,False,False,True,-0.4215,-0.4588,False,False,False,,moisturizer
+1003396,5000444,4.0,1.0,2019-10-24,"Love this sunscreen, my skin feels so smooth.",combination,fair,1.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1000959,5001184,5.0,1.0,2019-11-23,"Really happy with the results, will repurchase.",dry,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,treatment
+1006425,5008695,5.0,1.0,2019-12-06,"Really happy with the results, will repurchase.",oily,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1000721,5000037,3.0,0.0,2019-10-29,Average results so far.,combination,medium,4.0,False,False,True,0.0,0.0,False,False,False,,sunscreen
+1006811,5001850,1.0,0.0,2020-01-30,,oily,mediumtan,5.0,False,True,True,,,False,False,False,,sunscreen
+1006597,5002368,5.0,1.0,2019-12-16,"Love this mask, my skin feels so smooth.",normal,light,2.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1000410,5001480,5.0,,2019-12-19,"Love this sunscreen, my skin feels so smooth.",combination,olive,7.0,False,False,True,0.6369,0.8208,False,False,True,,sunscreen
+1003226,5000185,5.0,,2020-02-11,Lovely texture and the packaging is nice.,combination,lightmedium,3.0,False,False,True,0.765,0.765,False,False,True,,treatment
+1008736,5000185,3.0,0.0,2019-10-08,"It is okay, nothing special.",combination,fair,1.0,False,False,True,-0.092,-0.092,False,False,False,,treatment
+1002970,5007918,5.0,1.0,2019-12-21,"Gentle and hydrating, no irritation at all.",oily,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1000533,5001443,2.0,0.0,2020-01-22,"The pump broke after a week, packaging is poor.",dry,tan,6.0,False,False,True,-0.7096,-0.7096,False,False,False,,moisturizer
+1000261,5000592,5.0,1.0,2019-12-27,"Great serum, absorbs quickly and works well.",combination,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1006648,5009953,,1.0,2019-11-08,"Really happy with the results, will repurchase. 😍",normal,lightmedium,3.0,True,False,True,0.7902,0.8748,False,False,False,,serum
+1004046,5003700,3.0,0.0,2020-01-25,Average results so far.,dry,light,2.0,False,False,True,0.0,0.0,False,False,False,,treatment
+1005386,5001369,5.0,,2019-11-25,"Great serum, absorbs quickly and works well.",unknown,unknown,,False,False,True,0.7351,0.8225,False,False,True,,serum
+1001247,5000185,5.0,1.0,2020-02-22,"Gentle and hydrating, no irritation at all.",normal,fair,1.0,False,False,True,0.681,0.7922,False,False,False,,treatment
+1007802,5002257,4.0,1.0,2019-10-23,"Really happy with the results, will repurchase.",combination,fair,1.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1002946,5001073,5.0,1.0,2019-12-30,,dry,light,2.0,False,True,True,,,False,False,False,,moisturizer
+1002153,5002072,4.0,1.0,2019-12-17,Lovely texture and the packaging is nice.,dry,light,2.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1003639,5006512,5.0,,2020-02-21,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,True,,mask
+1002051,5000000,5.0,1.0,2019-11-12,"Great cleanser, absorbs quickly and works well.",combination,tan,6.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1005182,5013690,4.0,1.0,2020-01-14,"Really happy with the results, will repurchase.",oily,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1006710,5000074,3.0,0.0,2019-11-04,"It is okay, nothing special.",oily,dark,9.0,False,False,True,-0.092,-0.092,False,False,False,,serum
+1007104,5000703,4.0,1.0,2019-12-16,"Great moisturiser, absorbs quickly and works well. One bottle lasted me about 7 weeks.",combination,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,49.0,moisturizer
+1000224,5000000,3.0,,2020-02-23,Average results so far.,unknown,mediumtan,5.0,False,False,True,0.0,0.0,False,False,True,,cleanser
+1001506,5003219,4.0,1.0,2020-02-01,"Really happy with the results, will repurchase.",oily,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,sunscreen
+1002973,5001739,5.0,,2020-02-07,"Gentle and hydrating, no irritation at all.",oily,tan,6.0,False,False,True,0.681,0.7922,False,False,True,,moisturizer
+1006139,5000185,5.0,1.0,2019-12-31,"Great treatment, absorbs quickly and works well.",dry,unknown,,False,False,True,0.7351,0.8225,False,False,False,,treatment
+1008412,5012765,5.0,1.0,2019-10-07,"Really happy with the results, will repurchase.",oily,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1007538,5001628,5.0,1.0,2020-01-17,"Love this moisturiser, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1004394,5009176,5.0,1.0,2020-01-10,Lovely texture and the packaging is nice.,oily,unknown,,False,False,True,0.765,0.765,False,False,False,,cleanser
+1000580,5000074,5.0,1.0,2019-10-13,Lovely texture and the packaging is nice. One bottle lasted me about 4 weeks. 😍,dry,medium,4.0,True,False,True,0.8625,0.8625,False,False,False,28.0,serum
+1007473,5000037,5.0,1.0,2019-12-15,"Great sunscreen, absorbs quickly and works well.",normal,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1003924,5000000,5.0,,2020-01-26,"Great cleanser, absorbs quickly and works well.",combination,light,2.0,False,False,True,0.7351,0.8225,False,False,True,,cleanser
+1000909,5000185,5.0,1.0,2019-11-27,"Gentle and hydrating, no irritation at all.",unknown,dark,9.0,False,False,True,0.681,0.7922,False,False,False,,treatment
+1000480,5001887,5.0,1.0,2020-01-25,"Great moisturiser, absorbs quickly and works well.",combination,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1004926,5003589,5.0,1.0,2020-01-20,"Great mask, absorbs quickly and works well.",combination,unknown,,False,False,True,0.7351,0.8225,False,False,False,,mask
+1007627,5001591,1.0,0.0,2019-12-22,"Did nothing for my skin, waste of money.",combination,unknown,,False,False,True,-0.4215,-0.4588,False,False,False,,toner
+1007119,5000777,4.0,1.0,2020-01-10,"Gentle and hydrating, no irritation at all.",combination,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1001788,5000037,3.0,0.0,2019-12-12,"It is okay, nothing special.",oily,medium,4.0,False,False,True,-0.092,-0.092,False,False,False,,sunscreen
+1006862,5003996,1.0,,2019-12-24,"The pump broke after a week, packaging is poor.",dry,unknown,,False,False,True,-0.7096,-0.7096,False,False,True,,sunscreen
+1001186,5001776,3.0,0.0,2020-01-09,Decent toner but I expected more.,dry,light,2.0,False,False,True,0.0,0.0,False,False,False,,toner
+1004630,5000444,5.0,1.0,2020-01-20,"Love this sunscreen, my skin feels so smooth.",dry,porcelain,0.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1001791,5001591,,1.0,2020-01-09,"Great toner, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,toner
+1006604,5009102,5.0,,2019-10-23,"Great serum, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,True,,serum
+1006233,5008658,5.0,1.0,2020-01-20,"Great serum, absorbs quickly and works well. One bottle lasted me about 3 weeks.",unknown,unknown,,False,False,True,0.7351,0.8225,False,False,False,21.0,serum
+1001629,5002849,5.0,,2020-01-21,"Really happy with the results, will repurchase.",unknown,unknown,,False,False,True,0.6115,0.7902,False,False,True,,gift
+1008466,5001147,,1.0,2020-02-27,"Love this mask, my skin feels so smooth.",oily,mediumtan,5.0,False,False,True,0.6369,0.8208,False,False,False,,mask
+1001465,5000037,5.0,1.0,2020-01-08,"Gentle and hydrating, no irritation at all. It lasted me 2 months.",oily,unknown,,False,False,True,0.681,0.7922,False,False,False,60.0,sunscreen
+1003056,5000370,5.0,1.0,2019-10-29,"Gentle and hydrating, no irritation at all.",dry,light,2.0,False,False,True,0.681,0.7922,False,False,False,,gift
+1007764,5010027,5.0,1.0,2019-10-16,"Love this gift set, my skin feels so smooth.",combination,unknown,,False,False,True,0.7964,0.8877,False,False,False,,gift
+1000858,5011951,5.0,1.0,2020-02-09,"Gentle and hydrating, no irritation at all.",oily,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,toner
+1000496,5001665,5.0,1.0,2019-10-22,"Gentle and hydrating, no irritation at all.",normal,deep,8.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1002600,5000666,1.0,0.0,2019-11-16,This moisturiser broke me out badly.,combination,mediumtan,5.0,False,False,True,-0.7096,-0.7096,False,False,False,,moisturizer
+1006753,5012580,5.0,,2020-01-17,"Really happy with the results, will repurchase.",oily,lightmedium,3.0,False,False,True,0.6115,0.7902,False,False,True,,mask
+1008413,5006586,5.0,1.0,2019-11-03,"Gentle and hydrating, no irritation at all.",normal,unknown,,False,False,True,0.681,0.7922,False,False,False,,treatment
+1005666,5004884,5.0,1.0,2019-10-12,Lovely texture and the packaging is nice. One bottle lasted me about 7 weeks.,combination,dark,9.0,False,False,True,0.765,0.765,False,False,False,49.0,toner
+1002703,5000962,5.0,1.0,2019-11-26,Lovely texture and the packaging is nice.,combination,porcelain,0.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1003098,5000777,4.0,1.0,2020-02-07,"Really happy with the results, will repurchase.",combination,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1006011,5000000,5.0,1.0,2020-01-09,"Great cleanser, absorbs quickly and works well.",combination,unknown,,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1001607,5000037,3.0,,2020-01-23,Average results so far.,oily,tan,6.0,False,False,True,0.0,0.0,False,False,True,,sunscreen
+1003321,5000333,5.0,1.0,2020-02-23,"Love this moisturiser, my skin feels so smooth.",combination,unknown,,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1003842,5000296,3.0,0.0,2019-10-13,Decent sunscreen but I expected more.,dry,lightmedium,3.0,False,False,True,0.0,0.0,False,False,False,,sunscreen
+1005534,5001184,5.0,1.0,2019-12-05,"Gentle and hydrating, no irritation at all.",combination,unknown,,False,False,True,0.681,0.7922,False,False,False,,treatment
+1004556,5001184,5.0,1.0,2020-02-24,"Gentle and hydrating, no irritation at all.",combination,unknown,,False,False,True,0.681,0.7922,False,False,False,,treatment
+1005234,5001110,5.0,1.0,2019-12-05,"Love this moisturiser, my skin feels so smooth.",normal,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1002498,5006327,1.0,0.0,2019-10-29,"Sticky texture and a strong smell, not for me.",unknown,olive,7.0,False,False,True,0.5106,0.1779,True,False,False,,moisturizer
+1007078,5002405,5.0,,2020-01-30,Lovely texture and the packaging is nice.,oily,mediumtan,5.0,False,False,True,0.765,0.765,False,False,True,,gift
+1007184,5001147,5.0,1.0,2019-10-17,"Gentle and hydrating, no irritation at all.",dry,medium,4.0,False,False,True,0.681,0.7922,False,False,False,,mask
+1001668,5000185,2.0,0.0,2019-12-11,"Did nothing for my skin, waste of money.",combination,unknown,,False,False,True,-0.4215,-0.4588,False,False,False,,treatment
+1005653,5000666,5.0,,2019-10-13,"Love this moisturiser, my skin feels so smooth.",normal,deep,8.0,False,False,True,0.6369,0.8208,False,False,True,,moisturizer
+1002426,5008658,5.0,1.0,2019-11-17,"Really happy with the results, will repurchase.",combination,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1003456,5002701,5.0,1.0,2019-10-31,"Love this gift set, my skin feels so smooth.",combination,fair,1.0,False,False,True,0.7964,0.8877,False,False,False,,gift
+1007085,5008177,5.0,1.0,2019-12-20,"Did nothing for my skin, waste of money.",normal,lightmedium,3.0,False,False,True,-0.4215,-0.4588,True,True,False,,serum
+1003292,5003700,4.0,1.0,2019-12-30,"Really happy with the results, will repurchase.",oily,mediumtan,5.0,False,False,True,0.6115,0.7902,False,False,False,,treatment
+1002856,5000370,5.0,1.0,2019-11-27,"Great gift set, absorbs quickly and works well. One bottle lasted me about 3 weeks.",normal,light,2.0,False,False,True,0.8442,0.8885,False,False,False,21.0,gift
+1002463,5012062,5.0,1.0,2019-11-23,"Great moisturiser, absorbs quickly and works well.",dry,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1006286,5008473,3.0,0.0,2019-11-20,Decent mask but I expected more.,combination,mediumtan,5.0,False,False,True,0.0,0.0,False,False,False,,mask
+1006966,5005032,3.0,0.0,2020-02-24,"It is okay, nothing special.",oily,unknown,,False,False,True,-0.092,-0.092,False,False,False,,toner
+1002694,5001628,5.0,1.0,2019-11-27,"Gentle and hydrating, no irritation at all.",dry,deep,8.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1001049,5000481,5.0,,2019-11-05,Lovely texture and the packaging is nice.,combination,unknown,,False,False,True,0.765,0.765,False,False,True,,toner
+1004437,5000000,5.0,1.0,2020-02-26,"Love this cleanser, my skin feels so smooth.",oily,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1000710,5001961,5.0,1.0,2020-02-01,Lovely texture and the packaging is nice.,dry,deep,8.0,False,False,True,0.765,0.765,False,False,False,,serum
+1000506,5000148,5.0,1.0,2019-12-18,Lovely texture and the packaging is nice.,oily,unknown,,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1004863,5000296,5.0,,2019-12-04,"Really happy with the results, will repurchase.",normal,tan,6.0,False,False,True,0.6115,0.7902,False,False,True,,sunscreen
+1001296,5000629,3.0,0.0,2019-12-29,"It is okay, nothing special.",combination,lightmedium,3.0,False,False,True,-0.092,-0.092,False,False,False,,moisturizer
+1007080,5000074,5.0,1.0,2019-12-27,Lovely texture and the packaging is nice.,combination,unknown,,False,False,True,0.765,0.765,False,False,False,,serum
+1008407,5010471,5.0,1.0,2019-10-16,"Love this sunscreen, my skin feels so smooth.",combination,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1007852,5003663,5.0,1.0,2020-01-15,"Great sunscreen, absorbs quickly and works well.",combination,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1007027,5005254,5.0,1.0,2019-10-28,"Really happy with the results, will repurchase.",oily,olive,7.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1008757,5000370,,1.0,2020-02-11,"Really happy with the results, will repurchase.",dry,medium,4.0,False,False,True,0.6115,0.7902,False,False,False,,gift
+1004977,5000629,4.0,1.0,2019-10-21,"Really happy with the results, will repurchase.",combination,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,moisturizer
+1002963,5000037,5.0,1.0,2019-11-07,"Love this sunscreen, my skin feels so smooth.",oily,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1006154,5002220,5.0,1.0,2019-10-06,"Really happy with the results, will repurchase.",dry,unknown,,False,False,True,0.6115,0.7902,False,False,False,,serum
+1001635,5000000,1.0,,2019-11-14,This cleanser broke me out badly.,unknown,porcelain,0.0,False,False,True,-0.7096,-0.7096,False,False,True,,cleanser
+1001508,5001036,4.0,1.0,2019-12-11,"Really happy with the results, will repurchase.",normal,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,serum
+1004100,5001665,5.0,1.0,2020-02-10,"Great serum, absorbs quickly and works well.",oily,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1007451,5000259,5.0,,2019-12-17,Lovely texture and the packaging is nice.,dry,ebony,10.0,False,False,True,0.765,0.765,False,False,True,,cleanser
+1005584,5000000,5.0,1.0,2020-02-16,Lovely texture and the packaging is nice.,combination,olive,7.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1003602,5003071,,,2020-01-03,"Gentle and hydrating, no irritation at all.",unknown,unknown,,False,False,True,0.681,0.7922,False,False,True,,cleanser
+1001256,5011914,5.0,1.0,2019-10-21,"Gentle and hydrating, no irritation at all.",oily,porcelain,0.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1006943,5000222,5.0,1.0,2020-02-23,"Really happy with the results, will repurchase.",dry,dark,9.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1008925,5012173,5.0,1.0,2020-02-04,Lovely texture and the packaging is nice.,oily,unknown,,False,False,True,0.765,0.765,False,False,False,,treatment
+1008384,5008140,5.0,1.0,2020-01-26,"Great serum, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1008169,5002849,3.0,,2019-12-12,Decent gift set but I expected more.,oily,medium,4.0,False,False,True,0.2382,0.2382,False,False,True,,gift
+1008262,5000925,4.0,1.0,2019-11-04,"No me gustó, muy pegajoso.",combination,olive,7.0,False,False,False,-0.296,-0.296,False,False,False,,moisturizer
+1006926,5001110,2.0,0.0,2019-12-18,"Did nothing for my skin, waste of money.",dry,deep,8.0,False,False,True,-0.4215,-0.4588,False,False,False,,moisturizer
+1003002,5002553,5.0,1.0,2019-11-28,"Love this moisturiser, my skin feels so smooth.",dry,medium,4.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1004386,5000222,4.0,,2019-10-31,"Caused redness and irritation, had to stop using it.",combination,mediumtan,5.0,False,False,True,-0.6705,-0.8126,True,True,True,,mask
+1002763,5000111,4.0,1.0,2020-01-14,"Love this moisturiser, my skin feels so smooth.",combination,dark,9.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1008814,5001591,5.0,1.0,2019-10-12,"Me encanta este producto, mi piel está muy suave.",combination,medium,4.0,False,False,False,0.4588,0.4588,False,False,False,,toner
+1007003,5003478,5.0,1.0,2019-11-25,"Great sunscreen, absorbs quickly and works well.",combination,unknown,,False,False,True,0.7351,0.8225,False,False,False,,sunscreen
+1001307,5000259,5.0,,2020-01-19,"Love this cleanser, my skin feels so smooth.",combination,light,2.0,False,False,True,0.6369,0.8208,False,False,True,,cleanser
+1004916,5000074,1.0,0.0,2019-12-20,"Sticky texture and a strong smell, not for me.",oily,light,2.0,False,False,True,0.5106,0.1779,True,False,False,,serum
+1005288,5000000,5.0,,2019-12-20,"Really happy with the results, will repurchase.",oily,fair,1.0,False,False,True,0.6115,0.7902,False,False,True,,cleanser
+1005707,5014356,3.0,,2020-02-13,Decent sunscreen but I expected more.,oily,deep,8.0,False,False,True,0.0,0.0,False,False,True,,sunscreen
+1007584,5006142,1.0,0.0,2019-10-31,This gift set broke me out badly.,normal,deep,8.0,False,False,True,-0.4588,-0.4588,False,False,False,,gift
+1000435,5011507,5.0,,2020-02-19,"Great treatment, absorbs quickly and works well.",combination,medium,4.0,False,False,True,0.7351,0.8225,False,False,True,,treatment
+1001768,5014023,5.0,1.0,2019-10-01,"Love this sunscreen, my skin feels so smooth.",combination,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1003715,5000074,4.0,1.0,2020-01-01,"Great serum, absorbs quickly and works well.",unknown,medium,4.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1005587,5000000,1.0,0.0,2020-02-13,This cleanser broke me out badly.,combination,deep,8.0,False,False,True,-0.7096,-0.7096,False,False,False,,cleanser
+1000794,5000407,5.0,,2019-12-31,"Gentle and hydrating, no irritation at all.",dry,mediumtan,5.0,False,False,True,0.681,0.7922,False,False,True,,mask
+1003807,5012839,5.0,1.0,2020-01-15,Lovely texture and the packaging is nice.,normal,fair,1.0,False,False,True,0.765,0.765,False,False,False,,moisturizer
+1004383,5001702,5.0,1.0,2019-11-15,"Love this sunscreen, my skin feels so smooth.",normal,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,False,,sunscreen
+1008136,5000074,5.0,1.0,2019-11-10,"Gentle and hydrating, no irritation at all.",oily,porcelain,0.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1004814,5000037,1.0,0.0,2019-12-03,"Caused redness and irritation, had to stop using it.",normal,unknown,,False,False,True,-0.6705,-0.8126,False,False,False,,sunscreen
+1003523,5003515,3.0,0.0,2019-12-24,"It is okay, nothing special.",oily,lightmedium,3.0,False,False,True,-0.092,-0.092,False,False,False,,sunscreen
+1007114,5005217,1.0,0.0,2019-10-18,"Sticky texture and a strong smell, not for me.",oily,unknown,,False,False,True,0.5106,0.1779,True,False,False,,serum
+1002136,5009916,4.0,,2019-12-30,"Great mask, absorbs quickly and works well.",combination,unknown,,False,False,True,0.7351,0.8225,False,False,True,,mask
+1003837,5014467,2.0,0.0,2020-01-23,This moisturiser broke me out badly.,dry,medium,4.0,False,False,True,-0.7096,-0.7096,False,False,False,,moisturizer
+1001950,5002479,3.0,0.0,2020-01-10,Average results so far.,oily,tan,6.0,False,False,True,0.0,0.0,False,False,False,,moisturizer
+1002504,5000111,4.0,1.0,2020-01-01,"Gentle and hydrating, no irritation at all.",combination,ebony,10.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1006830,5000000,5.0,1.0,2019-11-26,"Really happy with the results, will repurchase.",combination,light,2.0,False,False,True,0.6115,0.7902,False,False,False,,cleanser
+1001984,5000148,5.0,1.0,2020-01-23,"Great moisturiser, absorbs quickly and works well.",combination,dark,9.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1005666,5004514,5.0,,2020-02-27,"Great moisturiser, absorbs quickly and works well.",normal,fair,1.0,False,False,True,0.7351,0.8225,False,False,True,,moisturizer
+1006256,5001591,5.0,1.0,2019-12-09,"Great toner, absorbs quickly and works well.",normal,light,2.0,False,False,True,0.7351,0.8225,False,False,False,,toner
+1004853,5000000,,1.0,2019-11-25,Lovely texture and the packaging is nice.,combination,fair,1.0,False,False,True,0.765,0.765,False,False,False,,cleanser
+1000041,5000185,4.0,1.0,2019-12-07,"Great treatment, absorbs quickly and works well.",oily,porcelain,0.0,False,False,True,0.7351,0.8225,False,False,False,,treatment
+1001813,5005439,5.0,1.0,2019-12-05,"Great moisturiser, absorbs quickly and works well.",oily,olive,7.0,False,False,True,0.7351,0.8225,False,False,False,,moisturizer
+1007287,5001406,4.0,1.0,2020-02-20,"Really happy with the results, will repurchase.",oily,deep,8.0,False,False,True,0.6115,0.7902,False,False,False,,mask
+1004369,5000000,5.0,1.0,2020-01-08,"Gentle and hydrating, no irritation at all. 😍",combination,tan,6.0,True,False,True,0.8226,0.8758,False,False,False,,cleanser
+1007347,5013764,5.0,1.0,2019-10-06,"Great treatment, absorbs quickly and works well.",normal,deep,8.0,False,False,True,0.7351,0.8225,False,False,False,,treatment
+1005271,5008584,4.0,1.0,2019-10-01,"Gentle and hydrating, no irritation at all. One bottle lasted me about 3 weeks.",dry,fair,1.0,False,False,True,0.681,0.7922,False,False,False,21.0,mask
+1001375,5000074,5.0,1.0,2020-02-12,"Great serum, absorbs quickly and works well.",combination,fair,1.0,False,False,True,0.7351,0.8225,False,False,False,,serum
+1000503,5000111,5.0,1.0,2019-12-15,"Gentle and hydrating, no irritation at all.",combination,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,moisturizer
+1008957,5003330,2.0,0.0,2020-01-09,"The pump broke after a week, packaging is poor.",normal,fair,1.0,False,False,True,-0.7096,-0.7096,False,False,False,,mask
+1003140,5008251,3.0,0.0,2019-12-04,Average results so far.,oily,light,2.0,False,False,True,0.0,0.0,False,False,False,,serum
+1002532,5000074,5.0,1.0,2019-12-02,"Love this serum, my skin feels so smooth.",oily,unknown,,False,False,True,0.6369,0.8208,False,False,False,,serum
+1004347,5002590,5.0,1.0,2019-12-17,"Gentle and hydrating, no irritation at all.",unknown,light,2.0,False,False,True,0.681,0.7922,False,False,False,,sunscreen
+1004148,5001813,5.0,,2019-12-04,"Love this serum, my skin feels so smooth.",dry,lightmedium,3.0,False,False,True,0.6369,0.8208,False,False,True,,serum
+1002082,5003330,5.0,1.0,2020-01-26,"Great mask, absorbs quickly and works well.",oily,ebony,10.0,False,False,True,0.7351,0.8225,False,False,False,,mask
+1006490,5008510,5.0,,2019-10-08,"Great cleanser, absorbs quickly and works well.",oily,dark,9.0,False,False,True,0.7351,0.8225,False,False,True,,cleanser
+1001777,5003367,5.0,1.0,2020-01-30,"Love this moisturiser, my skin feels so smooth.",combination,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,moisturizer
+1008424,5000851,5.0,1.0,2020-01-31,"Gentle and hydrating, no irritation at all.",oily,ebony,10.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1004757,5000000,5.0,1.0,2019-12-12,"Gentle and hydrating, no irritation at all.",combination,fair,1.0,False,False,True,0.681,0.7922,False,False,False,,cleanser
+1003614,5000666,5.0,,2019-10-05,"Great moisturiser, absorbs quickly and works well.",oily,ebony,10.0,False,False,True,0.7351,0.8225,False,False,True,,moisturizer
+1006344,5014356,5.0,1.0,2019-12-03,Lovely texture and the packaging is nice.,dry,light,2.0,False,False,True,0.765,0.765,False,False,False,,sunscreen
+1006867,5004181,5.0,1.0,2019-12-29,"Love this cleanser, my skin feels so smooth.",dry,deep,8.0,False,False,True,0.6369,0.8208,False,False,False,,cleanser
+1000726,5000888,5.0,1.0,2020-01-23,"Gentle and hydrating, no irritation at all.",combination,light,2.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1008842,5013283,4.0,1.0,2020-02-14,"Really happy with the results, will repurchase.",dry,unknown,,False,False,True,0.6115,0.7902,False,False,False,,serum
+1006444,5009065,5.0,1.0,2020-01-28,"Great cleanser, absorbs quickly and works well.",oily,mediumtan,5.0,False,False,True,0.7351,0.8225,False,False,False,,cleanser
+1002023,5006031,5.0,1.0,2020-01-28,"Gentle and hydrating, no irritation at all.",dry,lightmedium,3.0,False,False,True,0.681,0.7922,False,False,False,,treatment
+1007646,5000518,3.0,0.0,2019-12-17,"It is okay, nothing special.",dry,deep,8.0,False,False,True,-0.092,-0.092,False,False,False,,serum
+1002982,5012395,5.0,1.0,2020-01-10,"Gentle and hydrating, no irritation at all.",unknown,tan,6.0,False,False,True,0.681,0.7922,False,False,False,,serum
+1002519,5001961,5.0,1.0,2020-02-07,Lovely texture and the packaging is nice.,unknown,light,2.0,False,False,True,0.765,0.765,False,False,False,,serum

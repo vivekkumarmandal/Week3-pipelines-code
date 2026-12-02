@@ -1,0 +1,18 @@
+dataset,step,issue,found,action,after
+events,dedupe,exact duplicate rows,3524,"drop, keep first",0
+events,timestamps,non-standard date format,1750,"second parser (dd/mm/yyyy hh:mm), UTC",0
+events,timestamps,"sentinel / future dates (1970, 2030)",140,quarantine (outside study window),0
+events,vocabulary,event_type case/whitespace variants,874,"strip + lower, validate against allowed set",0
+events,vocabulary,brand spelling/case variants,105,"strip, case-fold to modal form, fuzzy-match rare strings (RapidFuzz >= 88)",22
+events,missing,category_code missing,10502,recover via category_id -> code lookup,0
+events,missing,brand missing,33299,recover via product_id -> brand lookup; remainder = 'unknown' + flag,12287
+events,outliers,price entry errors (x100),209,"ratio to product list price > 2 -> set missing, re-impute",0
+events,invalid,non-positive prices,2271,"set missing, re-impute from product list price (flag kept)",0
+events,outliers,automated / bot traffic (users),25,quarantine all events of the user,0
+events,missing,user_session missing,1229,rebuild: new session after 30 min inactivity,0
+products,dedupe,re-scraped duplicate product rows,4,drop on product_id,0
+products,parse,free-text size strings,290,"regex parser -> ml (oz, g, multipacks handled)",0
+products,missing,size missing or 'N/A',110,category median + imputed flag (never silently),0
+reviews,dedupe,exact duplicate reviews,375,"drop, keep first",0
+reviews,invalid,ratings outside 1-5,68,set missing (not clipped: 0 or 6 is not a real star rating),0
+reviews,vocabulary,skin_type spellings,3,case-fold + dictionary map; unknown = explicit level,5
